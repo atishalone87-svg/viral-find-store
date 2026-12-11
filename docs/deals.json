@@ -1,0 +1,54 @@
+{
+  "updated_at": "2026-12-11 22:01 IST",
+  "store_name": "Viral Find Store",
+  "deals": [
+    {
+      "asin": "B0D1MMF994",
+      "title": "Sulfar Foldable Ladder 5 Steps, Home Ladder Folding Step Stool with Wide Anti-Slip Pedal, Adults Folding Sturdy Steel Ladder for Home, Kitchen, Garden...",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 750,
+      "price_str": "₹750",
+      "original_str": "₹13,195",
+      "discount": 94,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51Lxn0FTp6L.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0D1MMF994?tag=smartdealh0b9-21",
+      "score": 160,
+      "checked_at": "2026-12-10T19:57:23.711Z",
+      "posted_at": "2026-12-11 22:01 IST"
+    },
+    {
+      "asin": "B0BYDWD4VL",
+      "title": "HP 330 15.6-inch Laptop Backpack/Trolley Pass-Through; Padded Back Panel; Padded air mesh Panel/Hand wash and air Dry/1 Year Limited Warranty (793A7AA)",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 382,
+      "price_str": "₹382",
+      "original_str": "₹2,999",
+      "discount": 87,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/A1KwlpA8pTL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0BYDWD4VL?tag=smartdealh0b9-21",
+      "score": 148,
+      "checked_at": "2026-12-10T08:24:55.834Z",
+      "posted_at": "2026-12-11 22:01 IST"
+    },
+    {
+      "asin": "B097JMG6HN",
+      "title": "Safari Crescent 8 Wheels 76cm Large Check-in Trolley Bag Hard Case Polycarbonate 360 Degree Wheeling System Luggage, Travel Bag, Suitcase for Travel, ...",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 1999,
+      "price_str": "₹1,999",
+      "original_str": "₹14,799",
+      "discount": 86,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/711UCTkp-3L.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B097JMG6HN?tag=smartdealh0b9-21",
+      "score": 147,
+      "checked_at": "2026-12-04T15:03:17.359Z",
+      "posted_at": "2026-12-11 22:01 IST"
+    }
+  ]
+}
