@@ -1,0 +1,41 @@
+name: Auto Collect & Post Amazon Deals
+
+on:
+  schedule:
+    - cron: '15 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect & Post High-Commission Deals
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL || '@hotdealalert2026' }}
+          AMAZON_TAG: ${{ secrets.AMAZON_TAG || 'smartdealh0b9-21' }}
+          STOREFRONT_URL: ${{ secrets.STOREFRONT_URL || 'https://atishalone87-svg.github.io/viral-find-store/' }}
+        run: python scripts/collect_and_post.py --max-posts 2
+
+      - name: Update Storefront & Deal History
+        if: always()
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/deals.json data/posted_deals.json data/earnkaro_queue.json 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(deals): update storefront and posted history [skip ci]"
+            git push
+          fi
