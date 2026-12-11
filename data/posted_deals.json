@@ -34,6 +34,20 @@
       "price": "₹769",
       "discount": 81,
       "message_id": 2737
+    },
+    "B0D7MGVHSP": {
+      "ts": "2026-12-11T19:28:59.672955+00:00",
+      "title": "boAt Rockerz 261 Pro in-Ear Neckband(Lazer Lime)",
+      "price": "₹595",
+      "discount": 90,
+      "message_id": 2738
+    },
+    "B015C716BW": {
+      "ts": "2026-12-11T19:29:02.351839+00:00",
+      "title": "Classic 25 ltrs Charcoal Grey and Grey Casual Backpack (BKPCAMPS83804)",
+      "price": "₹389",
+      "discount": 70,
+      "message_id": 2739
     }
   }
 }

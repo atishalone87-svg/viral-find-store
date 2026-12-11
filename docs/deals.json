@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-11 22:51 IST",
+  "updated_at": "2026-12-12 00:59 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0D7MGVHSP",
+      "title": "boAt Rockerz 261 Pro in-Ear Neckband(Lazer Lime)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 595,
+      "price_str": "₹595",
+      "original_str": "₹5,999",
+      "discount": 90,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61xfErnLs2L.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0D7MGVHSP?tag=smartdealh0b9-21",
+      "score": 133,
+      "checked_at": "2026-12-11T18:17:08.727Z",
+      "posted_at": "2026-12-12 00:59 IST"
+    },
+    {
+      "asin": "B015C716BW",
+      "title": "Classic 25 ltrs Charcoal Grey and Grey Casual Backpack (BKPCAMPS83804)",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 389,
+      "price_str": "₹389",
+      "original_str": "₹1,299",
+      "discount": 70,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/91TawyI3UHL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B015C716BW?tag=smartdealh0b9-21",
+      "score": 131,
+      "checked_at": "2026-12-11T16:45:13.060Z",
+      "posted_at": "2026-12-12 00:59 IST"
+    },
     {
       "asin": "B0CHYMQN9Y",
       "title": "Gear Elevate Faux Leather 20L Water Resistant Anti-Theft Laptop Bag/Backpack/Office Bag with RainCover for Men/Women (Pink)",
