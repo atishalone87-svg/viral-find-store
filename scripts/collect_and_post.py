@@ -30,6 +30,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 DOCS_DIR = ROOT_DIR / "docs"
 POSTED_JSON = DATA_DIR / "posted_deals.json"
+EARNKARO_QUEUE_JSON = DATA_DIR / "earnkaro_queue.json"
 DEALS_JSON = DOCS_DIR / "deals.json"
 
 load_dotenv(ROOT_DIR / ".env")
@@ -145,6 +146,7 @@ def fetch_deals_from_route(route: str, cat_label: str, est_comm: float, cat_bonu
                 out.append({
                     "asin": asin,
                     "title": title,
+                    "store": "Amazon",
                     "category": cat_label,
                     "est_commission_pct": est_comm,
                     "price": price,
@@ -221,10 +223,81 @@ def update_storefront_json(new_deals: list):
     print(f"Updated storefront catalog: {DEALS_JSON} ({len(merged)} deals)")
 
 
+def load_earnkaro_queue() -> list:
+    if not EARNKARO_QUEUE_JSON.exists():
+        return []
+    try:
+        data = json.loads(EARNKARO_QUEUE_JSON.read_text(encoding="utf-8"))
+        return data.get("deals", [])
+    except Exception:
+        return []
+
+
+def save_earnkaro_queue(deals: list):
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    EARNKARO_QUEUE_JSON.write_text(json.dumps({"deals": deals}, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+def poll_telegram_inbox_into_queue(hist: dict):
+    """Optional Telegram inbox poller: safely skips if a webhook (e.g. Make.com) is active."""
+    if not BOT_TOKEN:
+        return
+    offset = int(hist.get("last_update_id", 0)) + 1
+    try:
+        r = requests.get(f"https://api.telegram.org/bot{BOT_TOKEN}/getUpdates", params={"offset": offset, "timeout": 3}, timeout=10)
+        if r.status_code == 409 or not r.json().get("ok"):
+            return
+        updates = r.json().get("result", [])
+        if not updates:
+            return
+        queue = load_earnkaro_queue()
+        existing_urls = {x.get("affiliate_url") for x in queue}
+        for up in updates:
+            hist["last_update_id"] = max(int(hist.get("last_update_id", 0)), int(up["update_id"]))
+            msg = up.get("message") or {}
+            txt = (msg.get("text") or msg.get("caption") or "").strip()
+            urls = re.findall(r"https?://\S+", txt)
+            ek_urls = [u for u in urls if any(d in u.lower() for d in ("ekaro.in", "earnkaro", "fktr.in", "myntr.it", "ajiio.in", "amzn.to", "amazon.in"))]
+            if not ek_urls:
+                continue
+            url = ek_urls[0]
+            if "amazon.in" in url.lower():
+                url = build_amazon_affiliate_url(url)
+            if url in existing_urls:
+                continue
+            store = "Myntra" if "mynt" in txt.lower() else ("Ajio" if "ajio" in txt.lower() else ("Flipkart" if "flip" in txt.lower() or "fktr" in url.lower() else "Amazon"))
+            price_m = re.search(r"₹\s*([\d,]+)", txt)
+            price = int(price_m.group(1).replace(",", "")) if price_m else 499
+            disc_m = re.search(r"(\d{2})%", txt)
+            disc = int(disc_m.group(1)) if disc_m else 50
+            title_line = next((ln.strip() for ln in txt.splitlines() if ln.strip() and "http" not in ln), f"{store} Hot Deal")
+            queue.append({
+                "asin": f"EK_{up['update_id']}",
+                "title": title_line[:140],
+                "store": store,
+                "category": "Fashion" if store in ("Myntra", "Ajio") else "Top Deals",
+                "est_commission_pct": 8.0,
+                "price": price,
+                "price_str": f"₹{price:,}",
+                "original_str": "",
+                "discount": disc,
+                "is_all_time_low": False,
+                "image": "",
+                "affiliate_url": url,
+                "score": 160,
+                "status": "PENDING",
+            })
+            existing_urls.add(url)
+        save_earnkaro_queue(queue)
+    except Exception:
+        return
+
+
 def post_deal_to_telegram(deal: dict) -> dict:
     if not BOT_TOKEN or not CHANNEL_ID:
         return {"ok": False, "error": "Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHANNEL"}
 
+    store = deal.get("store") or "Amazon"
     badge = "🔥 ALL-TIME LOW DEAL" if deal.get("is_all_time_low") else "⚡ HOT LOOT DEAL"
     title_esc = html.escape(deal["title"][:140])
     cat_esc = html.escape(deal["category"])
@@ -232,48 +305,48 @@ def post_deal_to_telegram(deal: dict) -> dict:
 
     caption = (
         f"<b>{badge} • {deal['discount']}% OFF</b>\n"
-        f"<i>Category: {cat_esc}</i>\n\n"
+        f"<i>{html.escape(store)} • {cat_esc}</i>\n\n"
         f"🛍️ <b>{title_esc}</b>\n\n"
         f"💰 <b>Offer Price: {html.escape(deal['price_str'])}</b>  {orig}\n\n"
-        f"👉 <a href=\"{deal['affiliate_url']}\">Grab Deal on Amazon Now</a>\n"
+        f"👉 <a href=\"{deal['affiliate_url']}\">Grab Deal on {html.escape(store)} Now</a>\n"
         f"🔔 Join @hotdealalert2026 • More finds: {STOREFRONT_URL}"
     )
 
     reply_markup = {
         "inline_keyboard": [
-            [{"text": f"🛒 Buy on Amazon ({deal['price_str']})", "url": deal["affiliate_url"]}],
+            [{"text": f"🛒 Buy on {store} ({deal['price_str']})", "url": deal["affiliate_url"]}],
             [{"text": "🔥 Browse All Viral Deals", "url": STOREFRONT_URL}],
         ]
     }
 
-    url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendPhoto"
-    r = requests.post(
-        url,
-        json={
-            "chat_id": CHANNEL_ID,
-            "photo": deal["image"],
-            "caption": caption,
-            "parse_mode": "HTML",
-            "reply_markup": reply_markup,
-        },
-        timeout=25,
-    )
-    data = r.json()
-    if not data.get("ok"):
-        # Fallback to sendMessage if Telegram couldn't fetch remote image URL
-        r2 = requests.post(
-            f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
+    if deal.get("image"):
+        r = requests.post(
+            f"https://api.telegram.org/bot{BOT_TOKEN}/sendPhoto",
             json={
                 "chat_id": CHANNEL_ID,
-                "text": caption,
+                "photo": deal["image"],
+                "caption": caption,
                 "parse_mode": "HTML",
                 "reply_markup": reply_markup,
-                "disable_web_page_preview": False,
             },
             timeout=25,
         )
-        return r2.json()
-    return data
+        data = r.json()
+        if data.get("ok"):
+            return data
+
+    r2 = requests.post(
+        f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
+        json={
+            "chat_id": CHANNEL_ID,
+            "text": caption,
+            "parse_mode": "HTML",
+            "reply_markup": reply_markup,
+            "disable_web_page_preview": False,
+        },
+        timeout=25,
+    )
+    return r2.json()
 
 
 def main():
@@ -283,18 +356,34 @@ def main():
     parser.add_argument("--dry-run", action="store_true", help="Collect and rank without posting to Telegram")
     args = parser.parse_args()
 
-    ranked = collect_ranked_deals()
     hist = load_posted_history()
+    poll_telegram_inbox_into_queue(hist)
+    ek_all = load_earnkaro_queue()
+    ek_pending = [d for d in ek_all if d.get("status") == "PENDING"]
+
+    ranked = collect_ranked_deals()
     posted_map = hist.get("posted", {})
     cutoff = (datetime.now(timezone.utc) - timedelta(days=args.cooldown_days)).isoformat()
 
-    fresh = [
+    fresh_amz = [
         d for d in ranked
         if d["asin"] not in posted_map or posted_map[d["asin"]].get("ts", "") < cutoff
     ]
-    print(f"Total qualified: {len(ranked)} | Fresh (not posted in {args.cooldown_days}d): {len(fresh)}")
+    print(f"EarnKaro pending: {len(ek_pending)} | Amazon qualified: {len(ranked)} | Fresh Amazon: {len(fresh_amz)}")
 
-    selected = fresh[:args.max_posts]
+    # Mix: up to 1 EarnKaro (Myntra/Ajio/Flipkart) + remaining slots Amazon
+    selected = []
+    if ek_pending and args.max_posts >= 1:
+        selected.append(ek_pending[0])
+    for d in fresh_amz:
+        if len(selected) >= args.max_posts:
+            break
+        selected.append(d)
+    if len(selected) < args.max_posts and len(ek_pending) > 1:
+        for d in ek_pending[1:]:
+            if len(selected) >= args.max_posts:
+                break
+            selected.append(d)
     if not selected:
         print("No fresh deals to post in this cycle.")
         return
@@ -323,6 +412,12 @@ def main():
             print(f"❌ Failed posting {d['asin']}: {res}")
 
     if posted_now:
+        posted_ids = {x["asin"] for x in posted_now}
+        for item in ek_all:
+            if item.get("asin") in posted_ids:
+                item["status"] = "POSTED"
+        if ek_all:
+            save_earnkaro_queue(ek_all)
         hist["posted"] = posted_map
         save_posted_history(hist)
         update_storefront_json(posted_now)

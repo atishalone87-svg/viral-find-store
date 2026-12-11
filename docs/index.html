@@ -140,7 +140,7 @@
               <span class="price">${d.price_str}</span>
               ${d.original_str ? `<span class="mrp">${d.original_str}</span>` : ''}
             </div>
-            <a class="buy-btn" href="${d.affiliate_url}" target="_blank" rel="noopener sponsored">🛒 Grab Deal on Amazon</a>
+            <a class="buy-btn" href="${d.affiliate_url}" target="_blank" rel="noopener sponsored">🛒 Grab Deal on ${d.store || 'Amazon'}</a>
           </div>
         </article>
       `).join('');
