@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-11 22:01 IST",
+  "updated_at": "2026-12-11 22:51 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0CHYMQN9Y",
+      "title": "Gear Elevate Faux Leather 20L Water Resistant Anti-Theft Laptop Bag/Backpack/Office Bag with RainCover for Men/Women (Pink)",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 689,
+      "price_str": "₹689",
+      "original_str": "₹3,999",
+      "discount": 83,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61CzlxlfJKL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0CHYMQN9Y?tag=smartdealh0b9-21",
+      "score": 144,
+      "checked_at": "2026-12-09T22:28:25.305Z",
+      "posted_at": "2026-12-11 22:51 IST"
+    },
+    {
+      "asin": "B0CGM2H1FK",
+      "title": "Lifelong Trimmer for Men 3-in-1 Grooming Kit - Cordless Rechargeable for Beard, Nose & Ear and Precision Trimming - 7 Length Settings - Effortless Sha...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 769,
+      "price_str": "₹769",
+      "original_str": "₹3,999",
+      "discount": 81,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71IqqLiCi2L.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0CGM2H1FK?tag=smartdealh0b9-21",
+      "score": 132,
+      "checked_at": "2026-12-11T08:31:18.659Z",
+      "posted_at": "2026-12-11 22:51 IST"
+    },
     {
       "asin": "B0D1MMF994",
       "title": "Sulfar Foldable Ladder 5 Steps, Home Ladder Folding Step Stool with Wide Anti-Slip Pedal, Adults Folding Sturdy Steel Ladder for Home, Kitchen, Garden...",
