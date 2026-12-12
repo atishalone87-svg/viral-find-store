@@ -132,6 +132,20 @@
       "price": "₹950",
       "discount": 68,
       "message_id": 2751
+    },
+    "B0BNQDLGMR": {
+      "ts": "2026-12-12T16:14:31.941505+00:00",
+      "title": "LG 24 inch (60.4 cm) IPS FHD (1920 x 1080), HDR 10, Height Adjust, Display Port, HDMI, AMD FreeSync, 75 Hz Refresh, Black Color - 24MP450",
+      "price": "₹1,699",
+      "discount": 90,
+      "message_id": 2752
+    },
+    "B0FCXYN4T2": {
+      "ts": "2026-12-12T16:14:34.774516+00:00",
+      "title": "Amazon Basics Power Bank, 10000mAh, 35W Nano, Built-in Type C Cable, 2 Ports - Metallic Silver",
+      "price": "₹1,128",
+      "discount": 68,
+      "message_id": 2753
     }
   }
 }
