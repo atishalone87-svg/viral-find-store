@@ -309,13 +309,12 @@ def post_deal_to_telegram(deal: dict) -> dict:
         f"🛍️ <b>{title_esc}</b>\n\n"
         f"💰 <b>Offer Price: {html.escape(deal['price_str'])}</b>  {orig}\n\n"
         f"👉 <a href=\"{deal['affiliate_url']}\">Grab Deal on {html.escape(store)} Now</a>\n"
-        f"🔔 Join @hotdealalert2026 • More finds: {STOREFRONT_URL}"
+        f"🔔 Join @hotdealalert2026"
     )
 
     reply_markup = {
         "inline_keyboard": [
             [{"text": f"🛒 Buy on {store} ({deal['price_str']})", "url": deal["affiliate_url"]}],
-            [{"text": "🔥 Browse All Viral Deals", "url": STOREFRONT_URL}],
         ]
     }
 
