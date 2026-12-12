@@ -76,6 +76,20 @@
       "price": "₹1,499",
       "discount": 59,
       "message_id": 2743
+    },
+    "B0F8W4SL7L": {
+      "ts": "2026-12-12T04:38:05.785161+00:00",
+      "title": "Amazon Basics Filtered Shower Head with 3 Spray Modes | Water Softener | ABS Material | Chrome Finish | 15.4L x 10.5W cm",
+      "price": "₹1,499",
+      "discount": 73,
+      "message_id": 2744
+    },
+    "B0FTSFX9LH": {
+      "ts": "2026-12-12T04:38:08.361036+00:00",
+      "title": "Cadlec CookFusion_5 2000W Induction Cooktop | 8 Cooking Modes, Auto Shut-Off, Over-Heat Protection, LED Display, BIS Approved, 2-Year Warranty | Black",
+      "price": "₹1,199",
+      "discount": 70,
+      "message_id": 2745
     }
   }
 }

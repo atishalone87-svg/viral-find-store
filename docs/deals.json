@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-12 07:12 IST",
+  "updated_at": "2026-12-12 10:08 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0F8W4SL7L",
+      "title": "Amazon Basics Filtered Shower Head with 3 Spray Modes | Water Softener | ABS Material | Chrome Finish | 15.4L x 10.5W cm",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹5,499",
+      "discount": 73,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61DLKU+OZ8L.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0F8W4SL7L?tag=smartdealh0b9-21",
+      "score": 124,
+      "checked_at": "2026-11-24T12:38:32.812Z",
+      "posted_at": "2026-12-12 10:08 IST"
+    },
+    {
+      "asin": "B0FTSFX9LH",
+      "title": "Cadlec CookFusion_5 2000W Induction Cooktop | 8 Cooking Modes, Auto Shut-Off, Over-Heat Protection, LED Display, BIS Approved, 2-Year Warranty | Black",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 1199,
+      "price_str": "₹1,199",
+      "original_str": "₹3,999",
+      "discount": 70,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71QD2NrVimL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0FTSFX9LH?tag=smartdealh0b9-21",
+      "score": 121,
+      "checked_at": "2026-12-11T13:29:33.017Z",
+      "posted_at": "2026-12-12 10:08 IST"
+    },
     {
       "asin": "B0BJPVVVRN",
       "title": "ZEBRONICS Juke BAR 100A Compact Soundbar with Subwoofer, 60W RMS Output, Powerful Bass, Glossy Design, HDMI ARC, Coaxial, Bluetooth 5.0, AUX, LED Indicator and Remote Control",
