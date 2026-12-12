@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-12 13:10 IST",
+  "updated_at": "2026-12-12 15:57 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B07TKFBKHC",
+      "title": "Canon PIXMA GM2070 Single Function Wi-Fi Mono Ink Tank Printer with Auto-Duplex Printing and Networking (Black)",
+      "store": "Amazon",
+      "category": "Office & Desk",
+      "est_commission_pct": 7.0,
+      "price": 3015,
+      "price_str": "₹3,015",
+      "original_str": "₹14,299",
+      "discount": 79,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71nlFMuiyML.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B07TKFBKHC?tag=smartdealh0b9-21",
+      "score": 116,
+      "checked_at": "2026-12-10T06:41:45.632Z",
+      "posted_at": "2026-12-12 15:57 IST"
+    },
+    {
+      "asin": "B09DF9F137",
+      "title": "SOLARA Premium Electric Kettle Xtra Large | 1.8L Double Wall 100% Stainless Steel BPA-Free Cool Touch Tea Kettle, Electric ke",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 1099,
+      "price_str": "₹1,099",
+      "original_str": "₹2,999",
+      "discount": 63,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71gYINtFWgL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B09DF9F137?tag=smartdealh0b9-21",
+      "score": 114,
+      "checked_at": "2026-12-07T05:04:55.266Z",
+      "posted_at": "2026-12-12 15:57 IST"
+    },
     {
       "asin": "B0H6B3HXXG",
       "title": "GOBOULT Newly Launched Tenet Pro with ANC TWS Earbuds, 75H Playtime, Amp App Support, 32dB ANC, Quad Mic ENC, Dual Device Pairing, 13mm Driver Ear Bud...",
