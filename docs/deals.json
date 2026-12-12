@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-12 21:44 IST",
+  "updated_at": "2026-12-13 00:47 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DP9JPG3L",
+      "title": "Cadlec JarGenie Juicer Mixer Grinder | 4 Versatile Jars for Juicing, Grinding & Mixing | Shockproof ABS Body | Heavy-Duty Motor | 18-Month Warranty",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 999,
+      "price_str": "₹999",
+      "original_str": "₹3,499",
+      "discount": 71,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/715Ctz-rtQL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0DP9JPG3L?tag=smartdealh0b9-21",
+      "score": 129,
+      "checked_at": "2026-12-12T19:03:50.346Z",
+      "posted_at": "2026-12-13 00:47 IST"
+    },
+    {
+      "asin": "B0BTDL3R2K",
+      "title": "Boldfit Weight Machine for Body Weight Weighing Machine Digital Bathroom Scale for Human Body Weight Measurement Thick Weighing Scale for Home with Large LCD Display 18 Month Warranty- Black Elite",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 348,
+      "price_str": "₹348",
+      "original_str": "₹1,899",
+      "discount": 82,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/51kRG4LuGBL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0BTDL3R2K?tag=smartdealh0b9-21",
+      "score": 118,
+      "checked_at": "2026-12-12T12:05:40.126Z",
+      "posted_at": "2026-12-13 00:47 IST"
+    },
     {
       "asin": "B0BNQDLGMR",
       "title": "LG 24 inch (60.4 cm) IPS FHD (1920 x 1080), HDR 10, Height Adjust, Display Port, HDMI, AMD FreeSync, 75 Hz Refresh, Black Color - 24MP450",
