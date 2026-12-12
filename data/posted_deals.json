@@ -118,6 +118,20 @@
       "price": "₹1,099",
       "discount": 63,
       "message_id": 2749
+    },
+    "B095749V5V": {
+      "ts": "2026-12-12T13:25:12.339234+00:00",
+      "title": "Dell 22 Inches (55.88 cm) Monitor SE2222H VA Panel Full HD (1080p) 1920 x 1080 at 60 Hz, LED Backlight HDMI, VGA 8ms Response Time",
+      "price": "₹1,438",
+      "discount": 92,
+      "message_id": 2750
+    },
+    "B0CT5WN7Q7": {
+      "ts": "2026-12-12T13:25:15.145936+00:00",
+      "title": "SOLARA Multipurpose Electric Kettle 1.5 litre, Stainless Steel Body with Glass Lid, kettle for hot Water, milk, Tea and Coffee, Egg boiler machine, Ke...",
+      "price": "₹950",
+      "discount": 68,
+      "message_id": 2751
     }
   }
 }

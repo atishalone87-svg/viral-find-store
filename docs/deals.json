@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-12 15:57 IST",
+  "updated_at": "2026-12-12 18:55 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B095749V5V",
+      "title": "Dell 22 Inches (55.88 cm) Monitor SE2222H VA Panel Full HD (1080p) 1920 x 1080 at 60 Hz, LED Backlight HDMI, VGA 8ms Response Time",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1438,
+      "price_str": "₹1,438",
+      "original_str": "₹18,129",
+      "discount": 92,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/81FK3mIxNOL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B095749V5V?tag=smartdealh0b9-21",
+      "score": 143,
+      "checked_at": "2026-12-12T10:43:02.629Z",
+      "posted_at": "2026-12-12 18:55 IST"
+    },
+    {
+      "asin": "B0CT5WN7Q7",
+      "title": "SOLARA Multipurpose Electric Kettle 1.5 litre, Stainless Steel Body with Glass Lid, kettle for hot Water, milk, Tea and Coffee, Egg boiler machine, Ke...",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 950,
+      "price_str": "₹950",
+      "original_str": "₹2,999",
+      "discount": 68,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71ICOI6jabL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0CT5WN7Q7?tag=smartdealh0b9-21",
+      "score": 119,
+      "checked_at": "2026-12-12T12:21:28.458Z",
+      "posted_at": "2026-12-12 18:55 IST"
+    },
     {
       "asin": "B07TKFBKHC",
       "title": "Canon PIXMA GM2070 Single Function Wi-Fi Mono Ink Tank Printer with Auto-Duplex Printing and Networking (Black)",
