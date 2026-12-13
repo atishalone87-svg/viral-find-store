@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-13 10:26 IST",
+  "updated_at": "2026-12-13 13:11 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0GK5R9DJG",
+      "title": "SHIENZY Women Korean Style Night Suit | Round Neck Short Sleeve Cute Printed Cotton Blend Pajama Set for Girls & Women | Soft Nightwear, Loungewear, S...",
+      "store": "Amazon",
+      "category": "Fashion",
+      "est_commission_pct": 9.0,
+      "price": 361,
+      "price_str": "₹361",
+      "original_str": "₹4,999",
+      "discount": 93,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71g80PFV2vL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0GK5R9DJG?tag=smartdealh0b9-21",
+      "score": 152,
+      "checked_at": "2026-12-13T05:58:57.163Z",
+      "posted_at": "2026-12-13 13:11 IST"
+    },
     {
       "asin": "B0D3DK779N",
       "title": "boAt Newly Launched Airdopes 300 TWS in Ear Earbuds w/ 4 Mics AI-ENx, Spatial Audio, 50 hrs Playtime, Multipoint Connection, ASAP Charge, Beast Mode, ...",
