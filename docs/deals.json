@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-13 13:11 IST",
+  "updated_at": "2026-12-13 13:30 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B097JM3NX5",
+      "title": "Safari Casual backpack 3 compartments, front pocket, bottle holder, School bags for boys & girls, College bag for women and men",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 547,
+      "price_str": "₹547",
+      "original_str": "₹3,775",
+      "discount": 86,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71j6kJgXK3L.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B097JM3NX5?tag=smartdealh0b9-21",
+      "score": 147,
+      "checked_at": "2026-12-13T07:41:22.735Z",
+      "posted_at": "2026-12-13 13:30 IST"
+    },
+    {
+      "asin": "B0GPPMM43R",
+      "title": "Samsung Original 60W Power Adapter (Black), GaN Fast Charging, USB Power Delivery 3.1, Universal Compatibility (Without Cable)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 889,
+      "price_str": "₹889",
+      "original_str": "₹3,999",
+      "discount": 78,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61kj2cGT0FL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0GPPMM43R?tag=smartdealh0b9-21",
+      "score": 114,
+      "checked_at": "2026-12-13T07:41:16.048Z",
+      "posted_at": "2026-12-13 13:30 IST"
+    },
     {
       "asin": "B0GK5R9DJG",
       "title": "SHIENZY Women Korean Style Night Suit | Round Neck Short Sleeve Cute Printed Cotton Blend Pajama Set for Girls & Women | Soft Nightwear, Loungewear, S...",
