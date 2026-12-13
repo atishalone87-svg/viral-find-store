@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-14 00:46 IST",
+  "updated_at": "2026-12-14 03:45 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DB5RV1YQ",
+      "title": "Samsung Original 45W Type-C Travel Adaptor with Cable, Black",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 808,
+      "price_str": "₹808",
+      "original_str": "₹3,799",
+      "discount": 79,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71hUPwNiLfL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DB5RV1YQ?tag=smartdealh0b9-21",
+      "score": 115,
+      "checked_at": "2026-12-13T19:11:20.802Z",
+      "posted_at": "2026-12-14 03:45 IST"
+    },
+    {
+      "asin": "B0DKNVTNKB",
+      "title": "Boldfit Hoodies for Men Stylish Sweat Shirt Men Winter Jacket for Men Winter Wear for Men Thermal Insulation Mens Jacket Full Zipper Pullover for Men ...",
+      "store": "Amazon",
+      "category": "Fashion",
+      "est_commission_pct": 9.0,
+      "price": 549,
+      "price_str": "₹549",
+      "original_str": "₹1,499",
+      "discount": 63,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/81DINKHLh7L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DKNVTNKB?tag=smartdealh0b9-21",
+      "score": 107,
+      "checked_at": "2026-12-13T19:12:13.183Z",
+      "posted_at": "2026-12-14 03:45 IST"
+    },
     {
       "asin": "B097JJ2CK6",
       "title": "Safari Omega 30L Laptop Backpack, school bag for boys and girls, college bag, office bag, travel bag for men and women, Color- Black",
