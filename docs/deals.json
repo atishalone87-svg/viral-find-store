@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-13 18:59 IST",
+  "updated_at": "2026-12-13 21:44 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B09GFY8JW8",
+      "title": "Mumma's LIFE Tri-Ply Stainless Steel Induction Compatible Extra Deep Kadai with Stainless Steel Lid, 26cm, 4.1 Liter, (Silver)",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 740,
+      "price_str": "₹740",
+      "original_str": "₹3,599",
+      "discount": 79,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/514lSU6Ml2L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B09GFY8JW8?tag=smartdealh0b9-21",
+      "score": 122,
+      "checked_at": "2026-12-13T10:53:27.598Z",
+      "posted_at": "2026-12-13 21:44 IST"
+    },
+    {
+      "asin": "B0GBXYWX56",
+      "title": "AGARO 20-in-1 Multifunctional Cleaning Kit for Mobile, Laptop, DSLR Camera, PC, Tablet, Keyboard, Monitors, AirPods, Earphones, with Key Puller & Spra...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 399,
+      "price_str": "₹399",
+      "original_str": "₹1,395",
+      "discount": 71,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71wTl+LAMaL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GBXYWX56?tag=smartdealh0b9-21",
+      "score": 122,
+      "checked_at": "2026-12-13T12:57:19.124Z",
+      "posted_at": "2026-12-13 21:44 IST"
+    },
     {
       "asin": "B0H1HNFN31",
       "title": "Nermosa Women Printed Anarkali Kurta and Pant Set with Dupatta | Printed Kurta Set | Women Kurta Sets |",
