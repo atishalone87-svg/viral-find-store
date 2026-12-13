@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-13 03:50 IST",
+  "updated_at": "2026-12-13 07:18 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B09C2JSMFB",
+      "title": "Samsung 27 Inch (68.58 cm) FHD Curved 3-Sided Bezel-Less Monitor (LC27R500FHWXXL, Dark Blue Grey)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 3645,
+      "price_str": "₹3,645",
+      "original_str": "₹20,999",
+      "discount": 83,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/81+FFUY6lwL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B09C2JSMFB?tag=smartdealh0b9-21",
+      "score": 116,
+      "checked_at": "2026-12-13T00:04:20.925Z",
+      "posted_at": "2026-12-13 07:18 IST"
+    },
+    {
+      "asin": "B0DP9S42DN",
+      "title": "ZEBRONICS Sound POD 30 Portable Bluetooth Speaker, 12 Watts, Upto 20 Hours Playback, Passive Radiator, BTv5.3 | mSD | TWS | FM, Splash Proof, RGB LED,...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 582,
+      "price_str": "₹582",
+      "original_str": "₹1,899",
+      "discount": 69,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/814i54LS7hL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B0DP9S42DN?tag=smartdealh0b9-21",
+      "score": 112,
+      "checked_at": "2026-12-12T13:15:55.463Z",
+      "posted_at": "2026-12-13 07:18 IST"
+    },
     {
       "asin": "B0F99BVW2V",
       "title": "LiMETRO STEEL Foldable Clothes Drying Stand for Home & Outdoor | Portable Laundry Cloth Stand for Drying Clothes | Space-Saving, Durable & Easy Storag...",
