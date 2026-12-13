@@ -38,7 +38,6 @@ load_dotenv(ROOT_DIR / ".env")
 BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 CHANNEL_ID = os.getenv("TELEGRAM_CHANNEL", "@hotdealalert2026").strip()
 AMAZON_TAG = os.getenv("AMAZON_TAG", "smartdealh0b9-21").strip()
-STOREFRONT_URL = os.getenv("STOREFRONT_URL", "https://atishalone87-svg.github.io/viral-find-store/").strip()
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
