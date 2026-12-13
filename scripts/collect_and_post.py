@@ -38,6 +38,8 @@ load_dotenv(ROOT_DIR / ".env")
 BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 CHANNEL_ID = os.getenv("TELEGRAM_CHANNEL", "@hotdealalert2026").strip()
 AMAZON_TAG = os.getenv("AMAZON_TAG", "smartdealh0b9-21").strip()
+WHAPI_TOKEN = os.getenv("WHAPI_TOKEN", "").strip()
+WHATSAPP_CHANNEL_ID = os.getenv("WHATSAPP_CHANNEL_ID", "").strip()
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -347,6 +349,51 @@ def post_deal_to_telegram(deal: dict) -> dict:
     return r2.json()
 
 
+def post_deal_to_whatsapp(deal: dict) -> dict:
+    """Posts the same deal cleanly to the configured WhatsApp Channel via Whapi."""
+    if not WHAPI_TOKEN or not WHATSAPP_CHANNEL_ID:
+        return {"skipped": True, "reason": "WHAPI_TOKEN or WHATSAPP_CHANNEL_ID not set"}
+
+    store = deal.get("store") or "Amazon"
+    badge = "🔥 ALL-TIME LOW DEAL" if deal.get("is_all_time_low") else "⚡ HOT LOOT DEAL"
+    orig = f"  ~{deal['original_str']}~" if deal.get("original_str") else ""
+    caption = (
+        f"*{badge} • {deal['discount']}% OFF*\n"
+        f"_{store} • {deal['category']}_\n\n"
+        f"🛍️ *{deal['title'][:140]}*\n\n"
+        f"💰 *Offer Price: {deal['price_str']}*{orig}\n\n"
+        f"👉 Grab Deal on {store}: {deal['affiliate_url']}\n"
+        f"🔔 *Shopping Deal Alert*"
+    )
+    headers = {
+        "Authorization": f"Bearer {WHAPI_TOKEN}",
+        "Content-Type": "application/json",
+    }
+
+    try:
+        if deal.get("image"):
+            r = requests.post(
+                "https://gate.whapi.cloud/messages/image",
+                json={"to": WHATSAPP_CHANNEL_ID, "media": deal["image"], "caption": caption},
+                headers=headers,
+                timeout=25,
+            )
+            if r.ok:
+                return {"ok": True, "status": r.status_code}
+            if r.status_code == 401:
+                return {"ok": False, "status": 401, "error": r.text[:200]}
+
+        r2 = requests.post(
+            "https://gate.whapi.cloud/messages/text",
+            json={"to": WHATSAPP_CHANNEL_ID, "body": caption},
+            headers=headers,
+            timeout=25,
+        )
+        return {"ok": r2.ok, "status": r2.status_code, "error": "" if r2.ok else r2.text[:200]}
+    except Exception as e:
+        return {"ok": False, "error": str(e)}
+
+
 def main():
     parser = argparse.ArgumentParser(description="Auto-collect high-commission deals & post to Telegram + Storefront")
     parser.add_argument("--max-posts", type=int, default=2, help="Max new deals to post per run (default 2)")
@@ -405,6 +452,11 @@ def main():
             }
             posted_now.append(d)
             print(f"✅ Posted to {CHANNEL_ID} (msg {msg_id}): {d['title'][:55]} [{d['discount']}% OFF]")
+            wa_res = post_deal_to_whatsapp(d)
+            if wa_res.get("ok"):
+                print(f"✅ Posted to WhatsApp Channel ({WHATSAPP_CHANNEL_ID})")
+            elif not wa_res.get("skipped"):
+                print(f"⚠️ WhatsApp post failed: {wa_res}")
             time.sleep(2.0)
         else:
             print(f"❌ Failed posting {d['asin']}: {res}")
