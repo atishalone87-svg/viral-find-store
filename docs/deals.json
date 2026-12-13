@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-13 13:30 IST",
+  "updated_at": "2026-12-13 14:26 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B097LC1DJ6",
+      "title": "Safari Omega spacious/large laptop backpack with Raincover, college bag, travel bag for men and women",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 446,
+      "price_str": "₹446",
+      "original_str": "₹3,396",
+      "discount": 87,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/719r3dXYKsL.jpg",
+      "affiliate_url": "https://www.amazon.in/dp/B097LC1DJ6?tag=smartdealh0b9-21",
+      "score": 130,
+      "checked_at": "2026-12-13T08:50:05.334Z",
+      "posted_at": "2026-12-13 14:26 IST"
+    },
     {
       "asin": "B097JM3NX5",
       "title": "Safari Casual backpack 3 compartments, front pocket, bottle holder, School bags for boys & girls, College bag for women and men",
