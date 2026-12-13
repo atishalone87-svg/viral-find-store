@@ -77,13 +77,14 @@ def build_amazon_affiliate_url(raw_url: str) -> str:
     m = re.search(r"/(?:dp|gp/product)/([A-Z0-9]{10})", raw_url)
     if m:
         asin = m.group(1)
-        return f"https://www.amazon.in/dp/{asin}?tag={AMAZON_TAG}"
+        return f"https://amazon.in/dp/{asin}?tag={AMAZON_TAG}"
 
     parsed = urlparse(raw_url)
+    netloc = re.sub(r"^www\.", "", parsed.netloc, flags=re.I)
     qs = parse_qs(parsed.query)
     qs["tag"] = [AMAZON_TAG]
     clean_q = urlencode({k: v[0] for k, v in qs.items()})
-    return urlunparse((parsed.scheme or "https", parsed.netloc, parsed.path, "", clean_q, ""))
+    return urlunparse((parsed.scheme or "https", netloc, parsed.path, "", clean_q, ""))
 
 
 def extract_asin(url: str) -> str:
