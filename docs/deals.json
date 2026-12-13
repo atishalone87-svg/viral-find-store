@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-13 16:04 IST",
+  "updated_at": "2026-12-13 18:59 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0H1HNFN31",
+      "title": "Nermosa Women Printed Anarkali Kurta and Pant Set with Dupatta | Printed Kurta Set | Women Kurta Sets |",
+      "store": "Amazon",
+      "category": "Fashion",
+      "est_commission_pct": 9.0,
+      "price": 587,
+      "price_str": "₹587",
+      "original_str": "₹2,999",
+      "discount": 80,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/91xmm3LdpsL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0H1HNFN31?tag=smartdealh0b9-21",
+      "score": 139,
+      "checked_at": "2026-12-13T13:27:10.550Z",
+      "posted_at": "2026-12-13 18:59 IST"
+    },
+    {
+      "asin": "B08B5VL1SP",
+      "title": "Osaka­® 10\" (25.4 cm) Professional LED Ring Light with Tripod Stand for Mobile Phones & Camera, 3 Color Temperature Mode Dimmable Lighting for Photo Shoot YouTube Video Shooting",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 979,
+      "price_str": "₹979",
+      "original_str": "₹7,500",
+      "discount": 87,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71oxLyQ3VIL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B08B5VL1SP?tag=smartdealh0b9-21",
+      "score": 123,
+      "checked_at": "2026-12-13T13:21:28.086Z",
+      "posted_at": "2026-12-13 18:59 IST"
+    },
     {
       "asin": "B0DSFTRX77",
       "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable), Black",
