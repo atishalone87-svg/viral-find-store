@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-13 14:26 IST",
+  "updated_at": "2026-12-13 16:04 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DSFTRX77",
+      "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable), Black",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 637,
+      "price_str": "₹637",
+      "original_str": "₹3,499",
+      "discount": 82,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61bB+v8qJqL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DSFTRX77?tag=smartdealh0b9-21",
+      "score": 118,
+      "checked_at": "2026-12-13T09:51:32.581Z",
+      "posted_at": "2026-12-13 16:04 IST"
+    },
+    {
+      "asin": "B097G36XJ2",
+      "title": "Safari School Bag For Girls, Backpack For kids and children",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 599,
+      "price_str": "₹599",
+      "original_str": "₹1,999",
+      "discount": 70,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/81NF8H+d9wL._AC_UF480,480_SR480,480_.jpg",
+      "affiliate_url": "https://amazon.in/dp/B097G36XJ2?tag=smartdealh0b9-21",
+      "score": 116,
+      "checked_at": "2026-12-13T09:15:56.449Z",
+      "posted_at": "2026-12-13 16:04 IST"
+    },
     {
       "asin": "B097LC1DJ6",
       "title": "Safari Omega spacious/large laptop backpack with Raincover, college bag, travel bag for men and women",
