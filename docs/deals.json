@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-13 21:44 IST",
+  "updated_at": "2026-12-14 00:46 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B097JJ2CK6",
+      "title": "Safari Omega 30L Laptop Backpack, school bag for boys and girls, college bag, office bag, travel bag for men and women, Color- Black",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 325,
+      "price_str": "₹325",
+      "original_str": "₹3,396",
+      "discount": 90,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71maWXZscfL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B097JJ2CK6?tag=smartdealh0b9-21",
+      "score": 151,
+      "checked_at": "2026-12-13T18:47:43.667Z",
+      "posted_at": "2026-12-14 00:46 IST"
+    },
+    {
+      "asin": "B0B6P9PKD1",
+      "title": "Archer Tech Lab Recurve 200 Rubber Oil Finish Wired Gaming Mouse with Adjustable 12800 DPI and 7 Buttons, 13 Color Breathing RGB , Gaming Sensor with Ergonomic Design, Compatible with PC/Mac - Black",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 545,
+      "price_str": "₹545",
+      "original_str": "₹3,199",
+      "discount": 83,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61Ekp0Skz+L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0B6P9PKD1?tag=smartdealh0b9-21",
+      "score": 119,
+      "checked_at": "2026-12-13T14:45:45.342Z",
+      "posted_at": "2026-12-14 00:46 IST"
+    },
     {
       "asin": "B09GFY8JW8",
       "title": "Mumma's LIFE Tri-Ply Stainless Steel Induction Compatible Extra Deep Kadai with Stainless Steel Lid, 26cm, 4.1 Liter, (Silver)",
