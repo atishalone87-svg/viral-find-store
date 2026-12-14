@@ -300,17 +300,20 @@ def post_deal_to_telegram(deal: dict) -> dict:
         return {"ok": False, "error": "Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHANNEL"}
 
     store = deal.get("store") or "Amazon"
-    badge = "🔥 ALL-TIME LOW DEAL" if deal.get("is_all_time_low") else "⚡ HOT LOOT DEAL"
+    badge = f"🔥 {deal['discount']}% OFF" if deal.get("discount") else "✨ SPECIAL OFFER"
     title_esc = html.escape(deal["title"][:140])
     cat_esc = html.escape(deal["category"])
     orig = f"<s>{html.escape(deal['original_str'])}</s>" if deal.get("original_str") else ""
+    time_stamp = datetime.now(IST).strftime("%d/%m/%Y %H:%M IST")
 
     caption = (
-        f"<b>{badge} • {deal['discount']}% OFF</b>\n"
+        f"<b>{badge}</b>\n"
         f"<i>{html.escape(store)} • {cat_esc}</i>\n\n"
         f"🛍️ <b>{title_esc}</b>\n\n"
-        f"💰 <b>Offer Price: {html.escape(deal['price_str'])}</b>  {orig}\n\n"
-        f"👉 <a href=\"{deal['affiliate_url']}\">Grab Deal on {html.escape(store)} Now</a>\n"
+        f"💰 <b>Deal Price: {html.escape(deal['price_str'])}</b> {orig}\n\n"
+        f"👉 <a href=\"{deal['affiliate_url']}\">Check Product on {html.escape(store)}</a>\n"
+        f"🕒 <i>Price as of {time_stamp}. May vary or expire.</i>\n\n"
+        f"📢 <i>#Ad #AmazonAssociate • As an Amazon Associate I earn from qualifying purchases.</i>\n"
         f'🔔 Join <a href="https://t.me/hotdealalert2026">Shopping Deal Alert</a>'
     )
 
@@ -356,14 +359,18 @@ def post_deal_to_whatsapp(deal: dict) -> dict:
         return {"skipped": True, "reason": "WHAPI_TOKEN or WHATSAPP_CHANNEL_ID not set"}
 
     store = deal.get("store") or "Amazon"
-    badge = "🔥 ALL-TIME LOW DEAL" if deal.get("is_all_time_low") else "⚡ HOT LOOT DEAL"
+    badge = f"🔥 {deal['discount']}% OFF" if deal.get("discount") else "✨ SPECIAL OFFER"
     orig = f"  ~{deal['original_str']}~" if deal.get("original_str") else ""
+    time_stamp = datetime.now(IST).strftime("%d/%m/%Y %H:%M IST")
+
     caption = (
-        f"*{badge} • {deal['discount']}% OFF*\n"
+        f"*{badge}*\n"
         f"_{store} • {deal['category']}_\n\n"
         f"🛍️ *{deal['title'][:140]}*\n\n"
-        f"💰 *Offer Price: {deal['price_str']}*{orig}\n\n"
-        f"👉 Grab Deal on {store}: {deal['affiliate_url']}\n"
+        f"💰 *Deal Price: {deal['price_str']}*{orig}\n\n"
+        f"👉 Check Product on {store}: {deal['affiliate_url']}\n"
+        f"🕒 _Price as of {time_stamp}. May vary or expire._\n\n"
+        f"📢 _#Ad #AmazonAssociate • As an Amazon Associate I earn from qualifying purchases._\n"
         f"🔔 *Shopping Deal Alert*"
     )
     headers = {
