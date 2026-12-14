@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-14 07:15 IST",
+  "updated_at": "2026-12-14 10:25 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0F63C5QPP",
+      "title": "FY0900 (HEPA Filter) for Philips Air purifier models AC0920",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 1570,
+      "price_str": "₹1,570",
+      "original_str": "₹2,495",
+      "discount": 37,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/81pXWX2QIQL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0F63C5QPP?tag=smartdealh0b9-21",
+      "score": 103,
+      "checked_at": "2026-12-14T04:01:56.144Z",
+      "posted_at": "2026-12-14 10:25 IST"
+    },
+    {
+      "asin": "B09N9FGMH7",
+      "title": "eo Pen Stand Desk Organiser with Glasses Holder & Self Watering Plant Pot Desk Station For Office School Stationery Supply (Black)",
+      "store": "Amazon",
+      "category": "Office & Desk",
+      "est_commission_pct": 7.0,
+      "price": 379,
+      "price_str": "₹379",
+      "original_str": "₹999",
+      "discount": 62,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/51aqm8DHdOL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B09N9FGMH7?tag=smartdealh0b9-21",
+      "score": 102,
+      "checked_at": "2026-11-21T19:08:55.891Z",
+      "posted_at": "2026-12-14 10:25 IST"
+    },
     {
       "asin": "B0DKNY8GFP",
       "title": "Boldfit Hoodies for Men Stylish Sweat Shirt Men Winter Jacket for Men Winter Wear for Men Thermal Insulation Mens Jacket Full Zipper Pullover for Men ...",
