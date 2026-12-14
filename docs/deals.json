@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-14 16:28 IST",
+  "updated_at": "2026-12-14 19:29 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0B6RJSH2S",
+      "title": "Milton Ernesto Inner Stainless Steel Jr. Casserole Set of 3 (420 ml, 850 ml, 1.43 litres), Red | Easy to Carry | Serving | Stackable",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 793,
+      "price_str": "₹793",
+      "original_str": "₹2,999",
+      "discount": 74,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/712wStylzYL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0B6RJSH2S?tag=smartdealh0b9-21",
+      "score": 125,
+      "checked_at": "2026-12-14T11:34:58.386Z",
+      "posted_at": "2026-12-14 19:29 IST"
+    },
+    {
+      "asin": "B0D44LQZCH",
+      "title": "atomberg Studio+ Exhaust Fan for bathroom | 150mm | BLDC Motor | Easy to Clean | 1+1 Year Warranty (Gloss White)",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹3,640",
+      "discount": 59,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/41SxRAtBqvL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D44LQZCH?tag=smartdealh0b9-21",
+      "score": 125,
+      "checked_at": "2026-12-14T08:56:13.453Z",
+      "posted_at": "2026-12-14 19:29 IST"
+    },
     {
       "asin": "B0H95243HY",
       "title": "Beetel Power Bank Volte PB35N Nano 20000mAh 35W with Built-in Type C Cable | USB Type C & A port|Multi Prot...",
@@ -783,40 +817,6 @@
       "score": 131,
       "checked_at": "2026-12-11T16:45:13.060Z",
       "posted_at": "2026-12-12 00:59 IST"
-    },
-    {
-      "asin": "B0CHYMQN9Y",
-      "title": "Gear Elevate Faux Leather 20L Water Resistant Anti-Theft Laptop Bag/Backpack/Office Bag with RainCover for Men/Women (Pink)",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 689,
-      "price_str": "₹689",
-      "original_str": "₹3,999",
-      "discount": 83,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61CzlxlfJKL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0CHYMQN9Y?tag=smartdealh0b9-21",
-      "score": 144,
-      "checked_at": "2026-12-09T22:28:25.305Z",
-      "posted_at": "2026-12-11 22:51 IST"
-    },
-    {
-      "asin": "B0CGM2H1FK",
-      "title": "Lifelong Trimmer for Men 3-in-1 Grooming Kit - Cordless Rechargeable for Beard, Nose & Ear and Precision Trimming - 7 Length Settings - Effortless Sha...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 769,
-      "price_str": "₹769",
-      "original_str": "₹3,999",
-      "discount": 81,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71IqqLiCi2L.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0CGM2H1FK?tag=smartdealh0b9-21",
-      "score": 132,
-      "checked_at": "2026-12-11T08:31:18.659Z",
-      "posted_at": "2026-12-11 22:51 IST"
     }
   ]
 }
