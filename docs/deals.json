@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-14 03:45 IST",
+  "updated_at": "2026-12-14 07:15 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DKNY8GFP",
+      "title": "Boldfit Hoodies for Men Stylish Sweat Shirt Men Winter Jacket for Men Winter Wear for Men Thermal Insulation Mens Jacket Full Zipper Pullover for Men ...",
+      "store": "Amazon",
+      "category": "Fashion",
+      "est_commission_pct": 9.0,
+      "price": 549,
+      "price_str": "₹549",
+      "original_str": "₹1,499",
+      "discount": 63,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/81DINKHLh7L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DKNY8GFP?tag=smartdealh0b9-21",
+      "score": 107,
+      "checked_at": "2026-12-13T18:00:32.714Z",
+      "posted_at": "2026-12-14 07:15 IST"
+    },
+    {
+      "asin": "B08698TW6X",
+      "title": "Olay Night Cream: Regenerist Retinol 24 Moisturiser, 50 g",
+      "store": "Amazon",
+      "category": "Beauty & Grooming",
+      "est_commission_pct": 7.5,
+      "price": 704,
+      "price_str": "₹704",
+      "original_str": "₹1,999",
+      "discount": 65,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61bfztozHgL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B08698TW6X?tag=smartdealh0b9-21",
+      "score": 107,
+      "checked_at": "2026-12-11T06:54:18.793Z",
+      "posted_at": "2026-12-14 07:15 IST"
+    },
     {
       "asin": "B0DB5RV1YQ",
       "title": "Samsung Original 45W Type-C Travel Adaptor with Cable, Black",
