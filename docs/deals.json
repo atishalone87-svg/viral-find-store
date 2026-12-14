@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-15 01:00 IST",
+  "updated_at": "2026-12-15 03:44 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FZ9RSSWZ",
+      "title": "Noise Newly Launched Buds Connect 3 Truly Wireless Earbuds with 40H of Playtime, Quad Mic with ENC, Low Latency, 10mm Driver, BT V5.4(Dusty Rose)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1199,
+      "price_str": "₹1,199",
+      "original_str": "₹3,999",
+      "discount": 70,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51WcuBjELQL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FZ9RSSWZ?tag=smartdealh0b9-21",
+      "score": 113,
+      "checked_at": "2026-12-14T12:00:00.923Z",
+      "posted_at": "2026-12-15 03:44 IST"
+    },
+    {
+      "asin": "B0DDTXN81G",
+      "title": "Skechers Men's GO Run CONSISTENT Running Shoe",
+      "store": "Amazon",
+      "category": "Footwear",
+      "est_commission_pct": 9.0,
+      "price": 1980,
+      "price_str": "₹1,980",
+      "original_str": "₹5,499",
+      "discount": 64,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/81nvi4v4+mL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DDTXN81G?tag=smartdealh0b9-21",
+      "score": 108,
+      "checked_at": "2026-12-14T04:59:38.248Z",
+      "posted_at": "2026-12-15 03:44 IST"
+    },
     {
       "asin": "B0BMVVH1X9",
       "title": "Boult Newly Launched Dive+ with 1.85\" HD Display, Bluetooth Calling Smartwatch, 500 Nits Brightness, 7 Days Battery Life, 150+ Watch Faces, 100+ Sport Modes, IP68 Waterproof Smart Watch (ICY Blue)",
@@ -783,40 +817,6 @@
       "score": 121,
       "checked_at": "2026-12-11T13:29:33.017Z",
       "posted_at": "2026-12-12 10:08 IST"
-    },
-    {
-      "asin": "B0BJPVVVRN",
-      "title": "ZEBRONICS Juke BAR 100A Compact Soundbar with Subwoofer, 60W RMS Output, Powerful Bass, Glossy Design, HDMI ARC, Coaxial, Bluetooth 5.0, AUX, LED Indicator and Remote Control",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1113,
-      "price_str": "₹1,113",
-      "original_str": "₹8,999",
-      "discount": 88,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51nSQFdOM+L.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0BJPVVVRN?tag=smartdealh0b9-21",
-      "score": 139,
-      "checked_at": "2026-12-12T01:09:35.401Z",
-      "posted_at": "2026-12-12 07:12 IST"
-    },
-    {
-      "asin": "B0D44YBJZM",
-      "title": "atomberg Studio+ Exhaust Fan (150mm) with BLDC Motor | Easy to Clean | 1+1 Year Warranty (Gloss Black) | Noiseless | High Air Suction",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 1499,
-      "price_str": "₹1,499",
-      "original_str": "₹3,640",
-      "discount": 59,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/31oDxMqonaL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0D44YBJZM?tag=smartdealh0b9-21",
-      "score": 125,
-      "checked_at": "2026-12-11T15:26:25.286Z",
-      "posted_at": "2026-12-12 07:12 IST"
     }
   ]
 }
