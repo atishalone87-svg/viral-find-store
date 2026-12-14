@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-14 13:56 IST",
+  "updated_at": "2026-12-14 16:28 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0H95243HY",
+      "title": "Beetel Power Bank Volte PB35N Nano 20000mAh 35W with Built-in Type C Cable | USB Type C & A port|Multi Prot...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹5,999",
+      "discount": 75,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51re469ymiL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0H95243HY?tag=smartdealh0b9-21",
+      "score": 126,
+      "checked_at": "2026-12-14T10:40:08.306Z",
+      "posted_at": "2026-12-14 16:28 IST"
+    },
+    {
+      "asin": "B000I9RZOW",
+      "title": "Intex Inflatable Kids Bath Tub, 3 Ft (Multicolor)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 225,
+      "price_str": "₹225",
+      "original_str": "₹915",
+      "discount": 75,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61RKLAq2k5L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B000I9RZOW?tag=smartdealh0b9-21",
+      "score": 126,
+      "checked_at": "2026-12-14T10:16:15.803Z",
+      "posted_at": "2026-12-14 16:28 IST"
+    },
     {
       "asin": "B0FJ69MJ5Y",
       "title": "Billebon Gel Infused Memory Foam Neck Pillow, Travel Pillow with Adjustable Velcro Straps, Neck Pillow for Travelling & Flight Travel, Ergonomic Suppo...",
@@ -783,38 +817,6 @@
       "score": 132,
       "checked_at": "2026-12-11T08:31:18.659Z",
       "posted_at": "2026-12-11 22:51 IST"
-    },
-    {
-      "asin": "B0D1MMF994",
-      "title": "Sulfar Foldable Ladder 5 Steps, Home Ladder Folding Step Stool with Wide Anti-Slip Pedal, Adults Folding Sturdy Steel Ladder for Home, Kitchen, Garden...",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 750,
-      "price_str": "₹750",
-      "original_str": "₹13,195",
-      "discount": 94,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51Lxn0FTp6L.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0D1MMF994?tag=smartdealh0b9-21",
-      "score": 160,
-      "checked_at": "2026-12-10T19:57:23.711Z",
-      "posted_at": "2026-12-11 22:01 IST"
-    },
-    {
-      "asin": "B0BYDWD4VL",
-      "title": "HP 330 15.6-inch Laptop Backpack/Trolley Pass-Through; Padded Back Panel; Padded air mesh Panel/Hand wash and air Dry/1 Year Limited Warranty (793A7AA)",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 382,
-      "price_str": "₹382",
-      "original_str": "₹2,999",
-      "discount": 87,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/A1KwlpA8pTL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0BYDWD4VL?tag=smartdealh0b9-21",
-      "score": 148,
-      "checked_at": "2026-12-10T08:24:55.834Z",
-      "posted_at": "2026-12-11 22:01 IST"
     }
   ]
 }
