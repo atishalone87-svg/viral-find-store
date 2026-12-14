@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-14 10:25 IST",
+  "updated_at": "2026-12-14 13:56 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FJ69MJ5Y",
+      "title": "Billebon Gel Infused Memory Foam Neck Pillow, Travel Pillow with Adjustable Velcro Straps, Neck Pillow for Travelling & Flight Travel, Ergonomic Suppo...",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 384,
+      "price_str": "₹384",
+      "original_str": "₹1,999",
+      "discount": 81,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71qW0TuefSL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FJ69MJ5Y?tag=smartdealh0b9-21",
+      "score": 142,
+      "checked_at": "2026-12-14T05:50:46.381Z",
+      "posted_at": "2026-12-14 13:56 IST"
+    },
+    {
+      "asin": "B0FWKTKV2D",
+      "title": "Trajectory Travel Neck Pillow Memory Foam with Eye Mask and Carry Bag 3in1 Combo for Sleeping in Airplane Flight, Cab, Car, Train, Bus for Men and Wom...",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 384,
+      "price_str": "₹384",
+      "original_str": "₹1,200",
+      "discount": 68,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51atT9ejaDL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FWKTKV2D?tag=smartdealh0b9-21",
+      "score": 129,
+      "checked_at": "2026-12-14T07:44:06.198Z",
+      "posted_at": "2026-12-14 13:56 IST"
+    },
     {
       "asin": "B0F63C5QPP",
       "title": "FY0900 (HEPA Filter) for Philips Air purifier models AC0920",
@@ -780,22 +814,6 @@
       "affiliate_url": "https://www.amazon.in/dp/B0BYDWD4VL?tag=smartdealh0b9-21",
       "score": 148,
       "checked_at": "2026-12-10T08:24:55.834Z",
-      "posted_at": "2026-12-11 22:01 IST"
-    },
-    {
-      "asin": "B097JMG6HN",
-      "title": "Safari Crescent 8 Wheels 76cm Large Check-in Trolley Bag Hard Case Polycarbonate 360 Degree Wheeling System Luggage, Travel Bag, Suitcase for Travel, ...",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 1999,
-      "price_str": "₹1,999",
-      "original_str": "₹14,799",
-      "discount": 86,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/711UCTkp-3L.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B097JMG6HN?tag=smartdealh0b9-21",
-      "score": 147,
-      "checked_at": "2026-12-04T15:03:17.359Z",
       "posted_at": "2026-12-11 22:01 IST"
     }
   ]
