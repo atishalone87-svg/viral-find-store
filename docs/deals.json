@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-14 19:29 IST",
+  "updated_at": "2026-12-14 22:14 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DMKDY515",
+      "title": "Frido Travel Neck Pillow | Premium Memory Foam Neck Pillow for Flight Travel, Car Sleeping | Adjustable Head Rest, Neck Rest Travelling Pillow for Hea...",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 999,
+      "price_str": "₹999",
+      "original_str": "₹3,599",
+      "discount": 72,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61+HVFyrq9L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DMKDY515?tag=smartdealh0b9-21",
+      "score": 123,
+      "checked_at": "2026-12-14T09:55:03.642Z",
+      "posted_at": "2026-12-14 22:14 IST"
+    },
+    {
+      "asin": "B0BW8RVQ3V",
+      "title": "boAt Newly Launched Nirvana Ion with 120 HRS Playback(24hrs/Charge), Crystal Bionic Sound with Dual EQ Modes, Quad Mics ENx™ Technology, Beast™ Mode(60ms Low Latency), in Ear Detection(Ivory White)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1179,
+      "price_str": "₹1,179",
+      "original_str": "₹7,990",
+      "discount": 85,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71eTMdfGiwL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0BW8RVQ3V?tag=smartdealh0b9-21",
+      "score": 121,
+      "checked_at": "2026-12-14T08:37:03.286Z",
+      "posted_at": "2026-12-14 22:14 IST"
+    },
     {
       "asin": "B0B6RJSH2S",
       "title": "Milton Ernesto Inner Stainless Steel Jr. Casserole Set of 3 (420 ml, 850 ml, 1.43 litres), Red | Easy to Carry | Serving | Stackable",
@@ -783,40 +817,6 @@
       "score": 129,
       "checked_at": "2026-12-11T07:18:38.039Z",
       "posted_at": "2026-12-12 03:44 IST"
-    },
-    {
-      "asin": "B0D7MGVHSP",
-      "title": "boAt Rockerz 261 Pro in-Ear Neckband(Lazer Lime)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 595,
-      "price_str": "₹595",
-      "original_str": "₹5,999",
-      "discount": 90,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61xfErnLs2L.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0D7MGVHSP?tag=smartdealh0b9-21",
-      "score": 133,
-      "checked_at": "2026-12-11T18:17:08.727Z",
-      "posted_at": "2026-12-12 00:59 IST"
-    },
-    {
-      "asin": "B015C716BW",
-      "title": "Classic 25 ltrs Charcoal Grey and Grey Casual Backpack (BKPCAMPS83804)",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 389,
-      "price_str": "₹389",
-      "original_str": "₹1,299",
-      "discount": 70,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/91TawyI3UHL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B015C716BW?tag=smartdealh0b9-21",
-      "score": 131,
-      "checked_at": "2026-12-11T16:45:13.060Z",
-      "posted_at": "2026-12-12 00:59 IST"
     }
   ]
 }
