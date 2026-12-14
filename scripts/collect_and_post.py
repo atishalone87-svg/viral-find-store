@@ -313,7 +313,7 @@ def post_deal_to_telegram(deal: dict) -> dict:
         f"💰 <b>Deal Price: {html.escape(deal['price_str'])}</b> {orig}\n\n"
         f"👉 <a href=\"{deal['affiliate_url']}\">Check Product on {html.escape(store)}</a>\n"
         f"🕒 <i>Price as of {time_stamp}. May vary or expire.</i>\n\n"
-        f"📢 <i>#Ad #AmazonAssociate • As an Amazon Associate I earn from qualifying purchases.</i>\n"
+        f"📢 <i>#Ad #Sponsored</i>\n"
         f'🔔 Join <a href="https://t.me/hotdealalert2026">Shopping Deal Alert</a>'
     )
 
@@ -370,7 +370,7 @@ def post_deal_to_whatsapp(deal: dict) -> dict:
         f"💰 *Deal Price: {deal['price_str']}*{orig}\n\n"
         f"👉 Check Product on {store}: {deal['affiliate_url']}\n"
         f"🕒 _Price as of {time_stamp}. May vary or expire._\n\n"
-        f"📢 _#Ad #AmazonAssociate • As an Amazon Associate I earn from qualifying purchases._\n"
+        f"📢 _#Ad #Sponsored_\n"
         f"🔔 *Shopping Deal Alert*"
     )
     headers = {
