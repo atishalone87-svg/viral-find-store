@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-15 16:21 IST",
+  "updated_at": "2026-12-15 19:16 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0BY2R2FG3",
+      "title": "Fire-Boltt Phoenix Ultra Luxury Stainless Steel, Bluetooth Calling Smartwatch, AI Voice Assistant, Metal Body with 120+ Sports Modes, SpO2, Heart Rate Monitoring (Silver)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1199,
+      "price_str": "₹1,199",
+      "original_str": "₹12,499",
+      "discount": 90,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/713cYT-0HxL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0BY2R2FG3?tag=smartdealh0b9-21",
+      "score": 126,
+      "checked_at": "2026-12-15T12:30:54.626Z",
+      "posted_at": "2026-12-15 19:16 IST"
+    },
+    {
+      "asin": "B07G7M7LSV",
+      "title": "Beurer TS15 Ecologic+ Heated Underblanket | Double Electric Blanket with Elastic Straps for a Non-Slip fit it to Your Mattress | Easy-to-use | Machine...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1190,
+      "price_str": "₹1,190",
+      "original_str": "₹5,500",
+      "discount": 78,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51b7yOlT+qL._AC_UF350,350_QL50_.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07G7M7LSV?tag=smartdealh0b9-21",
+      "score": 121,
+      "checked_at": "2026-12-15T13:39:33.407Z",
+      "posted_at": "2026-12-15 19:16 IST"
+    },
     {
       "asin": "B0H7SQKWTR",
       "title": "Boldfit Running Shoes for Man Comfortable Sports Shoes for Men Running Lightweight Gym Shoe for Men Workout Soft Cushioned Walking Shoe for Man Anti S...",
@@ -783,40 +817,6 @@
       "score": 118,
       "checked_at": "2026-12-12T12:05:40.126Z",
       "posted_at": "2026-12-13 00:47 IST"
-    },
-    {
-      "asin": "B0BNQDLGMR",
-      "title": "LG 24 inch (60.4 cm) IPS FHD (1920 x 1080), HDR 10, Height Adjust, Display Port, HDMI, AMD FreeSync, 75 Hz Refresh, Black Color - 24MP450",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1699,
-      "price_str": "₹1,699",
-      "original_str": "₹17,100",
-      "discount": 90,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/715UBPm7hXL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0BNQDLGMR?tag=smartdealh0b9-21",
-      "score": 141,
-      "checked_at": "2026-12-12T14:48:44.144Z",
-      "posted_at": "2026-12-12 21:44 IST"
-    },
-    {
-      "asin": "B0FCXYN4T2",
-      "title": "Amazon Basics Power Bank, 10000mAh, 35W Nano, Built-in Type C Cable, 2 Ports - Metallic Silver",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1128,
-      "price_str": "₹1,128",
-      "original_str": "₹3,499",
-      "discount": 68,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51FjR4KaCrL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0FCXYN4T2?tag=smartdealh0b9-21",
-      "score": 119,
-      "checked_at": "2026-12-12T14:51:59.906Z",
-      "posted_at": "2026-12-12 21:44 IST"
     }
   ]
 }
