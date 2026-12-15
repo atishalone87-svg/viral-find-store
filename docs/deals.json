@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-15 10:13 IST",
+  "updated_at": "2026-12-15 13:29 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0F13WLK8B",
+      "title": "zealsound Gaming Condenser Microphone, Podcast Mic with Boom Arm for Phone/PC/PS4/PS5, USB Microphone for Recording/YouTube/Streaming, Headphone Outpu...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1299,
+      "price_str": "₹1,299",
+      "original_str": "₹5,998",
+      "discount": 78,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71skKt7oraL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0F13WLK8B?tag=smartdealh0b9-21",
+      "score": 129,
+      "checked_at": "2026-12-15T07:37:53.079Z",
+      "posted_at": "2026-12-15 13:29 IST"
+    },
+    {
+      "asin": "B0764M9QVV",
+      "title": "Head & Shoulders , Anti Dandruff Shampoo, Cool Menthol , 1 L",
+      "store": "Amazon",
+      "category": "Beauty & Grooming",
+      "est_commission_pct": 7.5,
+      "price": 381,
+      "price_str": "₹381",
+      "original_str": "₹930",
+      "discount": 59,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61rkIBaYLkL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0764M9QVV?tag=smartdealh0b9-21",
+      "score": 101,
+      "checked_at": "2026-12-15T03:34:49.791Z",
+      "posted_at": "2026-12-15 13:29 IST"
+    },
     {
       "asin": "B0CH3G9VR2",
       "title": "boAt Newly Lauched Aavante Bar 490 Bluetooth Soundbar 10W RMS Signature Sound,2.0 Channel,BTv5.1,Dual Full-Range Drivers, AUX, TF Card, USB, Upto 7 Hr...",
@@ -783,40 +817,6 @@
       "score": 119,
       "checked_at": "2026-12-12T12:21:28.458Z",
       "posted_at": "2026-12-12 18:55 IST"
-    },
-    {
-      "asin": "B07TKFBKHC",
-      "title": "Canon PIXMA GM2070 Single Function Wi-Fi Mono Ink Tank Printer with Auto-Duplex Printing and Networking (Black)",
-      "store": "Amazon",
-      "category": "Office & Desk",
-      "est_commission_pct": 7.0,
-      "price": 3015,
-      "price_str": "₹3,015",
-      "original_str": "₹14,299",
-      "discount": 79,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71nlFMuiyML.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B07TKFBKHC?tag=smartdealh0b9-21",
-      "score": 116,
-      "checked_at": "2026-12-10T06:41:45.632Z",
-      "posted_at": "2026-12-12 15:57 IST"
-    },
-    {
-      "asin": "B09DF9F137",
-      "title": "SOLARA Premium Electric Kettle Xtra Large | 1.8L Double Wall 100% Stainless Steel BPA-Free Cool Touch Tea Kettle, Electric ke",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 1099,
-      "price_str": "₹1,099",
-      "original_str": "₹2,999",
-      "discount": 63,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71gYINtFWgL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B09DF9F137?tag=smartdealh0b9-21",
-      "score": 114,
-      "checked_at": "2026-12-07T05:04:55.266Z",
-      "posted_at": "2026-12-12 15:57 IST"
     }
   ]
 }
