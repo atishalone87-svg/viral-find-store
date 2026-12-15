@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-15 22:14 IST",
+  "updated_at": "2026-12-16 01:00 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B079HR6H53",
+      "title": "Puma Men Running Shoes",
+      "store": "Amazon",
+      "category": "Footwear",
+      "est_commission_pct": 9.0,
+      "price": 1098,
+      "price_str": "₹1,098",
+      "original_str": "₹6,999",
+      "discount": 84,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71p9cG4Vs9L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B079HR6H53?tag=smartdealh0b9-21",
+      "score": 143,
+      "checked_at": "2026-12-15T17:51:41.679Z",
+      "posted_at": "2026-12-16 01:00 IST"
+    },
+    {
+      "asin": "B07B99HJ85",
+      "title": "Timex Analog Champagne Dial Women&#39;s Watch - TWEL11414",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 997,
+      "price_str": "₹997",
+      "original_str": "₹2,695",
+      "discount": 63,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71aiukGRr5L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07B99HJ85?tag=smartdealh0b9-21",
+      "score": 114,
+      "checked_at": "2026-12-15T17:39:20.423Z",
+      "posted_at": "2026-12-16 01:00 IST"
+    },
     {
       "asin": "B0DXPNVSSB",
       "title": "boAt Airdopes 101v2, 35H Battery, ENx Tech, 13mm Drivers, ASAP Charge, Flex-Fit Ear Tips,Stream Ad Free Music via App Support, Bluetooth Earbuds, TWS ...",
@@ -783,40 +817,6 @@
       "score": 112,
       "checked_at": "2026-12-12T13:15:55.463Z",
       "posted_at": "2026-12-13 07:18 IST"
-    },
-    {
-      "asin": "B0F99BVW2V",
-      "title": "LiMETRO STEEL Foldable Clothes Drying Stand for Home & Outdoor | Portable Laundry Cloth Stand for Drying Clothes | Space-Saving, Durable & Easy Storag...",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 999,
-      "price_str": "₹999",
-      "original_str": "₹3,999",
-      "discount": 75,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51QMHfwFOrL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0F99BVW2V?tag=smartdealh0b9-21",
-      "score": 141,
-      "checked_at": "2026-12-12T19:34:29.481Z",
-      "posted_at": "2026-12-13 03:50 IST"
-    },
-    {
-      "asin": "B0F67KYF8J",
-      "title": "Safari Genius Alley Set of 3 (Cabin + Medium + Large) Trolley Bags Hard Case Polypropylene, 4 Wheels, 360 Degree Wheeling Luggage, Travel Bag, Suitcas...",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 4099,
-      "price_str": "₹4,099",
-      "original_str": "₹27,997",
-      "discount": 85,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71aF11LR0fL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0F67KYF8J?tag=smartdealh0b9-21",
-      "score": 113,
-      "checked_at": "2026-12-10T12:13:19.741Z",
-      "posted_at": "2026-12-13 03:50 IST"
     }
   ]
 }
