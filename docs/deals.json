@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-16 09:17 IST",
+  "updated_at": "2026-12-16 12:28 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0H429BQJF",
+      "title": "LAttitude By Provogue Meridian Medium Check-in Suitcase 65 cm 24 inch Polypropylene Hard Trolley, 8 Spinner Wheels, 2-Pock...",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 1329,
+      "price_str": "₹1,329",
+      "original_str": "₹12,999",
+      "discount": 90,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61lzOdpjinL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0H429BQJF?tag=smartdealh0b9-21",
+      "score": 151,
+      "checked_at": "2026-12-16T04:28:39.892Z",
+      "posted_at": "2026-12-16 12:28 IST"
+    },
+    {
+      "asin": "B0BJF863S1",
+      "title": "U.S. POLO ASSN. Men Shirt",
+      "store": "Amazon",
+      "category": "Fashion",
+      "est_commission_pct": 9.0,
+      "price": 860,
+      "price_str": "₹860",
+      "original_str": "₹2,399",
+      "discount": 64,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/81rZ2GSz-oL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0BJF863S1?tag=smartdealh0b9-21",
+      "score": 108,
+      "checked_at": "2026-12-16T06:40:52.348Z",
+      "posted_at": "2026-12-16 12:28 IST"
+    },
     {
       "asin": "B097GQ9HSX",
       "title": "Safari Oasis Neo Trolley Bag Medium Size, 65 cms Printed Hard Side Travel Bag for Men and Women, 8 Wheel Luggage Suitcase for Travelling",
@@ -783,40 +817,6 @@
       "score": 116,
       "checked_at": "2026-12-13T09:15:56.449Z",
       "posted_at": "2026-12-13 16:04 IST"
-    },
-    {
-      "asin": "B097LC1DJ6",
-      "title": "Safari Omega spacious/large laptop backpack with Raincover, college bag, travel bag for men and women",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 446,
-      "price_str": "₹446",
-      "original_str": "₹3,396",
-      "discount": 87,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/719r3dXYKsL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B097LC1DJ6?tag=smartdealh0b9-21",
-      "score": 130,
-      "checked_at": "2026-12-13T08:50:05.334Z",
-      "posted_at": "2026-12-13 14:26 IST"
-    },
-    {
-      "asin": "B097JM3NX5",
-      "title": "Safari Casual backpack 3 compartments, front pocket, bottle holder, School bags for boys & girls, College bag for women and men",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 547,
-      "price_str": "₹547",
-      "original_str": "₹3,775",
-      "discount": 86,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71j6kJgXK3L.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B097JM3NX5?tag=smartdealh0b9-21",
-      "score": 147,
-      "checked_at": "2026-12-13T07:41:22.735Z",
-      "posted_at": "2026-12-13 13:30 IST"
     }
   ]
 }
