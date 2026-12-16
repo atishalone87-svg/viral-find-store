@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-16 15:26 IST",
+  "updated_at": "2026-12-16 18:28 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DL3CH93D",
+      "title": "Portronics Tune Wireless Car Receiver, Converts Wired Auto Android & CarPlay to Wireless, USB Plug, Bluetooth Connectivity, Only for Cars with OEM Ins...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1462,
+      "price_str": "₹1,462",
+      "original_str": "₹4,999",
+      "discount": 71,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61m+BuuwS3L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DL3CH93D?tag=smartdealh0b9-21",
+      "score": 107,
+      "checked_at": "2026-12-16T10:14:52.239Z",
+      "posted_at": "2026-12-16 18:28 IST"
+    },
+    {
+      "asin": "B0GZJNSM67",
+      "title": "Crompton Siro Rechargeable Clip Fan 100MM | Safety Grill Design | Replaceable Battery | Type-C Charging | 360 Adjustable Rotation | Personal Cooling F...",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 807,
+      "price_str": "₹807",
+      "original_str": "₹1,899",
+      "discount": 58,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/512Ug3HXMqL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GZJNSM67?tag=smartdealh0b9-21",
+      "score": 101,
+      "checked_at": "2026-12-16T12:20:36.760Z",
+      "posted_at": "2026-12-16 18:28 IST"
+    },
     {
       "asin": "B0DPQTRP2M",
       "title": "Portronics Vayu 5.0 Rechargeable Tyre Inflator with Fast Inflation, Preset Modes, Digital Display, Flashlight Torch, Auto Shut-Off, Air Pump Compresso...",
@@ -783,40 +817,6 @@
       "score": 122,
       "checked_at": "2026-12-13T12:57:19.124Z",
       "posted_at": "2026-12-13 21:44 IST"
-    },
-    {
-      "asin": "B0H1HNFN31",
-      "title": "Nermosa Women Printed Anarkali Kurta and Pant Set with Dupatta | Printed Kurta Set | Women Kurta Sets |",
-      "store": "Amazon",
-      "category": "Fashion",
-      "est_commission_pct": 9.0,
-      "price": 587,
-      "price_str": "₹587",
-      "original_str": "₹2,999",
-      "discount": 80,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/91xmm3LdpsL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0H1HNFN31?tag=smartdealh0b9-21",
-      "score": 139,
-      "checked_at": "2026-12-13T13:27:10.550Z",
-      "posted_at": "2026-12-13 18:59 IST"
-    },
-    {
-      "asin": "B08B5VL1SP",
-      "title": "Osaka­® 10\" (25.4 cm) Professional LED Ring Light with Tripod Stand for Mobile Phones & Camera, 3 Color Temperature Mode Dimmable Lighting for Photo Shoot YouTube Video Shooting",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 979,
-      "price_str": "₹979",
-      "original_str": "₹7,500",
-      "discount": 87,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71oxLyQ3VIL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B08B5VL1SP?tag=smartdealh0b9-21",
-      "score": 123,
-      "checked_at": "2026-12-13T13:21:28.086Z",
-      "posted_at": "2026-12-13 18:59 IST"
     }
   ]
 }
