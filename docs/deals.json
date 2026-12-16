@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-16 18:28 IST",
+  "updated_at": "2026-12-16 21:16 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FG33G53K",
+      "title": "Amazon Brand - Jam & Honey Car Ride On for Kids | for 18+ Months | Push Car with Backrest | Steering Wheel | Horn | Indoor or Outdoor Toy | BIS Approved | Safe and Fun Toy",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 683,
+      "price_str": "₹683",
+      "original_str": "₹3,499",
+      "discount": 80,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71Kg08Tet3L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FG33G53K?tag=smartdealh0b9-21",
+      "score": 123,
+      "checked_at": "2026-12-16T13:28:48.595Z",
+      "posted_at": "2026-12-16 21:16 IST"
+    },
+    {
+      "asin": "B0GHL6RJC8",
+      "title": "Beetel Volte Series PB10 10000mAh Power Bank 22.5W Fast Charging | Triple Output QC3.0, PD3.0 & PPS | Pass Through Charging | Designed for Apple iPhon...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 599,
+      "price_str": "₹599",
+      "original_str": "₹3,999",
+      "discount": 85,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/51fQBrD3EiL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GHL6RJC8?tag=smartdealh0b9-21",
+      "score": 121,
+      "checked_at": "2026-12-16T13:10:30.879Z",
+      "posted_at": "2026-12-16 21:16 IST"
+    },
     {
       "asin": "B0DL3CH93D",
       "title": "Portronics Tune Wireless Car Receiver, Converts Wired Auto Android & CarPlay to Wireless, USB Plug, Bluetooth Connectivity, Only for Cars with OEM Ins...",
@@ -783,40 +817,6 @@
       "score": 119,
       "checked_at": "2026-12-13T14:45:45.342Z",
       "posted_at": "2026-12-14 00:46 IST"
-    },
-    {
-      "asin": "B09GFY8JW8",
-      "title": "Mumma's LIFE Tri-Ply Stainless Steel Induction Compatible Extra Deep Kadai with Stainless Steel Lid, 26cm, 4.1 Liter, (Silver)",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 740,
-      "price_str": "₹740",
-      "original_str": "₹3,599",
-      "discount": 79,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/514lSU6Ml2L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B09GFY8JW8?tag=smartdealh0b9-21",
-      "score": 122,
-      "checked_at": "2026-12-13T10:53:27.598Z",
-      "posted_at": "2026-12-13 21:44 IST"
-    },
-    {
-      "asin": "B0GBXYWX56",
-      "title": "AGARO 20-in-1 Multifunctional Cleaning Kit for Mobile, Laptop, DSLR Camera, PC, Tablet, Keyboard, Monitors, AirPods, Earphones, with Key Puller & Spra...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 399,
-      "price_str": "₹399",
-      "original_str": "₹1,395",
-      "discount": 71,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71wTl+LAMaL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GBXYWX56?tag=smartdealh0b9-21",
-      "score": 122,
-      "checked_at": "2026-12-13T12:57:19.124Z",
-      "posted_at": "2026-12-13 21:44 IST"
     }
   ]
 }
