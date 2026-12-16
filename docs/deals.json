@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-16 03:52 IST",
+  "updated_at": "2026-12-16 06:49 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FGK1B341",
+      "title": "BOXJOY Pack of 6 LARGE (60x80cm) Transparent Vacuum Storage Bags for Travelling Packing Clothes Blanket Pillows Cloth Space Saver Suction Vaccine Air ...",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 349,
+      "price_str": "₹349",
+      "original_str": "₹990",
+      "discount": 65,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71bJaYYZSYL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FGK1B341?tag=smartdealh0b9-21",
+      "score": 131,
+      "checked_at": "2026-12-15T22:34:08.429Z",
+      "posted_at": "2026-12-16 06:49 IST"
+    },
+    {
+      "asin": "B0FMS34SX5",
+      "title": "Ant Esports Glacius 240 AIO Liquid Cooler|2.8\" LCD Display|Intel LGA1851, AMD AM5|High-Performance FAN 2000 RPM, 86 CFM, 3.54",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 5369,
+      "price_str": "₹5,369",
+      "original_str": "₹13,899",
+      "discount": 61,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51EsFJdddEL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FMS34SX5?tag=smartdealh0b9-21",
+      "score": 94,
+      "checked_at": "2026-12-15T19:36:10.092Z",
+      "posted_at": "2026-12-16 06:49 IST"
+    },
     {
       "asin": "B0GW8P1Q4Z",
       "title": "KENT Digital Air Fryer 7L | 1500W | Bake, Grill & Roast | Up to 80% Less Oil Usage | 12 Preset Menu | Digital Display & Touch Control Panel | Glass Wi...",
@@ -783,40 +817,6 @@
       "score": 152,
       "checked_at": "2026-12-13T05:58:57.163Z",
       "posted_at": "2026-12-13 13:11 IST"
-    },
-    {
-      "asin": "B0D3DK779N",
-      "title": "boAt Newly Launched Airdopes 300 TWS in Ear Earbuds w/ 4 Mics AI-ENx, Spatial Audio, 50 hrs Playtime, Multipoint Connection, ASAP Charge, Beast Mode, ...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 850,
-      "price_str": "₹850",
-      "original_str": "₹6,490",
-      "discount": 87,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71h8UA-BVvL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0D3DK779N?tag=smartdealh0b9-21",
-      "score": 138,
-      "checked_at": "2026-12-13T04:26:58.509Z",
-      "posted_at": "2026-12-13 10:26 IST"
-    },
-    {
-      "asin": "B0BBVBCL3F",
-      "title": "boAt Newly Launched Aavante Bar Orion with 160W RMS boAt Signature Sound, 2.1 CH, BT v5.3, Multi-Compatibility Modes, Wired Subwoofer, EQ Controls, Dynamic LEDs & Master Remote Control(Premium Black)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 3252,
-      "price_str": "₹3,252",
-      "original_str": "₹21,990",
-      "discount": 85,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61qKiT8j2rL.jpg",
-      "affiliate_url": "https://www.amazon.in/dp/B0BBVBCL3F?tag=smartdealh0b9-21",
-      "score": 118,
-      "checked_at": "2026-12-13T04:24:55.868Z",
-      "posted_at": "2026-12-13 10:26 IST"
     }
   ]
 }
