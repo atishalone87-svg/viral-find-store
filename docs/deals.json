@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-16 21:16 IST",
+  "updated_at": "2026-12-17 00:20 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B09G2VTHQM",
+      "title": "AGARO Classic Portable Yogurt Maker, 1.2L Capacity, Electric, Automatic, Grey and White, Medium (33603)",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 479,
+      "price_str": "₹479",
+      "original_str": "₹1,295",
+      "discount": 63,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61zpxXJzuxL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B09G2VTHQM?tag=smartdealh0b9-21",
+      "score": 114,
+      "checked_at": "2026-12-16T18:44:35.527Z",
+      "posted_at": "2026-12-17 00:20 IST"
+    },
+    {
+      "asin": "B0FK5S3PF3",
+      "title": "Lenovo Yoga Bluetooth Silent Mouse, 3 Level DPI Adjustment, 36 Month Battery Life, Bluetooth 5.3, 3 Device Paring, Whisper Quiet, Programmable Buttons...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1398,
+      "price_str": "₹1,398",
+      "original_str": "₹3,690",
+      "discount": 62,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/41olSpZQfYL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FK5S3PF3?tag=smartdealh0b9-21",
+      "score": 98,
+      "checked_at": "2026-12-16T14:09:36.038Z",
+      "posted_at": "2026-12-17 00:20 IST"
+    },
     {
       "asin": "B0FG33G53K",
       "title": "Amazon Brand - Jam & Honey Car Ride On for Kids | for 18+ Months | Push Car with Backrest | Steering Wheel | Horn | Indoor or Outdoor Toy | BIS Approved | Safe and Fun Toy",
@@ -783,40 +817,6 @@
       "score": 107,
       "checked_at": "2026-12-13T19:12:13.183Z",
       "posted_at": "2026-12-14 03:45 IST"
-    },
-    {
-      "asin": "B097JJ2CK6",
-      "title": "Safari Omega 30L Laptop Backpack, school bag for boys and girls, college bag, office bag, travel bag for men and women, Color- Black",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 325,
-      "price_str": "₹325",
-      "original_str": "₹3,396",
-      "discount": 90,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71maWXZscfL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B097JJ2CK6?tag=smartdealh0b9-21",
-      "score": 151,
-      "checked_at": "2026-12-13T18:47:43.667Z",
-      "posted_at": "2026-12-14 00:46 IST"
-    },
-    {
-      "asin": "B0B6P9PKD1",
-      "title": "Archer Tech Lab Recurve 200 Rubber Oil Finish Wired Gaming Mouse with Adjustable 12800 DPI and 7 Buttons, 13 Color Breathing RGB , Gaming Sensor with Ergonomic Design, Compatible with PC/Mac - Black",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 545,
-      "price_str": "₹545",
-      "original_str": "₹3,199",
-      "discount": 83,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61Ekp0Skz+L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0B6P9PKD1?tag=smartdealh0b9-21",
-      "score": 119,
-      "checked_at": "2026-12-13T14:45:45.342Z",
-      "posted_at": "2026-12-14 00:46 IST"
     }
   ]
 }
