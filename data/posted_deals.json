@@ -636,6 +636,20 @@
       "price": "₹1,223",
       "discount": 41,
       "message_id": 2825
+    },
+    "981516242X": {
+      "ts": "2026-12-17T01:00:12.517467+00:00",
+      "title": "Penguin Select Classics: Wuthering Heights: (Original, Unabridged Classic, Premium Hardbound Collector's Edition, Ideal for Gifting)",
+      "price": "₹250",
+      "discount": 50,
+      "message_id": 2826
+    },
+    "B079KGC4NZ": {
+      "ts": "2026-12-17T01:00:19.668676+00:00",
+      "title": "NIVEA Body Lotion, Aloe Hydration, with Aloe Vera for Instant Hydration in Summer, for Men & Women, 400 ml",
+      "price": "₹329",
+      "discount": 45,
+      "message_id": 2827
     }
   }
 }
