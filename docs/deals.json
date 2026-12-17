@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-17 15:23 IST",
+  "updated_at": "2026-12-17 18:26 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DPCRJNXQ",
+      "title": "Amazon Basics Pro Series 6-in-1 USB HUB, USB-C PD 3, HDMI (4k@60Hz), USB 3.0-5 GBPS Data Transfer Speed, Aux 3.5, Docking Station with Instant Screen-...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1033,
+      "price_str": "₹1,033",
+      "original_str": "₹4,999",
+      "discount": 79,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61y9PaH9MaL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DPCRJNXQ?tag=smartdealh0b9-21",
+      "score": 107,
+      "checked_at": "2026-12-17T12:35:24.372Z",
+      "posted_at": "2026-12-17 18:26 IST"
+    },
+    {
+      "asin": "B0DWLXFQ97",
+      "title": "TIMEX Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 2197,
+      "price_str": "₹2,197",
+      "original_str": "₹4,995",
+      "discount": 56,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71xXHpWCVFL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DWLXFQ97?tag=smartdealh0b9-21",
+      "score": 74,
+      "checked_at": "2026-12-17T09:56:03.024Z",
+      "posted_at": "2026-12-17 18:26 IST"
+    },
     {
       "asin": "B0H3THB3MX",
       "title": "Cadlec HeatBlaze 2200W Infrared Cooktop Stove with Grill Rack for Barbecue, Crystal Glass Plate, Digital Display, Touch Control, Infrared Hot Plate (S...",
@@ -783,40 +817,6 @@
       "score": 121,
       "checked_at": "2026-12-14T08:37:03.286Z",
       "posted_at": "2026-12-14 22:14 IST"
-    },
-    {
-      "asin": "B0B6RJSH2S",
-      "title": "Milton Ernesto Inner Stainless Steel Jr. Casserole Set of 3 (420 ml, 850 ml, 1.43 litres), Red | Easy to Carry | Serving | Stackable",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 793,
-      "price_str": "₹793",
-      "original_str": "₹2,999",
-      "discount": 74,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/712wStylzYL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0B6RJSH2S?tag=smartdealh0b9-21",
-      "score": 125,
-      "checked_at": "2026-12-14T11:34:58.386Z",
-      "posted_at": "2026-12-14 19:29 IST"
-    },
-    {
-      "asin": "B0D44LQZCH",
-      "title": "atomberg Studio+ Exhaust Fan for bathroom | 150mm | BLDC Motor | Easy to Clean | 1+1 Year Warranty (Gloss White)",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 1499,
-      "price_str": "₹1,499",
-      "original_str": "₹3,640",
-      "discount": 59,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/41SxRAtBqvL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0D44LQZCH?tag=smartdealh0b9-21",
-      "score": 125,
-      "checked_at": "2026-12-14T08:56:13.453Z",
-      "posted_at": "2026-12-14 19:29 IST"
     }
   ]
 }
