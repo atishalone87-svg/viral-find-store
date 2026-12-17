@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-18 00:20 IST",
+  "updated_at": "2026-12-18 03:15 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B07QLY31PJ",
+      "title": "XYXX Men's Shuffle Micromodal Regular Fit Printed Antimicrobial Trunks with No Marks Waistband (Pack of 2)",
+      "store": "Amazon",
+      "category": "Fashion",
+      "est_commission_pct": 9.0,
+      "price": 375,
+      "price_str": "₹375",
+      "original_str": "₹738",
+      "discount": 49,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/81af6UcCoYS._AC_UY1100_.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07QLY31PJ?tag=smartdealh0b9-21",
+      "score": 108,
+      "checked_at": "2026-12-17T18:52:03.775Z",
+      "posted_at": "2026-12-18 03:15 IST"
+    },
+    {
+      "asin": "B0DYVK76PV",
+      "title": "MILTON Flora Regular Set Insulated Inner Steel Casserole for Roti 3Pc (750ml 1.25L & 2.1L) Hot Box for Kitchen, Hot Pot with Lid Chapati Box, Roti Cas...",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 883,
+      "price_str": "₹883",
+      "original_str": "₹1,570",
+      "discount": 44,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61MQpRWyCbL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DYVK76PV?tag=smartdealh0b9-21",
+      "score": 95,
+      "checked_at": "2026-11-23T04:28:39.524Z",
+      "posted_at": "2026-12-18 03:15 IST"
+    },
     {
       "asin": "B0BSF6XM3P",
       "title": "Bombay Shaving Company Perfume Valentine Day Gift For Men | Premium Fragrances for Men - 30ml x 3pcs | Gift for men/husband/boyfriend | Long Lasting Perfume Set For Men",
@@ -783,40 +817,6 @@
       "score": 110,
       "checked_at": "2026-12-15T01:07:03.485Z",
       "posted_at": "2026-12-15 07:14 IST"
-    },
-    {
-      "asin": "B0FZ9RSSWZ",
-      "title": "Noise Newly Launched Buds Connect 3 Truly Wireless Earbuds with 40H of Playtime, Quad Mic with ENC, Low Latency, 10mm Driver, BT V5.4(Dusty Rose)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1199,
-      "price_str": "₹1,199",
-      "original_str": "₹3,999",
-      "discount": 70,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51WcuBjELQL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FZ9RSSWZ?tag=smartdealh0b9-21",
-      "score": 113,
-      "checked_at": "2026-12-14T12:00:00.923Z",
-      "posted_at": "2026-12-15 03:44 IST"
-    },
-    {
-      "asin": "B0DDTXN81G",
-      "title": "Skechers Men's GO Run CONSISTENT Running Shoe",
-      "store": "Amazon",
-      "category": "Footwear",
-      "est_commission_pct": 9.0,
-      "price": 1980,
-      "price_str": "₹1,980",
-      "original_str": "₹5,499",
-      "discount": 64,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/81nvi4v4+mL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DDTXN81G?tag=smartdealh0b9-21",
-      "score": 108,
-      "checked_at": "2026-12-14T04:59:38.248Z",
-      "posted_at": "2026-12-15 03:44 IST"
     }
   ]
 }
