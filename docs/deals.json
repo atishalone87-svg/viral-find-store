@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-17 18:26 IST",
+  "updated_at": "2026-12-17 21:15 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DG2SCGSH",
+      "title": "Amazon Basics Pro Series Wireless Noise Cancelling ANC Over Ear Headphone | Bluetooth Headset | USB Charging | 10 m Paring Distance | 74 Hours Battery...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1442,
+      "price_str": "₹1,442",
+      "original_str": "₹3,499",
+      "discount": 59,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61+3Gvfw47L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DG2SCGSH?tag=smartdealh0b9-21",
+      "score": 95,
+      "checked_at": "2026-12-17T14:28:12.894Z",
+      "posted_at": "2026-12-17 21:15 IST"
+    },
+    {
+      "asin": "B0DB1TGBQT",
+      "title": "Milton Pro Cook Triply Stainless Steel 3 Litre ISI Certified Pressure Cooker with Inner Lid, Induction and Gas Friendly | Gasket Release System, 5 Yea...",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 2064,
+      "price_str": "₹2,064",
+      "original_str": "₹3,600",
+      "discount": 43,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61bZk9GxMhL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DB1TGBQT?tag=smartdealh0b9-21",
+      "score": 68,
+      "checked_at": "2026-12-17T11:05:55.238Z",
+      "posted_at": "2026-12-17 21:15 IST"
+    },
     {
       "asin": "B0DPCRJNXQ",
       "title": "Amazon Basics Pro Series 6-in-1 USB HUB, USB-C PD 3, HDMI (4k@60Hz), USB 3.0-5 GBPS Data Transfer Speed, Aux 3.5, Docking Station with Instant Screen-...",
@@ -783,40 +817,6 @@
       "score": 120,
       "checked_at": "2026-12-14T08:57:03.222Z",
       "posted_at": "2026-12-15 01:00 IST"
-    },
-    {
-      "asin": "B0DMKDY515",
-      "title": "Frido Travel Neck Pillow | Premium Memory Foam Neck Pillow for Flight Travel, Car Sleeping | Adjustable Head Rest, Neck Rest Travelling Pillow for Hea...",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 999,
-      "price_str": "₹999",
-      "original_str": "₹3,599",
-      "discount": 72,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61+HVFyrq9L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DMKDY515?tag=smartdealh0b9-21",
-      "score": 123,
-      "checked_at": "2026-12-14T09:55:03.642Z",
-      "posted_at": "2026-12-14 22:14 IST"
-    },
-    {
-      "asin": "B0BW8RVQ3V",
-      "title": "boAt Newly Launched Nirvana Ion with 120 HRS Playback(24hrs/Charge), Crystal Bionic Sound with Dual EQ Modes, Quad Mics ENx™ Technology, Beast™ Mode(60ms Low Latency), in Ear Detection(Ivory White)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1179,
-      "price_str": "₹1,179",
-      "original_str": "₹7,990",
-      "discount": 85,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71eTMdfGiwL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0BW8RVQ3V?tag=smartdealh0b9-21",
-      "score": 121,
-      "checked_at": "2026-12-14T08:37:03.286Z",
-      "posted_at": "2026-12-14 22:14 IST"
     }
   ]
 }
