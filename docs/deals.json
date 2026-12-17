@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-17 09:15 IST",
+  "updated_at": "2026-12-17 12:30 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FCG2GWNP",
+      "title": "Amazon Basics Pro Series in Ear Earphone with Mic | 3.5 mm Plug | Dual 10mm Dynamic Drivers | 4-Level Tuning Switch | OFC Flat Cable | 3.5mm Plug | fo...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1336,
+      "price_str": "₹1,336",
+      "original_str": "₹2,999",
+      "discount": 55,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61gTpW97dPL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FCG2GWNP?tag=smartdealh0b9-21",
+      "score": 106,
+      "checked_at": "2026-12-17T05:27:58.561Z",
+      "posted_at": "2026-12-17 12:30 IST"
+    },
+    {
+      "asin": "B0HBC19Y2D",
+      "title": "URBN MegaStack 25000mAh 100W Power Bank | Fast Charging Laptop Charger",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 3772,
+      "price_str": "₹3,772",
+      "original_str": "₹9,999",
+      "discount": 62,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71I4PedIrLL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0HBC19Y2D?tag=smartdealh0b9-21",
+      "score": 95,
+      "checked_at": "2026-12-17T05:19:25.086Z",
+      "posted_at": "2026-12-17 12:30 IST"
+    },
     {
       "asin": "B0DRPBPN54",
       "title": "Rabitat ZYLO Thermosteel Water Bottle - 2 Years Brand Warranty Mad Eye 550ml | Kids Water Bottle for School | Triple Layer Vacuum Insulated Flask | 20...",
@@ -783,40 +817,6 @@
       "score": 126,
       "checked_at": "2026-12-14T10:16:15.803Z",
       "posted_at": "2026-12-14 16:28 IST"
-    },
-    {
-      "asin": "B0FJ69MJ5Y",
-      "title": "Billebon Gel Infused Memory Foam Neck Pillow, Travel Pillow with Adjustable Velcro Straps, Neck Pillow for Travelling & Flight Travel, Ergonomic Suppo...",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 384,
-      "price_str": "₹384",
-      "original_str": "₹1,999",
-      "discount": 81,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71qW0TuefSL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FJ69MJ5Y?tag=smartdealh0b9-21",
-      "score": 142,
-      "checked_at": "2026-12-14T05:50:46.381Z",
-      "posted_at": "2026-12-14 13:56 IST"
-    },
-    {
-      "asin": "B0FWKTKV2D",
-      "title": "Trajectory Travel Neck Pillow Memory Foam with Eye Mask and Carry Bag 3in1 Combo for Sleeping in Airplane Flight, Cab, Car, Train, Bus for Men and Wom...",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 384,
-      "price_str": "₹384",
-      "original_str": "₹1,200",
-      "discount": 68,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51atT9ejaDL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FWKTKV2D?tag=smartdealh0b9-21",
-      "score": 129,
-      "checked_at": "2026-12-14T07:44:06.198Z",
-      "posted_at": "2026-12-14 13:56 IST"
     }
   ]
 }
