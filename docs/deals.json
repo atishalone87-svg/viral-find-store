@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-17 21:15 IST",
+  "updated_at": "2026-12-18 00:20 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0BSF6XM3P",
+      "title": "Bombay Shaving Company Perfume Valentine Day Gift For Men | Premium Fragrances for Men - 30ml x 3pcs | Gift for men/husband/boyfriend | Long Lasting Perfume Set For Men",
+      "store": "Amazon",
+      "category": "Beauty & Grooming",
+      "est_commission_pct": 7.5,
+      "price": 299,
+      "price_str": "₹299",
+      "original_str": "₹1,495",
+      "discount": 80,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61WgAKPNi1L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0BSF6XM3P?tag=smartdealh0b9-21",
+      "score": 122,
+      "checked_at": "2026-12-17T15:53:43.574Z",
+      "posted_at": "2026-12-18 00:20 IST"
+    },
+    {
+      "asin": "B09N3PWZB9",
+      "title": "CONTACTS Card Holder Authentic Minimalist Metal RFID Blocking Wallet with Cash Strap Slim Wallet (Black-New)",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 599,
+      "price_str": "₹599",
+      "original_str": "₹1,800",
+      "discount": 67,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/51uEDWIbtzS.jpg",
+      "affiliate_url": "https://amazon.in/dp/B09N3PWZB9?tag=smartdealh0b9-21",
+      "score": 113,
+      "checked_at": "2026-11-22T11:34:31.232Z",
+      "posted_at": "2026-12-18 00:20 IST"
+    },
     {
       "asin": "B0DG2SCGSH",
       "title": "Amazon Basics Pro Series Wireless Noise Cancelling ANC Over Ear Headphone | Bluetooth Headset | USB Charging | 10 m Paring Distance | 74 Hours Battery...",
@@ -783,40 +817,6 @@
       "score": 108,
       "checked_at": "2026-12-14T04:59:38.248Z",
       "posted_at": "2026-12-15 03:44 IST"
-    },
-    {
-      "asin": "B0BMVVH1X9",
-      "title": "Boult Newly Launched Dive+ with 1.85\" HD Display, Bluetooth Calling Smartwatch, 500 Nits Brightness, 7 Days Battery Life, 150+ Watch Faces, 100+ Sport Modes, IP68 Waterproof Smart Watch (ICY Blue)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1020,
-      "price_str": "₹1,020",
-      "original_str": "₹8,499",
-      "discount": 88,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71ilAZfYIlL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0BMVVH1X9?tag=smartdealh0b9-21",
-      "score": 124,
-      "checked_at": "2026-12-14T17:32:54.354Z",
-      "posted_at": "2026-12-15 01:00 IST"
-    },
-    {
-      "asin": "B0D7S9RF9N",
-      "title": "Toyzone Educational Rider-Blue|Ride-On Baby Car |Toy Car|Push Car|Swing Car |Kids Power Wheel Ride On Car for Children/Kids |Toy Baby Car",
-      "store": "Amazon",
-      "category": "Footwear",
-      "est_commission_pct": 9.0,
-      "price": 659,
-      "price_str": "₹659",
-      "original_str": "₹1,699",
-      "discount": 61,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61r0u-25IBL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0D7S9RF9N?tag=smartdealh0b9-21",
-      "score": 120,
-      "checked_at": "2026-12-14T08:57:03.222Z",
-      "posted_at": "2026-12-15 01:00 IST"
     }
   ]
 }
