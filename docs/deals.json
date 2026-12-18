@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-18 18:27 IST",
+  "updated_at": "2026-12-18 21:12 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0D181N2XW",
+      "title": "Avon Buke Bicycles Thrust 26T MTB Cycle for Adults | Wheel Size:26 inches | High-Tensile Steel Frame:17.5 inch | Rigid Fork | Matt Gloss Finish(White)",
+      "store": "Amazon",
+      "category": "Footwear",
+      "est_commission_pct": 9.0,
+      "price": 1819,
+      "price_str": "₹1,819",
+      "original_str": "₹19,999",
+      "discount": 91,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/717U0U6KiiL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D181N2XW?tag=smartdealh0b9-21",
+      "score": 142,
+      "checked_at": "2026-12-18T15:02:51.584Z",
+      "posted_at": "2026-12-18 21:12 IST"
+    },
     {
       "asin": "B0H6B1L8N1",
       "title": "GOBOULT Newly Launched Tenet Pro with ANC TWS Earbuds, 75H Playtime, Amp App Support, 32dB ANC, Quad Mic ENC, Dual Device Pairing, 13mm Driver Ear Bud...",
@@ -799,23 +816,6 @@
       "affiliate_url": "https://amazon.in/dp/B0BY2R2FG3?tag=smartdealh0b9-21",
       "score": 126,
       "checked_at": "2026-12-15T12:30:54.626Z",
-      "posted_at": "2026-12-15 19:16 IST"
-    },
-    {
-      "asin": "B07G7M7LSV",
-      "title": "Beurer TS15 Ecologic+ Heated Underblanket | Double Electric Blanket with Elastic Straps for a Non-Slip fit it to Your Mattress | Easy-to-use | Machine...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1190,
-      "price_str": "₹1,190",
-      "original_str": "₹5,500",
-      "discount": 78,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51b7yOlT+qL._AC_UF350,350_QL50_.jpg",
-      "affiliate_url": "https://amazon.in/dp/B07G7M7LSV?tag=smartdealh0b9-21",
-      "score": 121,
-      "checked_at": "2026-12-15T13:39:33.407Z",
       "posted_at": "2026-12-15 19:16 IST"
     }
   ]
