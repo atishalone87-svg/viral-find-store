@@ -776,6 +776,20 @@
       "price": "₹459",
       "discount": 69,
       "message_id": 2845
+    },
+    "B0CKDY33CV": {
+      "ts": "2026-12-18T09:52:17.468051+00:00",
+      "title": "Jack & Jones Men's Baseball Cap",
+      "price": "₹399",
+      "discount": 50,
+      "message_id": 2846
+    },
+    "B0HFKFJ637": {
+      "ts": "2026-12-18T09:52:25.900368+00:00",
+      "title": "Tata 1mg Egg White Protein Powder | 24g Protein | 5.6g BCAAs per Serve | Chocolate",
+      "price": "₹1,995",
+      "discount": 33,
+      "message_id": 2847
     }
   }
 }

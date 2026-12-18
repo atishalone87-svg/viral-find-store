@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-18 12:32 IST",
+  "updated_at": "2026-12-18 15:22 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0CKDY33CV",
+      "title": "Jack & Jones Men's Baseball Cap",
+      "store": "Amazon",
+      "category": "Fashion",
+      "est_commission_pct": 9.0,
+      "price": 399,
+      "price_str": "₹399",
+      "original_str": "₹799",
+      "discount": 50,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51Fr7G83qQL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0CKDY33CV?tag=smartdealh0b9-21",
+      "score": 109,
+      "checked_at": "2026-12-18T05:18:21.238Z",
+      "posted_at": "2026-12-18 15:22 IST"
+    },
+    {
+      "asin": "B0HFKFJ637",
+      "title": "Tata 1mg Egg White Protein Powder | 24g Protein | 5.6g BCAAs per Serve | Chocolate",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1995,
+      "price_str": "₹1,995",
+      "original_str": "₹2,995",
+      "discount": 33,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71RDqJ4S9SL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0HFKFJ637?tag=smartdealh0b9-21",
+      "score": 84,
+      "checked_at": "2026-12-18T05:26:13.998Z",
+      "posted_at": "2026-12-18 15:22 IST"
+    },
     {
       "asin": "B0H69QVCGL",
       "title": "GOBOULT Newly Launched Tenet Pro with ANC TWS Earbuds, 75H Playtime, Amp App Support, 32dB ANC, Quad Mic ENC, Dual Device Pairing, 13mm Driver Ear Bud...",
@@ -783,40 +817,6 @@
       "score": 113,
       "checked_at": "2026-12-15T08:59:06.335Z",
       "posted_at": "2026-12-15 16:21 IST"
-    },
-    {
-      "asin": "B0F13WLK8B",
-      "title": "zealsound Gaming Condenser Microphone, Podcast Mic with Boom Arm for Phone/PC/PS4/PS5, USB Microphone for Recording/YouTube/Streaming, Headphone Outpu...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1299,
-      "price_str": "₹1,299",
-      "original_str": "₹5,998",
-      "discount": 78,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71skKt7oraL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0F13WLK8B?tag=smartdealh0b9-21",
-      "score": 129,
-      "checked_at": "2026-12-15T07:37:53.079Z",
-      "posted_at": "2026-12-15 13:29 IST"
-    },
-    {
-      "asin": "B0764M9QVV",
-      "title": "Head & Shoulders , Anti Dandruff Shampoo, Cool Menthol , 1 L",
-      "store": "Amazon",
-      "category": "Beauty & Grooming",
-      "est_commission_pct": 7.5,
-      "price": 381,
-      "price_str": "₹381",
-      "original_str": "₹930",
-      "discount": 59,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61rkIBaYLkL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0764M9QVV?tag=smartdealh0b9-21",
-      "score": 101,
-      "checked_at": "2026-12-15T03:34:49.791Z",
-      "posted_at": "2026-12-15 13:29 IST"
     }
   ]
 }
