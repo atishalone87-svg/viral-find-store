@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-18 15:22 IST",
+  "updated_at": "2026-12-18 18:27 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0H6B1L8N1",
+      "title": "GOBOULT Newly Launched Tenet Pro with ANC TWS Earbuds, 75H Playtime, Amp App Support, 32dB ANC, Quad Mic ENC, Dual Device Pairing, 13mm Driver Ear Bud...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹6,999",
+      "discount": 79,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/81ZjY7nkyRL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0H6B1L8N1?tag=smartdealh0b9-21",
+      "score": 130,
+      "checked_at": "2026-12-18T11:42:05.593Z",
+      "posted_at": "2026-12-18 18:27 IST"
+    },
+    {
+      "asin": "B07LFPN1JY",
+      "title": "AmazonBasics Padded Zero Gravity Chair- (Blue, Iron)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 3959,
+      "price_str": "₹3,959",
+      "original_str": "₹9,500",
+      "discount": 58,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/81wQU-f9KmL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07LFPN1JY?tag=smartdealh0b9-21",
+      "score": 76,
+      "checked_at": "2026-12-18T08:20:01.654Z",
+      "posted_at": "2026-12-18 18:27 IST"
+    },
     {
       "asin": "B0CKDY33CV",
       "title": "Jack & Jones Men's Baseball Cap",
@@ -783,40 +817,6 @@
       "score": 121,
       "checked_at": "2026-12-15T13:39:33.407Z",
       "posted_at": "2026-12-15 19:16 IST"
-    },
-    {
-      "asin": "B0H7SQKWTR",
-      "title": "Boldfit Running Shoes for Man Comfortable Sports Shoes for Men Running Lightweight Gym Shoe for Men Workout Soft Cushioned Walking Shoe for Man Anti S...",
-      "store": "Amazon",
-      "category": "Footwear",
-      "est_commission_pct": 9.0,
-      "price": 1999,
-      "price_str": "₹1,999",
-      "original_str": "₹4,999",
-      "discount": 60,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61w3K5gi5fL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0H7SQKWTR?tag=smartdealh0b9-21",
-      "score": 119,
-      "checked_at": "2026-12-15T08:48:49.141Z",
-      "posted_at": "2026-12-15 16:21 IST"
-    },
-    {
-      "asin": "B0CRDRHHKR",
-      "title": "ASUS AP1601 Laptop Bag, 18L Storage capcity Backpack, Suitable for 16-inch Laptop (Grey)",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 495,
-      "price_str": "₹495",
-      "original_str": "₹1,499",
-      "discount": 67,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/91X4hbUrxiL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0CRDRHHKR?tag=smartdealh0b9-21",
-      "score": 113,
-      "checked_at": "2026-12-15T08:59:06.335Z",
-      "posted_at": "2026-12-15 16:21 IST"
     }
   ]
 }
