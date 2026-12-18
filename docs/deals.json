@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-18 21:12 IST",
+  "updated_at": "2026-12-19 00:22 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0CH8DP8Q7",
+      "title": "Carlington Analog-Digital Sports Watch: Chronograph, Dual Time, Alarm, Stopwatch, Water-Resistant, Shock-Resistant, Back Light Display- The Perfect Wa...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 999,
+      "price_str": "₹999",
+      "original_str": "₹6,999",
+      "discount": 86,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/81Sp1+a7SFL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0CH8DP8Q7?tag=smartdealh0b9-21",
+      "score": 137,
+      "checked_at": "2026-12-18T17:09:59.772Z",
+      "posted_at": "2026-12-19 00:22 IST"
+    },
+    {
+      "asin": "B073P9RLWP",
+      "title": "TIMEX",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1719,
+      "price_str": "₹1,719",
+      "original_str": "₹4,995",
+      "discount": 66,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61Vvqb1kyNL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B073P9RLWP?tag=smartdealh0b9-21",
+      "score": 117,
+      "checked_at": "2026-12-18T17:28:43.265Z",
+      "posted_at": "2026-12-19 00:22 IST"
+    },
     {
       "asin": "B0D181N2XW",
       "title": "Avon Buke Bicycles Thrust 26T MTB Cycle for Adults | Wheel Size:26 inches | High-Tensile Steel Frame:17.5 inch | Rigid Fork | Matt Gloss Finish(White)",
@@ -783,40 +817,6 @@
       "score": 118,
       "checked_at": "2026-12-15T14:44:34.417Z",
       "posted_at": "2026-12-15 22:14 IST"
-    },
-    {
-      "asin": "B0BG2YMQ6J",
-      "title": "Puma Men's Atlas & Radcliff Sports Running Shoe #Exclusive Collection",
-      "store": "Amazon",
-      "category": "Footwear",
-      "est_commission_pct": 9.0,
-      "price": 1383,
-      "price_str": "₹1,383",
-      "original_str": "₹4,499",
-      "discount": 69,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/515ynI6lKZL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0BG2YMQ6J?tag=smartdealh0b9-21",
-      "score": 105,
-      "checked_at": "2026-12-15T11:51:09.726Z",
-      "posted_at": "2026-12-15 22:14 IST"
-    },
-    {
-      "asin": "B0BY2R2FG3",
-      "title": "Fire-Boltt Phoenix Ultra Luxury Stainless Steel, Bluetooth Calling Smartwatch, AI Voice Assistant, Metal Body with 120+ Sports Modes, SpO2, Heart Rate Monitoring (Silver)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1199,
-      "price_str": "₹1,199",
-      "original_str": "₹12,499",
-      "discount": 90,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/713cYT-0HxL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0BY2R2FG3?tag=smartdealh0b9-21",
-      "score": 126,
-      "checked_at": "2026-12-15T12:30:54.626Z",
-      "posted_at": "2026-12-15 19:16 IST"
     }
   ]
 }
