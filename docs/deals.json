@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-18 06:30 IST",
+  "updated_at": "2026-12-18 12:32 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0H69QVCGL",
+      "title": "GOBOULT Newly Launched Tenet Pro with ANC TWS Earbuds, 75H Playtime, Amp App Support, 32dB ANC, Quad Mic ENC, Dual Device Pairing, 13mm Driver Ear Bud...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹6,999",
+      "discount": 79,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/813ohQiYjEL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0H69QVCGL?tag=smartdealh0b9-21",
+      "score": 130,
+      "checked_at": "2026-12-18T05:30:59.799Z",
+      "posted_at": "2026-12-18 12:32 IST"
+    },
+    {
+      "asin": "B08FXNP7CH",
+      "title": "Amazon Brand - Solimo Stainless Steel Insulated 24 Hours Hot or Cold Bottle Flask, 1000 ml, Silver",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 459,
+      "price_str": "₹459",
+      "original_str": "₹1,500",
+      "discount": 69,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/5109B-c9C+L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B08FXNP7CH?tag=smartdealh0b9-21",
+      "score": 120,
+      "checked_at": "2026-12-18T05:26:30.447Z",
+      "posted_at": "2026-12-18 12:32 IST"
+    },
     {
       "asin": "B0GCPXFQQK",
       "title": "Carlington Velocity Series Analog-Digital Sports Watches for Men and Boys with Alarm | Stopwatch | Backlit Display | Dualtime | Silicone Rubber Strap ...",
@@ -783,40 +817,6 @@
       "score": 101,
       "checked_at": "2026-12-15T03:34:49.791Z",
       "posted_at": "2026-12-15 13:29 IST"
-    },
-    {
-      "asin": "B0CH3G9VR2",
-      "title": "boAt Newly Lauched Aavante Bar 490 Bluetooth Soundbar 10W RMS Signature Sound,2.0 Channel,BTv5.1,Dual Full-Range Drivers, AUX, TF Card, USB, Upto 7 Hr...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 799,
-      "price_str": "₹799",
-      "original_str": "₹3,490",
-      "discount": 77,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71-I9Bk8dgL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0CH3G9VR2?tag=smartdealh0b9-21",
-      "score": 113,
-      "checked_at": "2026-12-15T03:17:44.920Z",
-      "posted_at": "2026-12-15 10:13 IST"
-    },
-    {
-      "asin": "B0DBHC8CDQ",
-      "title": "boAt Newly Launched Aavante Bar 950 Bluetooth Soundbar w/ 40W Signature Sound, RGB LEDs, Dual Passive Radiators, Up to 7 hrs Playback, TWS Function, I...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1899,
-      "price_str": "₹1,899",
-      "original_str": "₹7,990",
-      "discount": 76,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/81RQ0yTAUhL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DBHC8CDQ?tag=smartdealh0b9-21",
-      "score": 104,
-      "checked_at": "2026-12-15T03:29:24.651Z",
-      "posted_at": "2026-12-15 10:13 IST"
     }
   ]
 }
