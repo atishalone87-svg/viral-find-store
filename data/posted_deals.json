@@ -860,6 +860,20 @@
       "price": "₹2,999",
       "discount": 45,
       "message_id": 2857
+    },
+    "B09SHVCTZF": {
+      "ts": "2026-12-19T09:42:05.221779+00:00",
+      "title": "Reebok Mens Stride Runner Running Shoe",
+      "price": "₹1,092",
+      "discount": 56,
+      "message_id": 2858
+    },
+    "B0GTZY96DX": {
+      "ts": "2026-12-19T09:42:12.522194+00:00",
+      "title": "Portable Wood & Metal Computer Desk | Modern Writing Table | Multipurpose Study Table Best for Home, School, Office Work & More | Ideal for Kids & Adu...",
+      "price": "₹1,999",
+      "discount": 50,
+      "message_id": 2859
     }
   }
 }
