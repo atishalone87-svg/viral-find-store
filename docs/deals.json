@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-19 06:29 IST",
+  "updated_at": "2026-12-19 12:24 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FLXL6WSR",
+      "title": "TIMEX Analog Watch for Man with Round Dial & Water Resistant Men's Wrist Watches",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1929,
+      "price_str": "₹1,929",
+      "original_str": "₹4,295",
+      "discount": 55,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61V9KQGRxxL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FLXL6WSR?tag=smartdealh0b9-21",
+      "score": 91,
+      "checked_at": "2026-12-19T05:07:40.276Z",
+      "posted_at": "2026-12-19 12:24 IST"
+    },
+    {
+      "asin": "B0D44NXP4D",
+      "title": "JBL Go 4, Wireless Ultra Portable Bluetooth Speaker, Pro Sound, Vibrant Colors, Water & Dust Proof, Type C (Without Mic, Sand)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 2999,
+      "price_str": "₹2,999",
+      "original_str": "₹5,499",
+      "discount": 45,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71qZLWC4WSL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D44NXP4D?tag=smartdealh0b9-21",
+      "score": 63,
+      "checked_at": "2026-12-19T06:20:32.599Z",
+      "posted_at": "2026-12-19 12:24 IST"
+    },
     {
       "asin": "B0FSDQ16XP",
       "title": "Orient Electric Instaflo Neo | 3 Litre Instant Water Heater | 6.5 bar pressure compatibility | Red Dot Design Winner | Suitable for low & mid rise bui...",
@@ -783,40 +817,6 @@
       "score": 94,
       "checked_at": "2026-12-15T19:36:10.092Z",
       "posted_at": "2026-12-16 06:49 IST"
-    },
-    {
-      "asin": "B0GW8P1Q4Z",
-      "title": "KENT Digital Air Fryer 7L | 1500W | Bake, Grill & Roast | Up to 80% Less Oil Usage | 12 Preset Menu | Digital Display & Touch Control Panel | Glass Wi...",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 4999,
-      "price_str": "₹4,999",
-      "original_str": "₹12,000",
-      "discount": 58,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71SvgJyLOKL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GW8P1Q4Z?tag=smartdealh0b9-21",
-      "score": 98,
-      "checked_at": "2026-12-13T07:15:44.255Z",
-      "posted_at": "2026-12-16 03:52 IST"
-    },
-    {
-      "asin": "B0CHS6N3RR",
-      "title": "Amazon Basics GI 790 Ink Refill for Canon PIXMA G1000, G1010, G1100, G2000, G2002, G2010, G2012, G2100, G3000, G3010, G3012, G3100 Printers Ink | Perf...",
-      "store": "Amazon",
-      "category": "Office & Desk",
-      "est_commission_pct": 7.0,
-      "price": 549,
-      "price_str": "₹549",
-      "original_str": "₹1,299",
-      "discount": 58,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/613DwalBLuL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0CHS6N3RR?tag=smartdealh0b9-21",
-      "score": 98,
-      "checked_at": "2026-11-24T04:53:07.791Z",
-      "posted_at": "2026-12-16 03:52 IST"
     }
   ]
 }
