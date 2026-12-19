@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-19 03:12 IST",
+  "updated_at": "2026-12-19 06:29 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FSDQ16XP",
+      "title": "Orient Electric Instaflo Neo | 3 Litre Instant Water Heater | 6.5 bar pressure compatibility | Red Dot Design Winner | Suitable for low & mid rise bui...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 2704,
+      "price_str": "₹2,704",
+      "original_str": "₹5,390",
+      "discount": 50,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/51mzz2pxwuL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FSDQ16XP?tag=smartdealh0b9-21",
+      "score": 68,
+      "checked_at": "2026-12-18T18:48:06.372Z",
+      "posted_at": "2026-12-19 06:29 IST"
+    },
     {
       "asin": "B0GPVHQKMJ",
       "title": "Careforce Cordless Water Flosser for Teeth Cleaning, Oral Irrigator with 5 Modes (Child Mode), 30150 PSI, 270ml Tank, 1500mAh Battery, IPX7 Waterproof...",
@@ -800,23 +817,6 @@
       "score": 98,
       "checked_at": "2026-11-24T04:53:07.791Z",
       "posted_at": "2026-12-16 03:52 IST"
-    },
-    {
-      "asin": "B079HR6H53",
-      "title": "Puma Men Running Shoes",
-      "store": "Amazon",
-      "category": "Footwear",
-      "est_commission_pct": 9.0,
-      "price": 1098,
-      "price_str": "₹1,098",
-      "original_str": "₹6,999",
-      "discount": 84,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71p9cG4Vs9L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B079HR6H53?tag=smartdealh0b9-21",
-      "score": 143,
-      "checked_at": "2026-12-15T17:51:41.679Z",
-      "posted_at": "2026-12-16 01:00 IST"
     }
   ]
 }
