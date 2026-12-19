@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-19 15:12 IST",
+  "updated_at": "2026-12-19 18:20 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B08Z87CTZH",
+      "title": "Women's Ushawu Dome Satchel Bag | Ladies Purse Handbag",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 959,
+      "price_str": "₹959",
+      "original_str": "₹4,799",
+      "discount": 80,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71y4QuYG4kL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B08Z87CTZH?tag=smartdealh0b9-21",
+      "score": 126,
+      "checked_at": "2026-12-19T10:02:59.293Z",
+      "posted_at": "2026-12-19 18:20 IST"
+    },
+    {
+      "asin": "B0GXBFBFYV",
+      "title": "boAt Nirvana Eutopia 2 ANC, (~45dB) Adaptive Hybrid ANC, 80H Playtime, 3D Spatial Audio, Dual Drivers, Hi-Res Ldac, ASAP Charge, AI-ENx and Adaptive F...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 4999,
+      "price_str": "₹4,999",
+      "original_str": "₹9,990",
+      "discount": 50,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61Zcs9KzppL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GXBFBFYV?tag=smartdealh0b9-21",
+      "score": 83,
+      "checked_at": "2026-12-19T10:31:02.256Z",
+      "posted_at": "2026-12-19 18:20 IST"
+    },
     {
       "asin": "B09SHVCTZF",
       "title": "Reebok Mens Stride Runner Running Shoe",
@@ -783,40 +817,6 @@
       "score": 108,
       "checked_at": "2026-12-16T06:40:52.348Z",
       "posted_at": "2026-12-16 12:28 IST"
-    },
-    {
-      "asin": "B097GQ9HSX",
-      "title": "Safari Oasis Neo Trolley Bag Medium Size, 65 cms Printed Hard Side Travel Bag for Men and Women, 8 Wheel Luggage Suitcase for Travelling",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 2699,
-      "price_str": "₹2,699",
-      "original_str": "₹11,999",
-      "discount": 78,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61ww4BNOvtL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B097GQ9HSX?tag=smartdealh0b9-21",
-      "score": 106,
-      "checked_at": "2026-11-25T11:32:30.869Z",
-      "posted_at": "2026-12-16 09:17 IST"
-    },
-    {
-      "asin": "B0CTMTYY1D",
-      "title": "JBL Tune 310 Wired in-Ear Type C Headphones, Hi-Res Audio with Digital-to-Analog Converter, 3-Button EQ Preset Remote with Microphone, Tangle-Free Fla...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 999,
-      "price_str": "₹999",
-      "original_str": "₹1,999",
-      "discount": 50,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51SDun4IwwL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0CTMTYY1D?tag=smartdealh0b9-21",
-      "score": 93,
-      "checked_at": "2026-12-16T03:21:24.959Z",
-      "posted_at": "2026-12-16 09:17 IST"
     }
   ]
 }

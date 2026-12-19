@@ -874,6 +874,20 @@
       "price": "₹1,999",
       "discount": 50,
       "message_id": 2859
+    },
+    "B08Z87CTZH": {
+      "ts": "2026-12-19T12:49:51.738704+00:00",
+      "title": "Women's Ushawu Dome Satchel Bag | Ladies Purse Handbag",
+      "price": "₹959",
+      "discount": 80,
+      "message_id": 2860
+    },
+    "B0GXBFBFYV": {
+      "ts": "2026-12-19T12:49:59.202839+00:00",
+      "title": "boAt Nirvana Eutopia 2 ANC, (~45dB) Adaptive Hybrid ANC, 80H Playtime, 3D Spatial Audio, Dual Drivers, Hi-Res Ldac, ASAP Charge, AI-ENx and Adaptive F...",
+      "price": "₹4,999",
+      "discount": 50,
+      "message_id": 2861
     }
   }
 }
