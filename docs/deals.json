@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-20 00:14 IST",
+  "updated_at": "2026-12-20 03:07 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0D44CD7LV",
+      "title": "JBL Go 4, Wireless Ultra Portable Bluetooth Speaker, Pro Sound, Vibrant Colors, Water & Dust Proof, Type C (Without Mic, Black & Orange)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 2999,
+      "price_str": "₹2,999",
+      "original_str": "₹4,999",
+      "discount": 40,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71U4NaH267L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D44CD7LV?tag=smartdealh0b9-21",
+      "score": 58,
+      "checked_at": "2026-12-19T06:20:32.703Z",
+      "posted_at": "2026-12-20 03:07 IST"
+    },
     {
       "asin": "B0F8BKS7HR",
       "title": "boAt (2025 Launch Aavante 2.2 1400, 140W Signature Sound Built-in Subwoofer, 2.2CH, Multiple Ports, EQ Modes, Remote Control, Bluetooth Sound bar, Home Theatre Soundbar Speaker (Premium Black)",
@@ -799,23 +816,6 @@
       "affiliate_url": "https://amazon.in/dp/B0DL3CH93D?tag=smartdealh0b9-21",
       "score": 107,
       "checked_at": "2026-12-16T10:14:52.239Z",
-      "posted_at": "2026-12-16 18:28 IST"
-    },
-    {
-      "asin": "B0GZJNSM67",
-      "title": "Crompton Siro Rechargeable Clip Fan 100MM | Safety Grill Design | Replaceable Battery | Type-C Charging | 360 Adjustable Rotation | Personal Cooling F...",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 807,
-      "price_str": "₹807",
-      "original_str": "₹1,899",
-      "discount": 58,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/512Ug3HXMqL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GZJNSM67?tag=smartdealh0b9-21",
-      "score": 101,
-      "checked_at": "2026-12-16T12:20:36.760Z",
       "posted_at": "2026-12-16 18:28 IST"
     }
   ]
