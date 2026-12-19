@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-19 21:08 IST",
+  "updated_at": "2026-12-20 00:14 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0F8BKS7HR",
+      "title": "boAt (2025 Launch Aavante 2.2 1400, 140W Signature Sound Built-in Subwoofer, 2.2CH, Multiple Ports, EQ Modes, Remote Control, Bluetooth Sound bar, Home Theatre Soundbar Speaker (Premium Black)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 3999,
+      "price_str": "₹3,999",
+      "original_str": "₹17,990",
+      "discount": 78,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61bf2U9OTqL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0F8BKS7HR?tag=smartdealh0b9-21",
+      "score": 96,
+      "checked_at": "2026-12-19T17:11:49.109Z",
+      "posted_at": "2026-12-20 00:14 IST"
+    },
+    {
+      "asin": "B0FWCRMYGT",
+      "title": "Noise Diva Araya Smartwatch for Women with AMOLED Display (850 Nits), 60 Precision-Set Crystals, Cycle Tracking, Skin Temperature, SOS with Live Locat...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 4499,
+      "price_str": "₹4,499",
+      "original_str": "₹7,999",
+      "discount": 44,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/819ZWX2Nm9L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FWCRMYGT?tag=smartdealh0b9-21",
+      "score": 77,
+      "checked_at": "2026-12-19T16:44:29.494Z",
+      "posted_at": "2026-12-20 00:14 IST"
+    },
     {
       "asin": "B0GSFGPCMR",
       "title": "Zebronics 2026 Launch 60W Bluetooth Speaker, Upto 6Hrs Playback, Dual 78mm Drivers, Dual Passive Radiators, Multicolor LED Light, TWS, BT v5.3, USB, A...",
@@ -783,40 +817,6 @@
       "score": 101,
       "checked_at": "2026-12-16T12:20:36.760Z",
       "posted_at": "2026-12-16 18:28 IST"
-    },
-    {
-      "asin": "B0DPQTRP2M",
-      "title": "Portronics Vayu 5.0 Rechargeable Tyre Inflator with Fast Inflation, Preset Modes, Digital Display, Flashlight Torch, Auto Shut-Off, Air Pump Compresso...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1760,
-      "price_str": "₹1,760",
-      "original_str": "₹5,999",
-      "discount": 71,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61Phtvp+dUL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DPQTRP2M?tag=smartdealh0b9-21",
-      "score": 107,
-      "checked_at": "2026-12-16T05:01:29.870Z",
-      "posted_at": "2026-12-16 15:26 IST"
-    },
-    {
-      "asin": "B09Q6BQBSC",
-      "title": "PHILIPS Wireless On Ear Headphones TAH8506BK, Sleek Design with Noise Cancelling Pro,Up to 60 Hours of Play time, Touch Control That You Control. Turn Touch on or Off (Black)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 4990,
-      "price_str": "₹4,990",
-      "original_str": "₹14,999",
-      "discount": 67,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61EDfo6XiiL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B09Q6BQBSC?tag=smartdealh0b9-21",
-      "score": 100,
-      "checked_at": "2026-12-16T04:50:52.635Z",
-      "posted_at": "2026-12-16 15:26 IST"
     }
   ]
 }
