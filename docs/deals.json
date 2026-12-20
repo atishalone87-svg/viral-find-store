@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-20 12:26 IST",
+  "updated_at": "2026-12-20 15:10 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0D3596YR4",
+      "title": "Portronics Luxcell B 20K Advanced 20000 mAh Power Bank with 22.5W Max Output, LED Indicator, 22.5w Mach USB-A Output, 20w Type C PD Output, Type C Inp...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1113,
+      "price_str": "₹1,113",
+      "original_str": "₹3,499",
+      "discount": 68,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/51irEDFZOTL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D3596YR4?tag=smartdealh0b9-21",
+      "score": 104,
+      "checked_at": "2026-12-20T07:09:29.606Z",
+      "posted_at": "2026-12-20 15:10 IST"
+    },
+    {
+      "asin": "B0C1C374G3",
+      "title": "Fastrack Silver White Dial Analog Watch for Men -3278SM04",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 717,
+      "price_str": "₹717",
+      "original_str": "₹1,495",
+      "discount": 52,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71eIXLbSXFL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0C1C374G3?tag=smartdealh0b9-21",
+      "score": 103,
+      "checked_at": "2026-12-20T07:57:58.671Z",
+      "posted_at": "2026-12-20 15:10 IST"
+    },
     {
       "asin": "B07S9S8B4N",
       "title": "Men's Anzarun Lite Road Running Shoe",
@@ -783,40 +817,6 @@
       "score": 92,
       "checked_at": "2026-12-14T00:51:08.464Z",
       "posted_at": "2026-12-17 03:14 IST"
-    },
-    {
-      "asin": "B074H7JPBV",
-      "title": "Nilkamal Travelite Single Size Foam Mattress (72X36-inch, Multicolour)",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 1223,
-      "price_str": "₹1,223",
-      "original_str": "₹2,090",
-      "discount": 41,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/81g6k7bV4yL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B074H7JPBV?tag=smartdealh0b9-21",
-      "score": 92,
-      "checked_at": "2026-12-15T07:33:03.035Z",
-      "posted_at": "2026-12-17 03:14 IST"
-    },
-    {
-      "asin": "B09G2VTHQM",
-      "title": "AGARO Classic Portable Yogurt Maker, 1.2L Capacity, Electric, Automatic, Grey and White, Medium (33603)",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 479,
-      "price_str": "₹479",
-      "original_str": "₹1,295",
-      "discount": 63,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61zpxXJzuxL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B09G2VTHQM?tag=smartdealh0b9-21",
-      "score": 114,
-      "checked_at": "2026-12-16T18:44:35.527Z",
-      "posted_at": "2026-12-17 00:20 IST"
     }
   ]
 }
