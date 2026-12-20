@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-20 15:10 IST",
+  "updated_at": "2026-12-20 18:23 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0G87RV2L4",
+      "title": "CMF by Nothing Power 33W Fast Charger (Model C383) | USB Type-C Wall Charging Adapter | PPS Support | White | Adapter Only (No Cable)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 649,
+      "price_str": "₹649",
+      "original_str": "₹1,499",
+      "discount": 57,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51K62qw6BwL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0G87RV2L4?tag=smartdealh0b9-21",
+      "score": 108,
+      "checked_at": "2026-12-20T11:47:58.834Z",
+      "posted_at": "2026-12-20 18:23 IST"
+    },
+    {
+      "asin": "B0C6TWHVLZ",
+      "title": "AGARO Regal 3 Jar Personal Blender, 400W, Serrated and Cross Blade with Detachable Base, Mixer/Grinder/Smoothie/Juice Maker, Red & Black",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 1900,
+      "price_str": "₹1,900",
+      "original_str": "₹3,490",
+      "discount": 46,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71vCBEGEQjL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0C6TWHVLZ?tag=smartdealh0b9-21",
+      "score": 97,
+      "checked_at": "2026-12-20T02:35:54.724Z",
+      "posted_at": "2026-12-20 18:23 IST"
+    },
     {
       "asin": "B0D3596YR4",
       "title": "Portronics Luxcell B 20K Advanced 20000 mAh Power Bank with 22.5W Max Output, LED Indicator, 22.5w Mach USB-A Output, 20w Type C PD Output, Type C Inp...",
@@ -783,40 +817,6 @@
       "score": 92,
       "checked_at": "2026-11-19T17:43:35.797Z",
       "posted_at": "2026-12-17 06:30 IST"
-    },
-    {
-      "asin": "B079KGC4NZ",
-      "title": "NIVEA Body Lotion, Aloe Hydration, with Aloe Vera for Instant Hydration in Summer, for Men & Women, 400 ml",
-      "store": "Amazon",
-      "category": "Beauty & Grooming",
-      "est_commission_pct": 7.5,
-      "price": 329,
-      "price_str": "₹329",
-      "original_str": "₹599",
-      "discount": 45,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/51ffS7Hy7wL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B079KGC4NZ?tag=smartdealh0b9-21",
-      "score": 87,
-      "checked_at": "2026-11-23T01:48:05.939Z",
-      "posted_at": "2026-12-17 06:30 IST"
-    },
-    {
-      "asin": "B0DDKND12F",
-      "title": "MILTON plastic Oyster Jr. Gift Set PU Insulated Casserole, Set of 3 (455 ml, 860 ml, 1275 ml) Taupe",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 899,
-      "price_str": "₹899",
-      "original_str": "₹1,525",
-      "discount": 41,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/81iw6oYHOQL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DDKND12F?tag=smartdealh0b9-21",
-      "score": 92,
-      "checked_at": "2026-12-14T00:51:08.464Z",
-      "posted_at": "2026-12-17 03:14 IST"
     }
   ]
 }
