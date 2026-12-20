@@ -923,6 +923,20 @@
       "price": "₹2,999",
       "discount": 40,
       "message_id": 2866
+    },
+    "B0DXNYJRMH": {
+      "ts": "2026-12-20T03:45:53.296546+00:00",
+      "title": "boAt Nirvana Zenith Pro (2025 Launch), 50dB Hybrid ANC, Spatial Audio, Hi-Res Audio LDAC, 6Mics AI-ENx, 80 Hrs Battery, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Velvet Grey)",
+      "price": "₹2,499",
+      "discount": 83,
+      "message_id": 2867
+    },
+    "B0DXPL5XHF": {
+      "ts": "2026-12-20T03:46:00.449512+00:00",
+      "title": "boAt Nirvana Zenith Pro (2025), 50dB Hybrid Adaptive ANC, Spatial Audio, Hi-Res Audio LDAC, 6Mics AI-ENx, 80 Hrs Battery, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Platinum Gold)",
+      "price": "₹2,499",
+      "discount": 83,
+      "message_id": 2868
     }
   }
 }
