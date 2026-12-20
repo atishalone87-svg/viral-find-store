@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-21 00:22 IST",
+  "updated_at": "2026-12-21 03:21 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0GPCGPWB4",
+      "title": "Amkette XS Series Flow S Ergonomic Wireless Mouse/Bluetooth Mouse with Side Scroll, 2.4G + 3BT, 7 Buttons, Multi-OS,3200 DPI Adjustable, 1000Hz Pollin...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1199,
+      "price_str": "₹1,199",
+      "original_str": "₹2,499",
+      "discount": 52,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61+lonOoIML.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GPCGPWB4?tag=smartdealh0b9-21",
+      "score": 88,
+      "checked_at": "2026-12-20T08:27:01.036Z",
+      "posted_at": "2026-12-21 03:21 IST"
+    },
+    {
+      "asin": "B0GGHLBJL3",
+      "title": "Saffola 25g High Protein Oats | 14g High Fibre | 1kg | Chocolate flavour | No Refined Sugar | With Almonds, Raisin, Pumpkin and Chia Seeds | Rolled Oa...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 299,
+      "price_str": "₹299",
+      "original_str": "₹559",
+      "discount": 47,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71ilsyFOryL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GGHLBJL3?tag=smartdealh0b9-21",
+      "score": 83,
+      "checked_at": "2026-12-20T14:49:02.759Z",
+      "posted_at": "2026-12-21 03:21 IST"
+    },
     {
       "asin": "B0B193G4LG",
       "title": "AMBLIC LED Soft Light Panel Kit for Studio Photography, YouTube Shoot, Video Recording, Live Conference, Live Streaming, Makeup, Photoshoot Compatible with Tripod, Monopods, Cameras, Table Stand",
@@ -783,40 +817,6 @@
       "score": 137,
       "checked_at": "2026-12-17T08:07:21.629Z",
       "posted_at": "2026-12-17 15:23 IST"
-    },
-    {
-      "asin": "B0BHJCC4S5",
-      "title": "Havells Ambrose BLDC 1200mm Ceiling Fan (Gold Mist Wood)",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 2490,
-      "price_str": "₹2,490",
-      "original_str": "₹6,190",
-      "discount": 60,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61nt66+QH5L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0BHJCC4S5?tag=smartdealh0b9-21",
-      "score": 85,
-      "checked_at": "2026-12-01T11:49:08.961Z",
-      "posted_at": "2026-12-17 15:23 IST"
-    },
-    {
-      "asin": "B0FCG2GWNP",
-      "title": "Amazon Basics Pro Series in Ear Earphone with Mic | 3.5 mm Plug | Dual 10mm Dynamic Drivers | 4-Level Tuning Switch | OFC Flat Cable | 3.5mm Plug | fo...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1336,
-      "price_str": "₹1,336",
-      "original_str": "₹2,999",
-      "discount": 55,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61gTpW97dPL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FCG2GWNP?tag=smartdealh0b9-21",
-      "score": 106,
-      "checked_at": "2026-12-17T05:27:58.561Z",
-      "posted_at": "2026-12-17 12:30 IST"
     }
   ]
 }
