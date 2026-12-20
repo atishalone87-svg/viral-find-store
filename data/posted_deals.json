@@ -937,6 +937,20 @@
       "price": "₹2,499",
       "discount": 83,
       "message_id": 2868
+    },
+    "B07S9S8B4N": {
+      "ts": "2026-12-20T06:55:49.270113+00:00",
+      "title": "Men's Anzarun Lite Road Running Shoe",
+      "price": "₹1,379",
+      "discount": 69,
+      "message_id": 2869
+    },
+    "B07PYJK5PH": {
+      "ts": "2026-12-20T06:55:56.239110+00:00",
+      "title": "Cello Non-Stick 12 Cavity Grill Appam Patra with Stainless Steel Lid",
+      "price": "₹438",
+      "discount": 66,
+      "message_id": 2870
     }
   }
 }

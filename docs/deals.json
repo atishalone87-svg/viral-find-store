@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-20 09:16 IST",
+  "updated_at": "2026-12-20 12:26 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B07S9S8B4N",
+      "title": "Men's Anzarun Lite Road Running Shoe",
+      "store": "Amazon",
+      "category": "Footwear",
+      "est_commission_pct": 9.0,
+      "price": 1379,
+      "price_str": "₹1,379",
+      "original_str": "₹4,499",
+      "discount": 69,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/616ORfaXPuL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07S9S8B4N?tag=smartdealh0b9-21",
+      "score": 128,
+      "checked_at": "2026-12-20T04:33:52.826Z",
+      "posted_at": "2026-12-20 12:26 IST"
+    },
+    {
+      "asin": "B07PYJK5PH",
+      "title": "Cello Non-Stick 12 Cavity Grill Appam Patra with Stainless Steel Lid",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 438,
+      "price_str": "₹438",
+      "original_str": "₹1,290",
+      "discount": 66,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71iown2vENL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07PYJK5PH?tag=smartdealh0b9-21",
+      "score": 117,
+      "checked_at": "2026-12-20T06:00:01.660Z",
+      "posted_at": "2026-12-20 12:26 IST"
+    },
     {
       "asin": "B0DXNYJRMH",
       "title": "boAt Nirvana Zenith Pro (2025 Launch), 50dB Hybrid ANC, Spatial Audio, Hi-Res Audio LDAC, 6Mics AI-ENx, 80 Hrs Battery, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Velvet Grey)",
@@ -783,40 +817,6 @@
       "score": 114,
       "checked_at": "2026-12-16T18:44:35.527Z",
       "posted_at": "2026-12-17 00:20 IST"
-    },
-    {
-      "asin": "B0FK5S3PF3",
-      "title": "Lenovo Yoga Bluetooth Silent Mouse, 3 Level DPI Adjustment, 36 Month Battery Life, Bluetooth 5.3, 3 Device Paring, Whisper Quiet, Programmable Buttons...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1398,
-      "price_str": "₹1,398",
-      "original_str": "₹3,690",
-      "discount": 62,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/41olSpZQfYL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FK5S3PF3?tag=smartdealh0b9-21",
-      "score": 98,
-      "checked_at": "2026-12-16T14:09:36.038Z",
-      "posted_at": "2026-12-17 00:20 IST"
-    },
-    {
-      "asin": "B0FG33G53K",
-      "title": "Amazon Brand - Jam & Honey Car Ride On for Kids | for 18+ Months | Push Car with Backrest | Steering Wheel | Horn | Indoor or Outdoor Toy | BIS Approved | Safe and Fun Toy",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 683,
-      "price_str": "₹683",
-      "original_str": "₹3,499",
-      "discount": 80,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71Kg08Tet3L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FG33G53K?tag=smartdealh0b9-21",
-      "score": 123,
-      "checked_at": "2026-12-16T13:28:48.595Z",
-      "posted_at": "2026-12-16 21:16 IST"
     }
   ]
 }
