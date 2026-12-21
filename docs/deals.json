@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-21 15:32 IST",
+  "updated_at": "2026-12-21 18:33 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0F4N493XH",
+      "title": "ZEBRONICS Silencio 111, Wireless Headphone, Hybrid ANC (50dB), 55*Hrs Backup, Transparency Mode, 40mm Titanium Drivers, 3 EQ Modes, ENC, Gaming Mode, ...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹8,999",
+      "discount": 83,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71MKb4WfjWL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0F4N493XH?tag=smartdealh0b9-21",
+      "score": 134,
+      "checked_at": "2026-12-21T11:07:25.473Z",
+      "posted_at": "2026-12-21 18:33 IST"
+    },
+    {
+      "asin": "B0F4N3T2PH",
+      "title": "ZEBRONICS SILENCIO 111, Wireless Headphone, Hybrid ANC (50dB), 55*Hrs Backup, Transparency Mode, 40mm Titanium Drivers, 3 EQ Modes, ENC, Gaming Mode, ...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹8,999",
+      "discount": 83,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71B76Dp0iSL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0F4N3T2PH?tag=smartdealh0b9-21",
+      "score": 134,
+      "checked_at": "2026-12-21T10:17:23.404Z",
+      "posted_at": "2026-12-21 18:33 IST"
+    },
     {
       "asin": "B07X4SVD7R",
       "title": "Pigeon by Stovekraft 25 litres Oven Toster and Grill (OTG) with rotisserie for grillling and Baking Cakes",
@@ -783,40 +817,6 @@
       "score": 108,
       "checked_at": "2026-12-17T18:52:03.775Z",
       "posted_at": "2026-12-18 03:15 IST"
-    },
-    {
-      "asin": "B0DYVK76PV",
-      "title": "MILTON Flora Regular Set Insulated Inner Steel Casserole for Roti 3Pc (750ml 1.25L & 2.1L) Hot Box for Kitchen, Hot Pot with Lid Chapati Box, Roti Cas...",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 883,
-      "price_str": "₹883",
-      "original_str": "₹1,570",
-      "discount": 44,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61MQpRWyCbL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DYVK76PV?tag=smartdealh0b9-21",
-      "score": 95,
-      "checked_at": "2026-11-23T04:28:39.524Z",
-      "posted_at": "2026-12-18 03:15 IST"
-    },
-    {
-      "asin": "B0BSF6XM3P",
-      "title": "Bombay Shaving Company Perfume Valentine Day Gift For Men | Premium Fragrances for Men - 30ml x 3pcs | Gift for men/husband/boyfriend | Long Lasting Perfume Set For Men",
-      "store": "Amazon",
-      "category": "Beauty & Grooming",
-      "est_commission_pct": 7.5,
-      "price": 299,
-      "price_str": "₹299",
-      "original_str": "₹1,495",
-      "discount": 80,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61WgAKPNi1L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0BSF6XM3P?tag=smartdealh0b9-21",
-      "score": 122,
-      "checked_at": "2026-12-17T15:53:43.574Z",
-      "posted_at": "2026-12-18 00:20 IST"
     }
   ]
 }
