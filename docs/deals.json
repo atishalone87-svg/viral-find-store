@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-21 12:57 IST",
+  "updated_at": "2026-12-21 15:32 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B07X4SVD7R",
+      "title": "Pigeon by Stovekraft 25 litres Oven Toster and Grill (OTG) with rotisserie for grillling and Baking Cakes",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 2713,
+      "price_str": "₹2,713",
+      "original_str": "₹8,595",
+      "discount": 68,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61Ir9Ep82LL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07X4SVD7R?tag=smartdealh0b9-21",
+      "score": 101,
+      "checked_at": "2026-12-21T04:43:18.867Z",
+      "posted_at": "2026-12-21 15:32 IST"
+    },
+    {
+      "asin": "B0G6D7XXSF",
+      "title": "Amazon Basics NBR Yoga & Exercise Mat with Carrying Strap | 8 mm Thick Cushioned Support | Non-Slip Textured Surface | Lightweight & Durable Foam Rubb...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 435,
+      "price_str": "₹435",
+      "original_str": "₹1,200",
+      "discount": 64,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61UrFhW1aRL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0G6D7XXSF?tag=smartdealh0b9-21",
+      "score": 100,
+      "checked_at": "2026-12-21T05:39:59.670Z",
+      "posted_at": "2026-12-21 15:32 IST"
+    },
     {
       "asin": "B0FFMNSTMP",
       "title": "Lifelong 450W Hand Mixer with Beaters & Dough Hooks | 5-Speed Control with Turbo Boost | Low Noise 100% Copper DC Motor | Large Eject Button | Electric Beater for Cake, Dough, Cream & More",
@@ -783,40 +817,6 @@
       "score": 122,
       "checked_at": "2026-12-17T15:53:43.574Z",
       "posted_at": "2026-12-18 00:20 IST"
-    },
-    {
-      "asin": "B09N3PWZB9",
-      "title": "CONTACTS Card Holder Authentic Minimalist Metal RFID Blocking Wallet with Cash Strap Slim Wallet (Black-New)",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 599,
-      "price_str": "₹599",
-      "original_str": "₹1,800",
-      "discount": 67,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/51uEDWIbtzS.jpg",
-      "affiliate_url": "https://amazon.in/dp/B09N3PWZB9?tag=smartdealh0b9-21",
-      "score": 113,
-      "checked_at": "2026-11-22T11:34:31.232Z",
-      "posted_at": "2026-12-18 00:20 IST"
-    },
-    {
-      "asin": "B0DG2SCGSH",
-      "title": "Amazon Basics Pro Series Wireless Noise Cancelling ANC Over Ear Headphone | Bluetooth Headset | USB Charging | 10 m Paring Distance | 74 Hours Battery...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1442,
-      "price_str": "₹1,442",
-      "original_str": "₹3,499",
-      "discount": 59,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61+3Gvfw47L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DG2SCGSH?tag=smartdealh0b9-21",
-      "score": 95,
-      "checked_at": "2026-12-17T14:28:12.894Z",
-      "posted_at": "2026-12-17 21:15 IST"
     }
   ]
 }
