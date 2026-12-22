@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-22 03:16 IST",
+  "updated_at": "2026-12-22 06:33 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0GSRDBLMF",
+      "title": "Nike Mens SB Heritage Vulc Sneakers",
+      "store": "Amazon",
+      "category": "Footwear",
+      "est_commission_pct": 9.0,
+      "price": 2746,
+      "price_str": "₹2,746",
+      "original_str": "₹5,495",
+      "discount": 50,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71YWkWQR9mL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GSRDBLMF?tag=smartdealh0b9-21",
+      "score": 83,
+      "checked_at": "2026-12-12T00:07:52.039Z",
+      "posted_at": "2026-12-22 06:33 IST"
+    },
     {
       "asin": "B08C7S9RNY",
       "title": "Boldfit Resistance Bands Mini Loop,Perfect for Toning & Home Workout",
@@ -800,23 +817,6 @@
       "score": 76,
       "checked_at": "2026-12-18T08:20:01.654Z",
       "posted_at": "2026-12-18 18:27 IST"
-    },
-    {
-      "asin": "B0CKDY33CV",
-      "title": "Jack & Jones Men's Baseball Cap",
-      "store": "Amazon",
-      "category": "Fashion",
-      "est_commission_pct": 9.0,
-      "price": 399,
-      "price_str": "₹399",
-      "original_str": "₹799",
-      "discount": 50,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51Fr7G83qQL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0CKDY33CV?tag=smartdealh0b9-21",
-      "score": 109,
-      "checked_at": "2026-12-18T05:18:21.238Z",
-      "posted_at": "2026-12-18 15:22 IST"
     }
   ]
 }
