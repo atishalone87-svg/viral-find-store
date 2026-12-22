@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-22 15:24 IST",
+  "updated_at": "2026-12-23 02:20 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0B8SQZRPR",
+      "title": "Red Chief Genuine Leather Derby Lace Up |Formal Shoes for Men for Office | TPR Sole",
+      "store": "Amazon",
+      "category": "Footwear",
+      "est_commission_pct": 9.0,
+      "price": 1590,
+      "price_str": "₹1,590",
+      "original_str": "₹5,449",
+      "discount": 71,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/713bTKraLhL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0B8SQZRPR?tag=smartdealh0b9-21",
+      "score": 115,
+      "checked_at": "2026-12-22T16:36:02.048Z",
+      "posted_at": "2026-12-23 02:20 IST"
+    },
+    {
+      "asin": "B072FBY7G4",
+      "title": "Red Chief Leather with Lace Casual Shoes for Men RC3424",
+      "store": "Amazon",
+      "category": "Footwear",
+      "est_commission_pct": 9.0,
+      "price": 1653,
+      "price_str": "₹1,653",
+      "original_str": "₹6,249",
+      "discount": 74,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71IvknzShwL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B072FBY7G4?tag=smartdealh0b9-21",
+      "score": 110,
+      "checked_at": "2026-12-22T18:18:19.796Z",
+      "posted_at": "2026-12-23 02:20 IST"
+    },
     {
       "asin": "B075LBT9DS",
       "title": "Leather with Lace Formal Shoes for Men RC3496",
@@ -783,40 +817,6 @@
       "score": 117,
       "checked_at": "2026-12-18T17:28:43.265Z",
       "posted_at": "2026-12-19 00:22 IST"
-    },
-    {
-      "asin": "B0D181N2XW",
-      "title": "Avon Buke Bicycles Thrust 26T MTB Cycle for Adults | Wheel Size:26 inches | High-Tensile Steel Frame:17.5 inch | Rigid Fork | Matt Gloss Finish(White)",
-      "store": "Amazon",
-      "category": "Footwear",
-      "est_commission_pct": 9.0,
-      "price": 1819,
-      "price_str": "₹1,819",
-      "original_str": "₹19,999",
-      "discount": 91,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/717U0U6KiiL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0D181N2XW?tag=smartdealh0b9-21",
-      "score": 142,
-      "checked_at": "2026-12-18T15:02:51.584Z",
-      "posted_at": "2026-12-18 21:12 IST"
-    },
-    {
-      "asin": "B0H6B1L8N1",
-      "title": "GOBOULT Newly Launched Tenet Pro with ANC TWS Earbuds, 75H Playtime, Amp App Support, 32dB ANC, Quad Mic ENC, Dual Device Pairing, 13mm Driver Ear Bud...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1499,
-      "price_str": "₹1,499",
-      "original_str": "₹6,999",
-      "discount": 79,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/81ZjY7nkyRL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0H6B1L8N1?tag=smartdealh0b9-21",
-      "score": 130,
-      "checked_at": "2026-12-18T11:42:05.593Z",
-      "posted_at": "2026-12-18 18:27 IST"
     }
   ]
 }
