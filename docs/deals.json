@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-23 15:22 IST",
+  "updated_at": "2026-12-24 00:27 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0BYNWDD5Y",
+      "title": "Amazon Brand - Solimo Air-Tight Dry Fruit Container Tray Set With Lid & Serving Tray, Airtight Plastic Storage Container S...",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 204,
+      "price_str": "₹204",
+      "original_str": "₹1,299",
+      "discount": 84,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71wvtXnYD9L._AC_UL320_.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0BYNWDD5Y?tag=smartdealh0b9-21",
+      "score": 150,
+      "checked_at": "2026-12-23T18:03:20.424Z",
+      "posted_at": "2026-12-24 00:27 IST"
+    },
+    {
+      "asin": "B0CJFFFHCY",
+      "title": "Amazon Basics 1.5L Cool Touch Electric Kettle | 1500 Watt | Stainless Steel Body | Auto Cut-Off | Triple Safety Protection (Black)",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 604,
+      "price_str": "₹604",
+      "original_str": "₹2,699",
+      "discount": 78,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/6169w4FhzaL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0CJFFFHCY?tag=smartdealh0b9-21",
+      "score": 136,
+      "checked_at": "2026-12-23T16:29:17.460Z",
+      "posted_at": "2026-12-24 00:27 IST"
+    },
     {
       "asin": "B0C81Y3Y5W",
       "title": "Luminous Vento Air 100 MM High Speed Ventilation Fan, Sturdy Bird Guard, Exhaust Fan for Home and Office, Noiseless, Anti-Rust Blades, Robust Body, 2 ...",
@@ -783,40 +817,6 @@
       "score": 91,
       "checked_at": "2026-12-19T05:07:40.276Z",
       "posted_at": "2026-12-19 12:24 IST"
-    },
-    {
-      "asin": "B0D44NXP4D",
-      "title": "JBL Go 4, Wireless Ultra Portable Bluetooth Speaker, Pro Sound, Vibrant Colors, Water & Dust Proof, Type C (Without Mic, Sand)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2999,
-      "price_str": "₹2,999",
-      "original_str": "₹5,499",
-      "discount": 45,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71qZLWC4WSL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0D44NXP4D?tag=smartdealh0b9-21",
-      "score": 63,
-      "checked_at": "2026-12-19T06:20:32.599Z",
-      "posted_at": "2026-12-19 12:24 IST"
-    },
-    {
-      "asin": "B0FSDQ16XP",
-      "title": "Orient Electric Instaflo Neo | 3 Litre Instant Water Heater | 6.5 bar pressure compatibility | Red Dot Design Winner | Suitable for low & mid rise bui...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2704,
-      "price_str": "₹2,704",
-      "original_str": "₹5,390",
-      "discount": 50,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/51mzz2pxwuL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FSDQ16XP?tag=smartdealh0b9-21",
-      "score": 68,
-      "checked_at": "2026-12-18T18:48:06.372Z",
-      "posted_at": "2026-12-19 06:29 IST"
     }
   ]
 }
