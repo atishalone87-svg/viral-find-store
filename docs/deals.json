@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-23 06:49 IST",
+  "updated_at": "2026-12-23 15:22 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0C81Y3Y5W",
+      "title": "Luminous Vento Air 100 MM High Speed Ventilation Fan, Sturdy Bird Guard, Exhaust Fan for Home and Office, Noiseless, Anti-Rust Blades, Robust Body, 2 ...",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 549,
+      "price_str": "₹549",
+      "original_str": "₹1,640",
+      "discount": 67,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51-b3HIHCIL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0C81Y3Y5W?tag=smartdealh0b9-21",
+      "score": 125,
+      "checked_at": "2026-12-23T04:12:21.167Z",
+      "posted_at": "2026-12-23 15:22 IST"
+    },
+    {
+      "asin": "B0DBL8Z23F",
+      "title": "Wembley Shoot-A-Basketball Board Game for Boys & Girls Tabletop Action for 1 or 2 Players Easy to Assemble Portable Basket Ball Indoor Games Ideal for...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 339,
+      "price_str": "₹339",
+      "original_str": "₹999",
+      "discount": 66,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61zMZnN+LLL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DBL8Z23F?tag=smartdealh0b9-21",
+      "score": 117,
+      "checked_at": "2026-12-23T02:41:16.420Z",
+      "posted_at": "2026-12-23 15:22 IST"
+    },
     {
       "asin": "B07S96B1LJ",
       "title": "AmazonBasics Drill and Driver Multi-Bit Set - 100-Piece",
@@ -783,40 +817,6 @@
       "score": 68,
       "checked_at": "2026-12-18T18:48:06.372Z",
       "posted_at": "2026-12-19 06:29 IST"
-    },
-    {
-      "asin": "B0GPVHQKMJ",
-      "title": "Careforce Cordless Water Flosser for Teeth Cleaning, Oral Irrigator with 5 Modes (Child Mode), 30150 PSI, 270ml Tank, 1500mAh Battery, IPX7 Waterproof...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1399,
-      "price_str": "₹1,399",
-      "original_str": "₹2,999",
-      "discount": 53,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71NwMY+IzjL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GPVHQKMJ?tag=smartdealh0b9-21",
-      "score": 89,
-      "checked_at": "2026-12-18T20:28:36.239Z",
-      "posted_at": "2026-12-19 03:12 IST"
-    },
-    {
-      "asin": "B0FD44MF4K",
-      "title": "Milton Spire Mixer Grinder, ISI Certified, Grindstone Blade Technology with Noise Limiting design, 4 Jar, 550 W (21000 RPM), 5 yr motor warranty, 2 yr product warranty I Red",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 2263,
-      "price_str": "₹2,263",
-      "original_str": "₹4,799",
-      "discount": 53,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71ld-u0OeML.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FD44MF4K?tag=smartdealh0b9-21",
-      "score": 78,
-      "checked_at": "2026-12-18T19:26:23.479Z",
-      "posted_at": "2026-12-19 03:12 IST"
     }
   ]
 }
