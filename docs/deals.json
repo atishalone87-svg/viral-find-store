@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-24 15:41 IST",
+  "updated_at": "2026-12-25 00:11 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0D2YLP3PH",
+      "title": "HP 15.6 Modular Laptop Bag",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 1103,
+      "price_str": "₹1,103",
+      "original_str": "₹6,279",
+      "discount": 82,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71NMZ4GEbZL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D2YLP3PH?tag=smartdealh0b9-21",
+      "score": 143,
+      "checked_at": "2026-12-24T16:15:39.721Z",
+      "posted_at": "2026-12-25 00:11 IST"
+    },
+    {
+      "asin": "B0H667K4WP",
+      "title": "TEKCOOL Bionic Heated Massager, Wireless Portable Shiatsu Neck and Back Massager, Electric Deep Tissue 4D Kneading Massage, Simulated Human Hand Desig...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 200,
+      "price_str": "₹200",
+      "original_str": "₹1,999",
+      "discount": 90,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71CR5jih2sL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0H667K4WP?tag=smartdealh0b9-21",
+      "score": 141,
+      "checked_at": "2026-12-24T17:47:24.116Z",
+      "posted_at": "2026-12-25 00:11 IST"
+    },
     {
       "asin": "B0DPFPDYSF",
       "title": "MILTON Pro Cook TriPlyTriply Hexa Tech Induction Stainless Steel Kadhai with Glass Lid, 20 cm,3 Layer Kadhai for Cooking, Induction Bottom and Gas Sto...",
@@ -783,40 +817,6 @@
       "score": 103,
       "checked_at": "2026-12-19T13:39:09.936Z",
       "posted_at": "2026-12-19 21:08 IST"
-    },
-    {
-      "asin": "B0GSFC29TX",
-      "title": "Zebronics 2026 Launch 60W Bluetooth Speaker, Upto 6Hrs Playback, Dual 78mm Drivers, Dual Passive Radiators, Multicolor LED Light, TWS, BT v5.3, USB, A...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2999,
-      "price_str": "₹2,999",
-      "original_str": "₹9,999",
-      "discount": 70,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/81da-ATf9JL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GSFC29TX?tag=smartdealh0b9-21",
-      "score": 88,
-      "checked_at": "2026-12-19T13:39:11.523Z",
-      "posted_at": "2026-12-19 21:08 IST"
-    },
-    {
-      "asin": "B08Z87CTZH",
-      "title": "Women's Ushawu Dome Satchel Bag | Ladies Purse Handbag",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 959,
-      "price_str": "₹959",
-      "original_str": "₹4,799",
-      "discount": 80,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71y4QuYG4kL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B08Z87CTZH?tag=smartdealh0b9-21",
-      "score": 126,
-      "checked_at": "2026-12-19T10:02:59.293Z",
-      "posted_at": "2026-12-19 18:20 IST"
     }
   ]
 }
