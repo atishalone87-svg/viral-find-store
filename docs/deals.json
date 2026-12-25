@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-25 06:47 IST",
+  "updated_at": "2026-12-25 15:50 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DPHJ2Q3H",
+      "title": "Urbanmade Hard water softener for Home water softener for bathroom & Shower Device Improves Hair & Skin Condition 15 Stage hard water filter for tap &...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 299,
+      "price_str": "₹299",
+      "original_str": "₹2,999",
+      "discount": 90,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/41bn3mD7gSL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DPHJ2Q3H?tag=smartdealh0b9-21",
+      "score": 133,
+      "checked_at": "2026-12-25T09:56:28.131Z",
+      "posted_at": "2026-12-25 15:50 IST"
+    },
+    {
+      "asin": "B01MCUSD3L",
+      "title": "boAt Bassheads 225 in Ear Wired Earphones with Mic(Red)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 280,
+      "price_str": "₹280",
+      "original_str": "₹999",
+      "discount": 72,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61gs3SGzk4L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B01MCUSD3L?tag=smartdealh0b9-21",
+      "score": 123,
+      "checked_at": "2026-12-24T20:47:50.257Z",
+      "posted_at": "2026-12-25 15:50 IST"
+    },
     {
       "asin": "B0FLYJ6H77",
       "title": "Safari Genius Alley 66cm Medium Check-in Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Luggage, Travel Bag, Suitcase for ...",
@@ -783,40 +817,6 @@
       "score": 101,
       "checked_at": "2026-12-20T02:28:08.206Z",
       "posted_at": "2026-12-20 09:16 IST"
-    },
-    {
-      "asin": "B0D44CD7LV",
-      "title": "JBL Go 4, Wireless Ultra Portable Bluetooth Speaker, Pro Sound, Vibrant Colors, Water & Dust Proof, Type C (Without Mic, Black & Orange)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2999,
-      "price_str": "₹2,999",
-      "original_str": "₹4,999",
-      "discount": 40,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71U4NaH267L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0D44CD7LV?tag=smartdealh0b9-21",
-      "score": 58,
-      "checked_at": "2026-12-19T06:20:32.703Z",
-      "posted_at": "2026-12-20 03:07 IST"
-    },
-    {
-      "asin": "B0F8BKS7HR",
-      "title": "boAt (2025 Launch Aavante 2.2 1400, 140W Signature Sound Built-in Subwoofer, 2.2CH, Multiple Ports, EQ Modes, Remote Control, Bluetooth Sound bar, Home Theatre Soundbar Speaker (Premium Black)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 3999,
-      "price_str": "₹3,999",
-      "original_str": "₹17,990",
-      "discount": 78,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61bf2U9OTqL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0F8BKS7HR?tag=smartdealh0b9-21",
-      "score": 96,
-      "checked_at": "2026-12-19T17:11:49.109Z",
-      "posted_at": "2026-12-20 00:14 IST"
     }
   ]
 }
