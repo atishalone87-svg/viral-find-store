@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-25 00:11 IST",
+  "updated_at": "2026-12-25 06:47 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FLYJ6H77",
+      "title": "Safari Genius Alley 66cm Medium Check-in Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Luggage, Travel Bag, Suitcase for ...",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 1649,
+      "price_str": "₹1,649",
+      "original_str": "₹8,999",
+      "discount": 82,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61hxRkDv6mL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FLYJ6H77?tag=smartdealh0b9-21",
+      "score": 128,
+      "checked_at": "2026-12-23T14:52:02.896Z",
+      "posted_at": "2026-12-25 06:47 IST"
+    },
+    {
+      "asin": "B0847MDVNB",
+      "title": "HP S1000 Plus Silent USB Wireless Computer Mute Mouse 1600DPI USB (7YA12PA)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 289,
+      "price_str": "₹289",
+      "original_str": "₹1,098",
+      "discount": 74,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61px9mMT2jL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0847MDVNB?tag=smartdealh0b9-21",
+      "score": 125,
+      "checked_at": "2026-12-24T18:48:32.002Z",
+      "posted_at": "2026-12-25 06:47 IST"
+    },
     {
       "asin": "B0D2YLP3PH",
       "title": "HP 15.6 Modular Laptop Bag",
@@ -783,40 +817,6 @@
       "score": 96,
       "checked_at": "2026-12-19T17:11:49.109Z",
       "posted_at": "2026-12-20 00:14 IST"
-    },
-    {
-      "asin": "B0FWCRMYGT",
-      "title": "Noise Diva Araya Smartwatch for Women with AMOLED Display (850 Nits), 60 Precision-Set Crystals, Cycle Tracking, Skin Temperature, SOS with Live Locat...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 4499,
-      "price_str": "₹4,499",
-      "original_str": "₹7,999",
-      "discount": 44,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/819ZWX2Nm9L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FWCRMYGT?tag=smartdealh0b9-21",
-      "score": 77,
-      "checked_at": "2026-12-19T16:44:29.494Z",
-      "posted_at": "2026-12-20 00:14 IST"
-    },
-    {
-      "asin": "B0GSFGPCMR",
-      "title": "Zebronics 2026 Launch 60W Bluetooth Speaker, Upto 6Hrs Playback, Dual 78mm Drivers, Dual Passive Radiators, Multicolor LED Light, TWS, BT v5.3, USB, A...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2999,
-      "price_str": "₹2,999",
-      "original_str": "₹9,999",
-      "discount": 70,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/81ksVkfMhiL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GSFGPCMR?tag=smartdealh0b9-21",
-      "score": 103,
-      "checked_at": "2026-12-19T13:39:09.936Z",
-      "posted_at": "2026-12-19 21:08 IST"
     }
   ]
 }
