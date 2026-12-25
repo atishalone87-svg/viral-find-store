@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-25 15:50 IST",
+  "updated_at": "2026-12-26 00:11 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0D1MMF994",
+      "title": "Sulfar Foldable Ladder 5 Steps, Home Ladder Folding Step Stool with Wide Anti-Slip Pedal, Adults Folding Sturdy Steel Ladder for Home, Kitchen, Garden...",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 638,
+      "price_str": "₹638",
+      "original_str": "₹13,195",
+      "discount": 95,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51Lxn0FTp6L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D1MMF994?tag=smartdealh0b9-21",
+      "score": 161,
+      "checked_at": "2026-12-25T15:10:50.147Z",
+      "posted_at": "2026-12-26 00:11 IST"
+    },
+    {
+      "asin": "B0BYDWD4VL",
+      "title": "HP 330 15.6-inch Laptop Backpack/Trolley Pass-Through; Padded Back Panel; Padded air mesh Panel/Hand wash and air Dry/1 Year Limited Warranty (793A7AA)",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 382,
+      "price_str": "₹382",
+      "original_str": "₹2,999",
+      "discount": 87,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/A1KwlpA8pTL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0BYDWD4VL?tag=smartdealh0b9-21",
+      "score": 148,
+      "checked_at": "2026-12-10T08:24:55.834Z",
+      "posted_at": "2026-12-26 00:11 IST"
+    },
     {
       "asin": "B0DPHJ2Q3H",
       "title": "Urbanmade Hard water softener for Home water softener for bathroom & Shower Device Improves Hair & Skin Condition 15 Stage hard water filter for tap &...",
@@ -783,40 +817,6 @@
       "score": 117,
       "checked_at": "2026-12-20T06:00:01.660Z",
       "posted_at": "2026-12-20 12:26 IST"
-    },
-    {
-      "asin": "B0DXNYJRMH",
-      "title": "boAt Nirvana Zenith Pro (2025 Launch), 50dB Hybrid ANC, Spatial Audio, Hi-Res Audio LDAC, 6Mics AI-ENx, 80 Hrs Battery, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Velvet Grey)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2499,
-      "price_str": "₹2,499",
-      "original_str": "₹14,990",
-      "discount": 83,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71T1FpSkGXL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DXNYJRMH?tag=smartdealh0b9-21",
-      "score": 101,
-      "checked_at": "2026-12-20T02:28:08.253Z",
-      "posted_at": "2026-12-20 09:16 IST"
-    },
-    {
-      "asin": "B0DXPL5XHF",
-      "title": "boAt Nirvana Zenith Pro (2025), 50dB Hybrid Adaptive ANC, Spatial Audio, Hi-Res Audio LDAC, 6Mics AI-ENx, 80 Hrs Battery, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Platinum Gold)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2499,
-      "price_str": "₹2,499",
-      "original_str": "₹14,990",
-      "discount": 83,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61F5uOdJqlL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DXPL5XHF?tag=smartdealh0b9-21",
-      "score": 101,
-      "checked_at": "2026-12-20T02:28:08.206Z",
-      "posted_at": "2026-12-20 09:16 IST"
     }
   ]
 }
