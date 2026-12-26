@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-26 15:18 IST",
+  "updated_at": "2026-12-26 23:08 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B088TJ9CCJ",
+      "title": "j5create USB C to HDMI and VGA Adapter, Type C Dual Display Converter, 4K 60Hz HDMI or 1920x1200 VGA Separately and 1080p Mirror Together, for MacBook...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 417,
+      "price_str": "₹417",
+      "original_str": "₹3,790",
+      "discount": 89,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61P+6497xmL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B088TJ9CCJ?tag=smartdealh0b9-21",
+      "score": 140,
+      "checked_at": "2026-12-26T15:09:18.430Z",
+      "posted_at": "2026-12-26 23:08 IST"
+    },
+    {
+      "asin": "B0C1JPLCWS",
+      "title": "Amazon Brand - Solimo Stainless Steel Water Bottle with Hand Grip and Sipper, Set of 2 | Leak-Proof | BPA Free | 1000 ml (Black)",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 324,
+      "price_str": "₹324",
+      "original_str": "₹1,499",
+      "discount": 78,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/91JcNTR-iEL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0C1JPLCWS?tag=smartdealh0b9-21",
+      "score": 121,
+      "checked_at": "2026-12-26T08:39:32.606Z",
+      "posted_at": "2026-12-26 23:08 IST"
+    },
     {
       "asin": "B0FQ31HT7P",
       "title": "Zebronics in-Ear Wireless Earbuds, 50dB Hybrid ANC, Upto 27 Hrs Backup, Transparency Mode, 13mm Neodymium Magnet Drivers, 3 EQ Modes, Low-Latency Gami...",
@@ -783,40 +817,6 @@
       "score": 96,
       "checked_at": "2026-12-20T03:07:48.652Z",
       "posted_at": "2026-12-20 21:12 IST"
-    },
-    {
-      "asin": "B0G87RV2L4",
-      "title": "CMF by Nothing Power 33W Fast Charger (Model C383) | USB Type-C Wall Charging Adapter | PPS Support | White | Adapter Only (No Cable)",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 649,
-      "price_str": "₹649",
-      "original_str": "₹1,499",
-      "discount": 57,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51K62qw6BwL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0G87RV2L4?tag=smartdealh0b9-21",
-      "score": 108,
-      "checked_at": "2026-12-20T11:47:58.834Z",
-      "posted_at": "2026-12-20 18:23 IST"
-    },
-    {
-      "asin": "B0C6TWHVLZ",
-      "title": "AGARO Regal 3 Jar Personal Blender, 400W, Serrated and Cross Blade with Detachable Base, Mixer/Grinder/Smoothie/Juice Maker, Red & Black",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 1900,
-      "price_str": "₹1,900",
-      "original_str": "₹3,490",
-      "discount": 46,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71vCBEGEQjL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0C6TWHVLZ?tag=smartdealh0b9-21",
-      "score": 97,
-      "checked_at": "2026-12-20T02:35:54.724Z",
-      "posted_at": "2026-12-20 18:23 IST"
     }
   ]
 }
