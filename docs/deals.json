@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-26 23:08 IST",
+  "updated_at": "2026-12-27 03:13 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DP9JPG3L",
+      "title": "Cadlec JarGenie Juicer Mixer Grinder | 4 Versatile Jars for Juicing, Grinding & Mixing | Shockproof ABS Body | Heavy-Duty Motor | 18-Month Warranty",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 999,
+      "price_str": "₹999",
+      "original_str": "₹3,499",
+      "discount": 71,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/715Ctz-rtQL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DP9JPG3L?tag=smartdealh0b9-21",
+      "score": 129,
+      "checked_at": "2026-12-18T17:16:24.850Z",
+      "posted_at": "2026-12-27 03:13 IST"
+    },
+    {
+      "asin": "B0FTSFX9LH",
+      "title": "Cadlec CookFusion_5 2000W Induction Cooktop | 8 Cooking Modes, Auto Shut-Off, Over-Heat Protection, LED Display, BIS Approved, 2-Year Warranty | Black",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 1199,
+      "price_str": "₹1,199",
+      "original_str": "₹3,999",
+      "discount": 70,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71QD2NrVimL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FTSFX9LH?tag=smartdealh0b9-21",
+      "score": 121,
+      "checked_at": "2026-12-12T16:00:06.650Z",
+      "posted_at": "2026-12-27 03:13 IST"
+    },
     {
       "asin": "B088TJ9CCJ",
       "title": "j5create USB C to HDMI and VGA Adapter, Type C Dual Display Converter, 4K 60Hz HDMI or 1920x1200 VGA Separately and 1080p Mirror Together, for MacBook...",
@@ -783,40 +817,6 @@
       "score": 91,
       "checked_at": "2026-12-20T16:07:11.357Z",
       "posted_at": "2026-12-21 00:22 IST"
-    },
-    {
-      "asin": "B09P14VKF8",
-      "title": "Boldfit Smart Shaker Bottles For BCAA & Pre-Post Workout Supplement Protein Shake Gym Sipper Bottle For Men & Women, BPA Free With Storage Compartment -600ml, Black",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 299,
-      "price_str": "₹299",
-      "original_str": "₹799",
-      "discount": 63,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61Z2jiZogFL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B09P14VKF8?tag=smartdealh0b9-21",
-      "score": 114,
-      "checked_at": "2026-12-20T15:28:18.889Z",
-      "posted_at": "2026-12-20 21:12 IST"
-    },
-    {
-      "asin": "B00W9EKWC6",
-      "title": "MILTON Thermosteel Elfin 500 Bottle, (Steel Plain, Silver)",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 423,
-      "price_str": "₹423",
-      "original_str": "₹775",
-      "discount": 45,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61LL2-EwqtL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B00W9EKWC6?tag=smartdealh0b9-21",
-      "score": 96,
-      "checked_at": "2026-12-20T03:07:48.652Z",
-      "posted_at": "2026-12-20 21:12 IST"
     }
   ]
 }
