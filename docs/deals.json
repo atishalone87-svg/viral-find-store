@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-26 06:36 IST",
+  "updated_at": "2026-12-26 15:18 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FQ31HT7P",
+      "title": "Zebronics in-Ear Wireless Earbuds, 50dB Hybrid ANC, Upto 27 Hrs Backup, Transparency Mode, 13mm Neodymium Magnet Drivers, 3 EQ Modes, Low-Latency Gami...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 640,
+      "price_str": "₹640",
+      "original_str": "₹5,999",
+      "discount": 89,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61I4Xvl2nvL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FQ31HT7P?tag=smartdealh0b9-21",
+      "score": 132,
+      "checked_at": "2026-12-26T04:34:14.982Z",
+      "posted_at": "2026-12-26 15:18 IST"
+    },
+    {
+      "asin": "B0FQ32ZD7V",
+      "title": "Zebronics in-Ear Wireless Earbuds, 50dB Hybrid ANC, Upto 27 Hrs Backup, Transparency Mode, 13mm Neodymium Magnet Drivers, 3 EQ Modes, Low-Latency Gaming, Quad Mic, BT v6.0 (Monk Pro, Grey)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 699,
+      "price_str": "₹699",
+      "original_str": "₹5,999",
+      "discount": 88,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61eASWn5lwL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FQ32ZD7V?tag=smartdealh0b9-21",
+      "score": 131,
+      "checked_at": "2026-12-26T07:13:47.591Z",
+      "posted_at": "2026-12-26 15:18 IST"
+    },
     {
       "asin": "B0D7MGVHSP",
       "title": "boAt Rockerz 261 Pro in-Ear Neckband(Lazer Lime)",
@@ -783,40 +817,6 @@
       "score": 97,
       "checked_at": "2026-12-20T02:35:54.724Z",
       "posted_at": "2026-12-20 18:23 IST"
-    },
-    {
-      "asin": "B0D3596YR4",
-      "title": "Portronics Luxcell B 20K Advanced 20000 mAh Power Bank with 22.5W Max Output, LED Indicator, 22.5w Mach USB-A Output, 20w Type C PD Output, Type C Inp...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1113,
-      "price_str": "₹1,113",
-      "original_str": "₹3,499",
-      "discount": 68,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/51irEDFZOTL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0D3596YR4?tag=smartdealh0b9-21",
-      "score": 104,
-      "checked_at": "2026-12-20T07:09:29.606Z",
-      "posted_at": "2026-12-20 15:10 IST"
-    },
-    {
-      "asin": "B0C1C374G3",
-      "title": "Fastrack Silver White Dial Analog Watch for Men -3278SM04",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 717,
-      "price_str": "₹717",
-      "original_str": "₹1,495",
-      "discount": 52,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71eIXLbSXFL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0C1C374G3?tag=smartdealh0b9-21",
-      "score": 103,
-      "checked_at": "2026-12-20T07:57:58.671Z",
-      "posted_at": "2026-12-20 15:10 IST"
     }
   ]
 }
