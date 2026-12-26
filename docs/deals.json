@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-26 00:11 IST",
+  "updated_at": "2026-12-26 06:36 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0D7MGVHSP",
+      "title": "boAt Rockerz 261 Pro in-Ear Neckband(Lazer Lime)",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 543,
+      "price_str": "₹543",
+      "original_str": "₹5,999",
+      "discount": 91,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61xfErnLs2L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D7MGVHSP?tag=smartdealh0b9-21",
+      "score": 134,
+      "checked_at": "2026-12-25T14:03:36.223Z",
+      "posted_at": "2026-12-26 06:36 IST"
+    },
+    {
+      "asin": "B0DP9JG2XP",
+      "title": "Cadlec Jarsphere Juicer Mixer Grinder | 4 Versatile Jars for Juicing, Grinding & Mixing | Shockproof ABS Body | Heavy-Duty Motor | 18-Month Warranty",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 999,
+      "price_str": "₹999",
+      "original_str": "₹3,499",
+      "discount": 71,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61XTVhDu+jL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DP9JG2XP?tag=smartdealh0b9-21",
+      "score": 129,
+      "checked_at": "2026-12-11T07:18:38.039Z",
+      "posted_at": "2026-12-26 06:36 IST"
+    },
     {
       "asin": "B0D1MMF994",
       "title": "Sulfar Foldable Ladder 5 Steps, Home Ladder Folding Step Stool with Wide Anti-Slip Pedal, Adults Folding Sturdy Steel Ladder for Home, Kitchen, Garden...",
@@ -783,40 +817,6 @@
       "score": 103,
       "checked_at": "2026-12-20T07:57:58.671Z",
       "posted_at": "2026-12-20 15:10 IST"
-    },
-    {
-      "asin": "B07S9S8B4N",
-      "title": "Men's Anzarun Lite Road Running Shoe",
-      "store": "Amazon",
-      "category": "Footwear",
-      "est_commission_pct": 9.0,
-      "price": 1379,
-      "price_str": "₹1,379",
-      "original_str": "₹4,499",
-      "discount": 69,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/616ORfaXPuL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B07S9S8B4N?tag=smartdealh0b9-21",
-      "score": 128,
-      "checked_at": "2026-12-20T04:33:52.826Z",
-      "posted_at": "2026-12-20 12:26 IST"
-    },
-    {
-      "asin": "B07PYJK5PH",
-      "title": "Cello Non-Stick 12 Cavity Grill Appam Patra with Stainless Steel Lid",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 438,
-      "price_str": "₹438",
-      "original_str": "₹1,290",
-      "discount": 66,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71iown2vENL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B07PYJK5PH?tag=smartdealh0b9-21",
-      "score": 117,
-      "checked_at": "2026-12-20T06:00:01.660Z",
-      "posted_at": "2026-12-20 12:26 IST"
     }
   ]
 }
