@@ -197,11 +197,11 @@
       "message_id": 2760
     },
     "B0BBVBCL3F": {
-      "ts": "2026-12-13T04:56:10.807011+00:00",
+      "ts": "2026-12-27T05:34:52.580133+00:00",
       "title": "boAt Newly Launched Aavante Bar Orion with 160W RMS boAt Signature Sound, 2.1 CH, BT v5.3, Multi-Compatibility Modes, Wired Subwoofer, EQ Controls, Dynamic LEDs & Master Remote Control(Premium Black)",
-      "price": "₹3,252",
-      "discount": 85,
-      "message_id": 2761
+      "price": "₹2,765",
+      "discount": 87,
+      "message_id": 2926
     },
     "B0GK5R9DJG": {
       "ts": "2026-12-13T07:41:26.030212+00:00",
@@ -1287,6 +1287,13 @@
       "price": "₹324",
       "discount": 78,
       "message_id": 2922
+    },
+    "B0GYLMB4HK": {
+      "ts": "2026-12-27T05:34:45.302791+00:00",
+      "title": "Magnetic Selfie Light for Phone with 3 Color Modes (White)",
+      "price": "₹999",
+      "discount": 71,
+      "message_id": 2925
     }
   }
 }
