@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-27 11:04 IST",
+  "updated_at": "2026-12-27 18:33 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0GK5R9DJG",
+      "title": "SHIENZY Women Korean Style Night Suit | Round Neck Short Sleeve Cute Printed Cotton Blend Pajama Set for Girls & Women | Soft Nightwear, Loungewear, S...",
+      "store": "Amazon",
+      "category": "Fashion",
+      "est_commission_pct": 9.0,
+      "price": 361,
+      "price_str": "₹361",
+      "original_str": "₹4,999",
+      "discount": 93,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71g80PFV2vL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GK5R9DJG?tag=smartdealh0b9-21",
+      "score": 152,
+      "checked_at": "2026-12-13T05:58:57.163Z",
+      "posted_at": "2026-12-27 18:33 IST"
+    },
+    {
+      "asin": "B0FCXYN4T2",
+      "title": "Amazon Basics Power Bank, 10000mAh, 35W Nano, Built-in Type C Cable, 2 Ports - Metallic Silver",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1022,
+      "price_str": "₹1,022",
+      "original_str": "₹3,499",
+      "discount": 71,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51FjR4KaCrL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FCXYN4T2?tag=smartdealh0b9-21",
+      "score": 122,
+      "checked_at": "2026-12-27T05:57:41.350Z",
+      "posted_at": "2026-12-27 18:33 IST"
+    },
     {
       "asin": "B0GYLMB4HK",
       "title": "Magnetic Selfie Light for Phone with 3 Color Modes (White)",
@@ -783,40 +817,6 @@
       "score": 106,
       "checked_at": "2026-12-21T03:23:52.233Z",
       "posted_at": "2026-12-21 09:28 IST"
-    },
-    {
-      "asin": "B0GPCGPWB4",
-      "title": "Amkette XS Series Flow S Ergonomic Wireless Mouse/Bluetooth Mouse with Side Scroll, 2.4G + 3BT, 7 Buttons, Multi-OS,3200 DPI Adjustable, 1000Hz Pollin...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1199,
-      "price_str": "₹1,199",
-      "original_str": "₹2,499",
-      "discount": 52,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61+lonOoIML.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GPCGPWB4?tag=smartdealh0b9-21",
-      "score": 88,
-      "checked_at": "2026-12-20T08:27:01.036Z",
-      "posted_at": "2026-12-21 03:21 IST"
-    },
-    {
-      "asin": "B0GGHLBJL3",
-      "title": "Saffola 25g High Protein Oats | 14g High Fibre | 1kg | Chocolate flavour | No Refined Sugar | With Almonds, Raisin, Pumpkin and Chia Seeds | Rolled Oa...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 299,
-      "price_str": "₹299",
-      "original_str": "₹559",
-      "discount": 47,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/71ilsyFOryL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GGHLBJL3?tag=smartdealh0b9-21",
-      "score": 83,
-      "checked_at": "2026-12-20T14:49:02.759Z",
-      "posted_at": "2026-12-21 03:21 IST"
     }
   ]
 }
