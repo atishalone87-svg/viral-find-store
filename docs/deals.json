@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-27 18:33 IST",
+  "updated_at": "2026-12-28 01:11 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0CBXGJ451",
+      "title": "Portronics Toofan Mini Portable Rechargeable Fan with 3 Speed Modes, Upto 7800 RPM Max Speed, 2000 mAh Battery, Type C Charging Port, Magnetic Base fo...",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 459,
+      "price_str": "₹459",
+      "original_str": "₹1,499",
+      "discount": 69,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51bHPX7AhPL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0CBXGJ451?tag=smartdealh0b9-21",
+      "score": 135,
+      "checked_at": "2026-12-27T13:50:48.570Z",
+      "posted_at": "2026-12-28 01:11 IST"
+    },
+    {
+      "asin": "B0D2R2QXQZ",
+      "title": "Crompton Laser Ray Smile 20W LED Batten | Energy Efficient Batten for Home | Cool Day Light (6500K) (Pack of 10)",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 1096,
+      "price_str": "₹1,096",
+      "original_str": "₹5,750",
+      "discount": 81,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/81TKqJdY4OL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0D2R2QXQZ?tag=smartdealh0b9-21",
+      "score": 124,
+      "checked_at": "2026-12-27T18:24:12.021Z",
+      "posted_at": "2026-12-28 01:11 IST"
+    },
     {
       "asin": "B0GK5R9DJG",
       "title": "SHIENZY Women Korean Style Night Suit | Round Neck Short Sleeve Cute Printed Cotton Blend Pajama Set for Girls & Women | Soft Nightwear, Loungewear, S...",
@@ -783,40 +817,6 @@
       "score": 130,
       "checked_at": "2026-12-21T05:37:27.226Z",
       "posted_at": "2026-12-21 12:57 IST"
-    },
-    {
-      "asin": "B0DG8M74Z8",
-      "title": "Judge by Prestige Ace Aluminium Non-Stick Cookware - BYK Set Kadai Dia 20 cm - 1 Unit, Fry Pan Dia 20 cm - 1 Unit, Omni Tawa Dia 25 cm -1 Unit",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 812,
-      "price_str": "₹812",
-      "original_str": "₹2,165",
-      "discount": 62,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/515a2mz5TOL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DG8M74Z8?tag=smartdealh0b9-21",
-      "score": 113,
-      "checked_at": "2026-12-21T03:28:34.309Z",
-      "posted_at": "2026-12-21 09:28 IST"
-    },
-    {
-      "asin": "B0GT5FHB6N",
-      "title": "Lifelong Portable Mini Fan with LED Light | 3 Speed Settings, 2800 RPM | Built-In LED Light with 3 Light Modes | 5W BLDC M...",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 730,
-      "price_str": "₹730",
-      "original_str": "₹1,399",
-      "discount": 48,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71sv892TagL._AC_UY218_.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0GT5FHB6N?tag=smartdealh0b9-21",
-      "score": 106,
-      "checked_at": "2026-12-21T03:23:52.233Z",
-      "posted_at": "2026-12-21 09:28 IST"
     }
   ]
 }
