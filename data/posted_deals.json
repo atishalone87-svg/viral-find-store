@@ -176,11 +176,11 @@
       "message_id": 2757
     },
     "B09C2JSMFB": {
-      "ts": "2026-12-13T01:48:47.854739+00:00",
+      "ts": "2026-12-28T11:15:32.064273+00:00",
       "title": "Samsung 27 Inch (68.58 cm) FHD Curved 3-Sided Bezel-Less Monitor (LC27R500FHWXXL, Dark Blue Grey)",
-      "price": "₹3,645",
-      "discount": 83,
-      "message_id": 2758
+      "price": "₹3,281",
+      "discount": 84,
+      "message_id": 2934
     },
     "B0DP9S42DN": {
       "ts": "2026-12-13T01:48:50.546450+00:00",
@@ -1315,6 +1315,13 @@
       "price": "₹999",
       "discount": 75,
       "message_id": 2931
+    },
+    "B0DG2WDRCM": {
+      "ts": "2026-12-28T11:15:24.276783+00:00",
+      "title": "Amzon Basics 10000mAh 20W Fast Charging Power Bank and 15W Wireless Output | Type C Power Delivery (Input & Output) Quick Charge| Two Way Fast Charge ...",
+      "price": "₹850",
+      "discount": 86,
+      "message_id": 2933
     }
   }
 }
