@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-28 16:45 IST",
+  "updated_at": "2026-12-29 03:52 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B07P6VW9GQ",
+      "title": "Amazon Brand - Solimo Plastic Storage Containers with Lid, Set of 12 (250ml each), Blue",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 289,
+      "price_str": "₹289",
+      "original_str": "₹950",
+      "discount": 70,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/713TPoNd1AL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07P6VW9GQ?tag=smartdealh0b9-21",
+      "score": 136,
+      "checked_at": "2026-12-28T12:28:52.598Z",
+      "posted_at": "2026-12-29 03:52 IST"
+    },
+    {
+      "asin": "B0FDFRGWN8",
+      "title": "boAt (2025 Launch Airdopes Prime 412, 4Mics AI-ENx Tech, 50 Hrs Battery, Multipoint Connectivity,Fast Charge, App Support, Bluetooth Earbuds, TWS Ear ...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 850,
+      "price_str": "₹850",
+      "original_str": "₹4,490",
+      "discount": 81,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61N2RlHl0DL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FDFRGWN8?tag=smartdealh0b9-21",
+      "score": 132,
+      "checked_at": "2026-12-28T14:33:09.312Z",
+      "posted_at": "2026-12-29 03:52 IST"
+    },
     {
       "asin": "B0DG2WDRCM",
       "title": "Amzon Basics 10000mAh 20W Fast Charging Power Bank and 15W Wireless Output | Type C Power Delivery (Input & Output) Quick Charge| Two Way Fast Charge ...",
@@ -783,40 +817,6 @@
       "score": 122,
       "checked_at": "2026-12-21T12:49:40.452Z",
       "posted_at": "2026-12-21 21:23 IST"
-    },
-    {
-      "asin": "B0F4N493XH",
-      "title": "ZEBRONICS Silencio 111, Wireless Headphone, Hybrid ANC (50dB), 55*Hrs Backup, Transparency Mode, 40mm Titanium Drivers, 3 EQ Modes, ENC, Gaming Mode, ...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1499,
-      "price_str": "₹1,499",
-      "original_str": "₹8,999",
-      "discount": 83,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71MKb4WfjWL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0F4N493XH?tag=smartdealh0b9-21",
-      "score": 134,
-      "checked_at": "2026-12-21T11:07:25.473Z",
-      "posted_at": "2026-12-21 18:33 IST"
-    },
-    {
-      "asin": "B0F4N3T2PH",
-      "title": "ZEBRONICS SILENCIO 111, Wireless Headphone, Hybrid ANC (50dB), 55*Hrs Backup, Transparency Mode, 40mm Titanium Drivers, 3 EQ Modes, ENC, Gaming Mode, ...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1499,
-      "price_str": "₹1,499",
-      "original_str": "₹8,999",
-      "discount": 83,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71B76Dp0iSL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0F4N3T2PH?tag=smartdealh0b9-21",
-      "score": 134,
-      "checked_at": "2026-12-21T10:17:23.404Z",
-      "posted_at": "2026-12-21 18:33 IST"
     }
   ]
 }
