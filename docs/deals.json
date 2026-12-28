@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-28 01:11 IST",
+  "updated_at": "2026-12-28 06:29 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DS2VWDD9",
+      "title": "Noise Buds VS102 Plus Truly Wireless Earbuds with Flybird Design, 70H of Playtime, Quad Mic with ENC, Instacharge(10 Min=120 Min), Bluetooth V5.3(Sere...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 999,
+      "price_str": "₹999",
+      "original_str": "₹3,999",
+      "discount": 75,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/513vkt4nZGL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DS2VWDD9?tag=smartdealh0b9-21",
+      "score": 118,
+      "checked_at": "2026-12-27T20:51:46.534Z",
+      "posted_at": "2026-12-28 06:29 IST"
+    },
+    {
+      "asin": "B07TKFBKHC",
+      "title": "Canon PIXMA GM2070 Single Function Wi-Fi Mono Ink Tank Printer with Auto-Duplex Printing and Networking (Black)",
+      "store": "Amazon",
+      "category": "Office & Desk",
+      "est_commission_pct": 7.0,
+      "price": 3015,
+      "price_str": "₹3,015",
+      "original_str": "₹14,299",
+      "discount": 79,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71nlFMuiyML.jpg",
+      "affiliate_url": "https://amazon.in/dp/B07TKFBKHC?tag=smartdealh0b9-21",
+      "score": 116,
+      "checked_at": "2026-12-22T11:56:33.551Z",
+      "posted_at": "2026-12-28 06:29 IST"
+    },
     {
       "asin": "B0CBXGJ451",
       "title": "Portronics Toofan Mini Portable Rechargeable Fan with 3 Speed Modes, Upto 7800 RPM Max Speed, 2000 mAh Battery, Type C Charging Port, Magnetic Base fo...",
@@ -783,40 +817,6 @@
       "score": 100,
       "checked_at": "2026-12-21T05:39:59.670Z",
       "posted_at": "2026-12-21 15:32 IST"
-    },
-    {
-      "asin": "B0FFMNSTMP",
-      "title": "Lifelong 450W Hand Mixer with Beaters & Dough Hooks | 5-Speed Control with Turbo Boost | Low Noise 100% Copper DC Motor | Large Eject Button | Electric Beater for Cake, Dough, Cream & More",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 1144,
-      "price_str": "₹1,144",
-      "original_str": "₹3,499",
-      "discount": 67,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/717BMoG3wTL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FFMNSTMP?tag=smartdealh0b9-21",
-      "score": 133,
-      "checked_at": "2026-12-21T05:21:52.608Z",
-      "posted_at": "2026-12-21 12:57 IST"
-    },
-    {
-      "asin": "B01CZ00NSG",
-      "title": "HIKVISION Infrared 1080p FHD 2MP 360° Viewing Area Security Camera, White Bullet Cameras",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 895,
-      "price_str": "₹895",
-      "original_str": "₹4,300",
-      "discount": 79,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/415sJ2MmgmL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B01CZ00NSG?tag=smartdealh0b9-21",
-      "score": 130,
-      "checked_at": "2026-12-21T05:37:27.226Z",
-      "posted_at": "2026-12-21 12:57 IST"
     }
   ]
 }

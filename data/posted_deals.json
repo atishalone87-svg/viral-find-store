@@ -106,11 +106,11 @@
       "message_id": 2747
     },
     "B07TKFBKHC": {
-      "ts": "2026-12-12T10:27:38.322257+00:00",
+      "ts": "2026-12-28T00:59:52.204033+00:00",
       "title": "Canon PIXMA GM2070 Single Function Wi-Fi Mono Ink Tank Printer with Auto-Duplex Printing and Networking (Black)",
       "price": "₹3,015",
       "discount": 79,
-      "message_id": 2748
+      "message_id": 2932
     },
     "B09DF9F137": {
       "ts": "2026-12-12T10:27:41.184259+00:00",
@@ -1308,6 +1308,13 @@
       "price": "₹1,096",
       "discount": 81,
       "message_id": 2930
+    },
+    "B0DS2VWDD9": {
+      "ts": "2026-12-28T00:59:45.010943+00:00",
+      "title": "Noise Buds VS102 Plus Truly Wireless Earbuds with Flybird Design, 70H of Playtime, Quad Mic with ENC, Instacharge(10 Min=120 Min), Bluetooth V5.3(Sere...",
+      "price": "₹999",
+      "discount": 75,
+      "message_id": 2931
     }
   }
 }
