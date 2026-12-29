@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-29 22:41 IST",
+  "updated_at": "2026-12-30 05:00 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0B749CCHF",
+      "title": "Teal by Chumbak Forest Jade Wrist Watch",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 669,
+      "price_str": "₹669",
+      "original_str": "₹2,795",
+      "discount": 76,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61CP9GPnVfL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0B749CCHF?tag=smartdealh0b9-21",
+      "score": 127,
+      "checked_at": "2026-12-29T09:42:35.801Z",
+      "posted_at": "2026-12-30 05:00 IST"
+    },
+    {
+      "asin": "B0764M9QVV",
+      "title": "Head & Shoulders , Anti Dandruff Shampoo, Cool Menthol , 1 L",
+      "store": "Amazon",
+      "category": "Beauty & Grooming",
+      "est_commission_pct": 7.5,
+      "price": 381,
+      "price_str": "₹381",
+      "original_str": "₹1,555",
+      "discount": 75,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/61rkIBaYLkL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0764M9QVV?tag=smartdealh0b9-21",
+      "score": 117,
+      "checked_at": "2026-12-27T04:57:16.400Z",
+      "posted_at": "2026-12-30 05:00 IST"
+    },
     {
       "asin": "B0FLYHVT6Y",
       "title": "Safari Genius Alley 55cm Cabin Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Carry on Luggage, Travel Bag, Suitcase for T...",
@@ -783,40 +817,6 @@
       "score": 83,
       "checked_at": "2026-12-12T00:07:52.039Z",
       "posted_at": "2026-12-22 06:33 IST"
-    },
-    {
-      "asin": "B08C7S9RNY",
-      "title": "Boldfit Resistance Bands Mini Loop,Perfect for Toning & Home Workout",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 399,
-      "price_str": "₹399",
-      "original_str": "₹999",
-      "discount": 60,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61zzZzmLl3L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B08C7S9RNY?tag=smartdealh0b9-21",
-      "score": 96,
-      "checked_at": "2026-12-21T14:17:48.833Z",
-      "posted_at": "2026-12-22 03:16 IST"
-    },
-    {
-      "asin": "B0DG977H1C",
-      "title": "fizzytech Premium Artificial 6 Ft Christmas Pine Tree with 260 Hinged Branches, PVC Pine Material Xmas Miniature Tree for Christmas/New Year/Festival/...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2999,
-      "price_str": "₹2,999",
-      "original_str": "₹9,999",
-      "discount": 70,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/715o8aT7COL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DG977H1C?tag=smartdealh0b9-21",
-      "score": 88,
-      "checked_at": "2026-12-21T10:03:30.629Z",
-      "posted_at": "2026-12-22 03:16 IST"
     }
   ]
 }

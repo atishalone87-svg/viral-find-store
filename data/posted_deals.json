@@ -449,11 +449,11 @@
       "message_id": 2798
     },
     "B0764M9QVV": {
-      "ts": "2026-12-15T07:59:17.176836+00:00",
+      "ts": "2026-12-29T23:30:14.637706+00:00",
       "title": "Head & Shoulders , Anti Dandruff Shampoo, Cool Menthol , 1 L",
       "price": "₹381",
-      "discount": 59,
-      "message_id": 2799
+      "discount": 75,
+      "message_id": 2942
     },
     "B0H7SQKWTR": {
       "ts": "2026-12-15T10:51:13.366424+00:00",
@@ -1364,6 +1364,13 @@
       "price": "₹1,999",
       "discount": 82,
       "message_id": 2940
+    },
+    "B0B749CCHF": {
+      "ts": "2026-12-29T23:30:06.360307+00:00",
+      "title": "Teal by Chumbak Forest Jade Wrist Watch",
+      "price": "₹669",
+      "discount": 76,
+      "message_id": 2941
     }
   }
 }
