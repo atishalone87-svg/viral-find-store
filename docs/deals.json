@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-29 03:52 IST",
+  "updated_at": "2026-12-29 12:28 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0GHN3JMB7",
+      "title": "Fire-Boltt Glitz Women Smart Watch with 1.19 AMOLED Display, Bluetooth Calling, Rotating Crown, Always On Display, 1000 Nits Brightness, IP68 Waterpro...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹16,999",
+      "discount": 91,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71Koiqay1eL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GHN3JMB7?tag=smartdealh0b9-21",
+      "score": 142,
+      "checked_at": "2026-12-29T06:51:20.547Z",
+      "posted_at": "2026-12-29 12:28 IST"
+    },
+    {
+      "asin": "B0GH7X63PT",
+      "title": "Fire-Boltt Glitz Women Smart Watch with 1.19 AMOLED Display, Bluetooth Calling, Rotating Crown, Always On Display, 1000 Nits Brightness, IP68 Waterpro...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1499,
+      "price_str": "₹1,499",
+      "original_str": "₹16,999",
+      "discount": 91,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61pAyN4ZnPL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0GH7X63PT?tag=smartdealh0b9-21",
+      "score": 142,
+      "checked_at": "2026-12-29T06:50:43.401Z",
+      "posted_at": "2026-12-29 12:28 IST"
+    },
     {
       "asin": "B07P6VW9GQ",
       "title": "Amazon Brand - Solimo Plastic Storage Containers with Lid, Set of 12 (250ml each), Blue",
@@ -783,40 +817,6 @@
       "score": 106,
       "checked_at": "2026-12-21T16:01:25.860Z",
       "posted_at": "2026-12-22 00:24 IST"
-    },
-    {
-      "asin": "B0F7RC8JHV",
-      "title": "Amazon Brand - Solimo Triply Stainless Steel Frypan  24 cm | 2.5 mm Thick Base | Even Heating | Induction & Gas Compatible | Scratch Resistant | Heavy...",
-      "store": "Amazon",
-      "category": "Kitchen & Home",
-      "est_commission_pct": 9.0,
-      "price": 568,
-      "price_str": "₹568",
-      "original_str": "₹1,999",
-      "discount": 72,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/41gD+WywsfL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0F7RC8JHV?tag=smartdealh0b9-21",
-      "score": 123,
-      "checked_at": "2026-12-21T12:02:20.407Z",
-      "posted_at": "2026-12-21 21:23 IST"
-    },
-    {
-      "asin": "B0H4VRBSFK",
-      "title": "boAt Stone 350 Pro Plus 16W Signature Sound, Up to 8 Hours Playtime, IPX5 Resistance, Type-C Charging, TWS for 2X Power, Built-in Mic, Voice Assistant...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1449,
-      "price_str": "₹1,449",
-      "original_str": "₹4,990",
-      "discount": 71,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/81ImsJlAZDL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0H4VRBSFK?tag=smartdealh0b9-21",
-      "score": 122,
-      "checked_at": "2026-12-21T12:49:40.452Z",
-      "posted_at": "2026-12-21 21:23 IST"
     }
   ]
 }
