@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-29 12:28 IST",
+  "updated_at": "2026-12-29 22:41 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FLYHVT6Y",
+      "title": "Safari Genius Alley 55cm Cabin Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Carry on Luggage, Travel Bag, Suitcase for T...",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 1199,
+      "price_str": "₹1,199",
+      "original_str": "₹6,999",
+      "discount": 83,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71ILNuMsKgL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FLYHVT6Y?tag=smartdealh0b9-21",
+      "score": 129,
+      "checked_at": "2026-12-29T09:39:57.328Z",
+      "posted_at": "2026-12-29 22:41 IST"
+    },
+    {
+      "asin": "B097B4MH49",
+      "title": "Safari Thorium Royale 8 Wheels 55cm Cabin Trolley Bag Hard Case Carry-on Polycarbonate Luggage, TSA Lock, Wet Pouch Organized Interior, Suitcase for T...",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 1999,
+      "price_str": "₹1,999",
+      "original_str": "₹10,999",
+      "discount": 82,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71LEFdAEz+L.jpg",
+      "affiliate_url": "https://amazon.in/dp/B097B4MH49?tag=smartdealh0b9-21",
+      "score": 128,
+      "checked_at": "2026-12-29T12:17:56.040Z",
+      "posted_at": "2026-12-29 22:41 IST"
+    },
     {
       "asin": "B0GHN3JMB7",
       "title": "Fire-Boltt Glitz Women Smart Watch with 1.19 AMOLED Display, Bluetooth Calling, Rotating Crown, Always On Display, 1000 Nits Brightness, IP68 Waterpro...",
@@ -783,40 +817,6 @@
       "score": 88,
       "checked_at": "2026-12-21T10:03:30.629Z",
       "posted_at": "2026-12-22 03:16 IST"
-    },
-    {
-      "asin": "B08MV82R99",
-      "title": "Bajaj Waterproof 1500 Watts Immersion Rod Heater",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 499,
-      "price_str": "₹499",
-      "original_str": "₹1,120",
-      "discount": 55,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51aLFR3-+2L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B08MV82R99?tag=smartdealh0b9-21",
-      "score": 121,
-      "checked_at": "2026-12-21T18:50:21.450Z",
-      "posted_at": "2026-12-22 00:24 IST"
-    },
-    {
-      "asin": "B0FLY7LYV5",
-      "title": "Boat Chrome Eon, 1.43 (3.63 cm) AMOLED Display, AI Coach Health Insights,Advanced S1 Processor,Auto Heart Rate, HRV,VO2 Max, Stress, TBT Navigation, I...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 2999,
-      "price_str": "₹2,999",
-      "original_str": "₹10,999",
-      "discount": 73,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71IpDtvTpqL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0FLY7LYV5?tag=smartdealh0b9-21",
-      "score": 106,
-      "checked_at": "2026-12-21T16:01:25.860Z",
-      "posted_at": "2026-12-22 00:24 IST"
     }
   ]
 }
