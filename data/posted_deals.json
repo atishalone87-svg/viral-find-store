@@ -1385,6 +1385,20 @@
       "price": "₹1,098",
       "discount": 69,
       "message_id": 2944
+    },
+    "B07B8PL4Z8": {
+      "ts": "2026-12-30T14:09:24.222685+00:00",
+      "title": "Red Chief Leather with Lace Casual Shoes for Men RC3485",
+      "price": "₹475",
+      "discount": 92,
+      "message_id": 2945
+    },
+    "B0751M9X6L": {
+      "ts": "2026-12-30T14:09:31.490303+00:00",
+      "title": "Men's Leather Boat Shoes",
+      "price": "₹745",
+      "discount": 87,
+      "message_id": 2946
     }
   }
 }
