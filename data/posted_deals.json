@@ -1399,6 +1399,20 @@
       "price": "₹745",
       "discount": 87,
       "message_id": 2946
+    },
+    "B0CTQF9W6S": {
+      "ts": "2026-12-30T21:17:18.032752+00:00",
+      "title": "Philips Airfryer Party Sizzler Kit with Double layer grill rack, skewers, HD9820/01, Compatible with Extra Large Airfryer",
+      "price": "₹500",
+      "discount": 50,
+      "message_id": 2947
+    },
+    "B0F38BK5MZ": {
+      "ts": "2026-12-30T21:17:26.519466+00:00",
+      "title": "Amazon Basics Pro Series 2.4G + Bluetooth + USB Triple Mode Ergonomic Mouse | 8000 DPI | RGB Backlit | 7 Programmable Keys | 800mAh Battery | Side Scr...",
+      "price": "₹1,414",
+      "discount": 73,
+      "message_id": 2948
     }
   }
 }
