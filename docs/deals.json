@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-31 02:47 IST",
+  "updated_at": "2026-12-31 11:37 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DRPBPN54",
+      "title": "Rabitat ZYLO Thermosteel Water Bottle - 2 Years Brand Warranty Mad Eye 550ml | Kids Water Bottle for School | Triple Layer Vacuum Insulated Flask | 20...",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 899,
+      "price_str": "₹899",
+      "original_str": "₹1,999",
+      "discount": 55,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/614rhCIrXhL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DRPBPN54?tag=smartdealh0b9-21",
+      "score": 121,
+      "checked_at": "2026-12-17T03:12:33.811Z",
+      "posted_at": "2026-12-31 11:37 IST"
+    },
+    {
+      "asin": "B0CVRXTRBY",
+      "title": "boAt Newly Launched Nirvana Eutopia Bluetooth Headphones with Head Tracking Function, Spatial Audio, Up to 20 HRS Playtime, ENx Tech, ASAP Charge, Hea...",
+      "store": "Amazon",
+      "category": "Top Amazon Deals",
+      "est_commission_pct": 5.0,
+      "price": 1629,
+      "price_str": "₹1,629",
+      "original_str": "₹7,490",
+      "discount": 78,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/71q-M4w+fSL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0CVRXTRBY?tag=smartdealh0b9-21",
+      "score": 114,
+      "checked_at": "2026-12-30T10:48:52.580Z",
+      "posted_at": "2026-12-31 11:37 IST"
+    },
     {
       "asin": "B0CTQF9W6S",
       "title": "Philips Airfryer Party Sizzler Kit with Double layer grill rack, skewers, HD9820/01, Compatible with Extra Large Airfryer",
@@ -783,40 +817,6 @@
       "score": 136,
       "checked_at": "2026-12-23T16:29:17.460Z",
       "posted_at": "2026-12-24 00:27 IST"
-    },
-    {
-      "asin": "B0C81Y3Y5W",
-      "title": "Luminous Vento Air 100 MM High Speed Ventilation Fan, Sturdy Bird Guard, Exhaust Fan for Home and Office, Noiseless, Anti-Rust Blades, Robust Body, 2 ...",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 549,
-      "price_str": "₹549",
-      "original_str": "₹1,640",
-      "discount": 67,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51-b3HIHCIL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0C81Y3Y5W?tag=smartdealh0b9-21",
-      "score": 125,
-      "checked_at": "2026-12-23T04:12:21.167Z",
-      "posted_at": "2026-12-23 15:22 IST"
-    },
-    {
-      "asin": "B0DBL8Z23F",
-      "title": "Wembley Shoot-A-Basketball Board Game for Boys & Girls Tabletop Action for 1 or 2 Players Easy to Assemble Portable Basket Ball Indoor Games Ideal for...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 339,
-      "price_str": "₹339",
-      "original_str": "₹999",
-      "discount": 66,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/61zMZnN+LLL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0DBL8Z23F?tag=smartdealh0b9-21",
-      "score": 117,
-      "checked_at": "2026-12-23T02:41:16.420Z",
-      "posted_at": "2026-12-23 15:22 IST"
     }
   ]
 }

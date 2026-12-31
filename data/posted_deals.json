@@ -652,11 +652,11 @@
       "message_id": 2827
     },
     "B0DRPBPN54": {
-      "ts": "2026-12-17T03:45:08.628139+00:00",
+      "ts": "2026-12-31T06:07:34.576230+00:00",
       "title": "Rabitat ZYLO Thermosteel Water Bottle - 2 Years Brand Warranty Mad Eye 550ml | Kids Water Bottle for School | Triple Layer Vacuum Insulated Flask | 20...",
       "price": "₹899",
       "discount": 55,
-      "message_id": 2828
+      "message_id": 2949
     },
     "B07B92NJ7V": {
       "ts": "2026-12-17T03:45:16.309556+00:00",
@@ -1413,6 +1413,13 @@
       "price": "₹1,414",
       "discount": 73,
       "message_id": 2948
+    },
+    "B0CVRXTRBY": {
+      "ts": "2026-12-31T06:07:42.498482+00:00",
+      "title": "boAt Newly Launched Nirvana Eutopia Bluetooth Headphones with Head Tracking Function, Spatial Audio, Up to 20 HRS Playtime, ENx Tech, ASAP Charge, Hea...",
+      "price": "₹1,629",
+      "discount": 78,
+      "message_id": 2950
     }
   }
 }
