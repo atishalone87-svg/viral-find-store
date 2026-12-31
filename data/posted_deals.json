@@ -358,11 +358,11 @@
       "message_id": 2784
     },
     "B0B6RJSH2S": {
-      "ts": "2026-12-14T13:58:58.775941+00:00",
+      "ts": "2026-12-31T21:21:32.693044+00:00",
       "title": "Milton Ernesto Inner Stainless Steel Jr. Casserole Set of 3 (420 ml, 850 ml, 1.43 litres), Red | Easy to Carry | Serving | Stackable",
-      "price": "₹793",
+      "price": "₹769",
       "discount": 74,
-      "message_id": 2786
+      "message_id": 2954
     },
     "B0D44LQZCH": {
       "ts": "2026-12-14T13:59:06.012337+00:00",
@@ -1427,6 +1427,13 @@
       "price": "₹791",
       "discount": 70,
       "message_id": 2951
+    },
+    "B0DRCN9RG5": {
+      "ts": "2026-12-31T21:21:25.272092+00:00",
+      "title": "Gear Compact Business Large Water Resistant 3 Compartment Laptop Backpack/Casual Backpack/Daypack/Travel Backpack/College Bag For Men/Women(Pink-Grey)...",
+      "price": "₹389",
+      "discount": 84,
+      "message_id": 2953
     }
   }
 }

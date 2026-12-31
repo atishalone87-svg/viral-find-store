@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-31 19:53 IST",
+  "updated_at": "2027-01-01 02:51 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0DRCN9RG5",
+      "title": "Gear Compact Business Large Water Resistant 3 Compartment Laptop Backpack/Casual Backpack/Daypack/Travel Backpack/College Bag For Men/Women(Pink-Grey)...",
+      "store": "Amazon",
+      "category": "Bags & Travel",
+      "est_commission_pct": 9.0,
+      "price": 389,
+      "price_str": "₹389",
+      "original_str": "₹2,399",
+      "discount": 84,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/71QkVBZnmGL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0DRCN9RG5?tag=smartdealh0b9-21",
+      "score": 145,
+      "checked_at": "2026-12-31T18:35:06.117Z",
+      "posted_at": "2027-01-01 02:51 IST"
+    },
+    {
+      "asin": "B0B6RJSH2S",
+      "title": "Milton Ernesto Inner Stainless Steel Jr. Casserole Set of 3 (420 ml, 850 ml, 1.43 litres), Red | Easy to Carry | Serving | Stackable",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 769,
+      "price_str": "₹769",
+      "original_str": "₹2,999",
+      "discount": 74,
+      "is_all_time_low": false,
+      "image": "https://m.media-amazon.com/images/I/712wStylzYL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0B6RJSH2S?tag=smartdealh0b9-21",
+      "score": 125,
+      "checked_at": "2026-12-31T17:40:14.825Z",
+      "posted_at": "2027-01-01 02:51 IST"
+    },
     {
       "asin": "B0GQZNWYYY",
       "title": "Orient Electric Orbis Rechargeable Personal Fan | 360 Rotation | 1800 mAh Battery | 4 Speed Modes with Timer | Quiet Operation | USB Type-C Charging |...",
@@ -783,40 +817,6 @@
       "score": 137,
       "checked_at": "2026-12-24T05:04:06.374Z",
       "posted_at": "2026-12-24 15:41 IST"
-    },
-    {
-      "asin": "B0F4N38R43",
-      "title": "ZEBRONICS SILENCIO 111, Wireless Headphone, Hybrid ANC (50dB), 55*Hrs Backup, Transparency Mode, 40mm Titanium Drivers, 3 EQ Modes, ENC, Gaming Mode, ...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 1499,
-      "price_str": "₹1,499",
-      "original_str": "₹8,999",
-      "discount": 83,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/613Hr9YxdQL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0F4N38R43?tag=smartdealh0b9-21",
-      "score": 134,
-      "checked_at": "2026-12-23T10:24:54.414Z",
-      "posted_at": "2026-12-24 06:53 IST"
-    },
-    {
-      "asin": "B0F67J5S83",
-      "title": "Safari Genius Alley 55cm Cabin Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Carry on Luggage, Travel Bag, Suitcase for T...",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 1199,
-      "price_str": "₹1,199",
-      "original_str": "₹6,999",
-      "discount": 83,
-      "is_all_time_low": false,
-      "image": "https://m.media-amazon.com/images/I/61JijoPGqqL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0F67J5S83?tag=smartdealh0b9-21",
-      "score": 129,
-      "checked_at": "2026-12-23T10:44:51.852Z",
-      "posted_at": "2026-12-24 06:53 IST"
     }
   ]
 }
