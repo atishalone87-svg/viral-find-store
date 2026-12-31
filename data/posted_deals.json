@@ -596,11 +596,11 @@
       "message_id": 2819
     },
     "B0FG33G53K": {
-      "ts": "2026-12-16T15:46:29.854135+00:00",
+      "ts": "2026-12-31T14:23:05.318181+00:00",
       "title": "Amazon Brand - Jam & Honey Car Ride On for Kids | for 18+ Months | Push Car with Backrest | Steering Wheel | Horn | Indoor or Outdoor Toy | BIS Approved | Safe and Fun Toy",
       "price": "₹683",
       "discount": 80,
-      "message_id": 2820
+      "message_id": 2952
     },
     "B0GHL6RJC8": {
       "ts": "2026-12-16T15:46:37.519726+00:00",
@@ -1420,6 +1420,13 @@
       "price": "₹1,629",
       "discount": 78,
       "message_id": 2950
+    },
+    "B0GQZNWYYY": {
+      "ts": "2026-12-31T14:22:57.669734+00:00",
+      "title": "Orient Electric Orbis Rechargeable Personal Fan | 360 Rotation | 1800 mAh Battery | 4 Speed Modes with Timer | Quiet Operation | USB Type-C Charging |...",
+      "price": "₹791",
+      "discount": 70,
+      "message_id": 2951
     }
   }
 }
