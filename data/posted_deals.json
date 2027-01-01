@@ -92,11 +92,11 @@
       "message_id": 2924
     },
     "B0H6B3HXXG": {
-      "ts": "2026-12-12T07:40:08.050257+00:00",
+      "ts": "2027-01-01T06:41:41.338092+00:00",
       "title": "GOBOULT Newly Launched Tenet Pro with ANC TWS Earbuds, 75H Playtime, Amp App Support, 32dB ANC, Quad Mic ENC, Dual Device Pairing, 13mm Driver Ear Bud...",
       "price": "₹1,499",
       "discount": 79,
-      "message_id": 2746
+      "message_id": 2955
     },
     "B0C8ZPPGDR": {
       "ts": "2026-12-12T07:40:10.596377+00:00",
@@ -1434,6 +1434,13 @@
       "price": "₹389",
       "discount": 84,
       "message_id": 2953
+    },
+    "B0BG4JX79W": {
+      "ts": "2027-01-01T06:41:50.214664+00:00",
+      "title": "Samsung Original 65W Power Adapter Trio, Black",
+      "price": "₹999",
+      "discount": 78,
+      "message_id": 2956
     }
   }
 }
