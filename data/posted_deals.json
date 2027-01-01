@@ -1455,6 +1455,20 @@
       "price": "₹243",
       "discount": 70,
       "message_id": 2958
+    },
+    "B0BVM9FS7G": {
+      "ts": "2027-01-01T23:31:10.196796+00:00",
+      "title": "Puma Mens Cricket Highrun Cricket Shoe",
+      "price": "₹1,088",
+      "discount": 78,
+      "message_id": 2959
+    },
+    "B0F94CYSL1": {
+      "ts": "2027-01-01T23:31:17.542391+00:00",
+      "title": "Boldfit Shoes for Man Stylish Running Shoes for Man Soft Cushion Lace Up Shoe for Men Stylish Regular Wear Walking Footwear Light Weight Sports Shoe for Men Running All Day Walking Footwear",
+      "price": "₹899",
+      "discount": 64,
+      "message_id": 2960
     }
   }
 }
