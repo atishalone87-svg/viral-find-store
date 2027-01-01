@@ -1,7 +1,41 @@
 {
-  "updated_at": "2027-01-01 12:11 IST",
+  "updated_at": "2027-01-01 22:49 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0BVMB67NX",
+      "title": "Puma Mens Cricket Highrun Cricket Shoe",
+      "store": "Amazon",
+      "category": "Footwear",
+      "est_commission_pct": 9.0,
+      "price": 1088,
+      "price_str": "₹1,088",
+      "original_str": "₹4,999",
+      "discount": 78,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51VRWVQCYdL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0BVMB67NX?tag=smartdealh0b9-21",
+      "score": 137,
+      "checked_at": "2027-01-01T17:14:08.164Z",
+      "posted_at": "2027-01-01 22:49 IST"
+    },
+    {
+      "asin": "B0CYT9TQRL",
+      "title": "amazon basics Hollow Fiber Sleeping Pillow | Soft and Fluffy | Adjustable Height | Set of 1 | White and Brown (27 x 16 Inches)",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 243,
+      "price_str": "₹243",
+      "original_str": "₹799",
+      "discount": 70,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61GDBIun-kL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0CYT9TQRL?tag=smartdealh0b9-21",
+      "score": 136,
+      "checked_at": "2027-01-01T08:38:48.988Z",
+      "posted_at": "2027-01-01 22:49 IST"
+    },
     {
       "asin": "B0H6B3HXXG",
       "title": "GOBOULT Newly Launched Tenet Pro with ANC TWS Earbuds, 75H Playtime, Amp App Support, 32dB ANC, Quad Mic ENC, Dual Device Pairing, 13mm Driver Ear Bud...",
@@ -783,40 +817,6 @@
       "score": 125,
       "checked_at": "2026-12-24T18:48:32.002Z",
       "posted_at": "2026-12-25 06:47 IST"
-    },
-    {
-      "asin": "B0D2YLP3PH",
-      "title": "HP 15.6 Modular Laptop Bag",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 1103,
-      "price_str": "₹1,103",
-      "original_str": "₹6,279",
-      "discount": 82,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71NMZ4GEbZL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0D2YLP3PH?tag=smartdealh0b9-21",
-      "score": 143,
-      "checked_at": "2026-12-24T16:15:39.721Z",
-      "posted_at": "2026-12-25 00:11 IST"
-    },
-    {
-      "asin": "B0H667K4WP",
-      "title": "TEKCOOL Bionic Heated Massager, Wireless Portable Shiatsu Neck and Back Massager, Electric Deep Tissue 4D Kneading Massage, Simulated Human Hand Desig...",
-      "store": "Amazon",
-      "category": "Top Amazon Deals",
-      "est_commission_pct": 5.0,
-      "price": 200,
-      "price_str": "₹200",
-      "original_str": "₹1,999",
-      "discount": 90,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/71CR5jih2sL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0H667K4WP?tag=smartdealh0b9-21",
-      "score": 141,
-      "checked_at": "2026-12-24T17:47:24.116Z",
-      "posted_at": "2026-12-25 00:11 IST"
     }
   ]
 }
