@@ -1,7 +1,41 @@
 {
-  "updated_at": "2027-01-02 11:27 IST",
+  "updated_at": "2027-01-02 19:02 IST",
   "store_name": "Viral Find Store",
   "deals": [
+    {
+      "asin": "B0FLD8C6SN",
+      "title": "Amazon Brand- Solimo 12-Inch Analog Wall Clock  Luminous Night Glow-in-The-Dark Design, Radium Dial, Silent Non-Ticking Sweep",
+      "store": "Amazon",
+      "category": "Home Essentials",
+      "est_commission_pct": 9.0,
+      "price": 619,
+      "price_str": "₹619",
+      "original_str": "₹1,699",
+      "discount": 64,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/61VwENKyCZL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0FLD8C6SN?tag=smartdealh0b9-21",
+      "score": 130,
+      "checked_at": "2027-01-02T11:11:48.318Z",
+      "posted_at": "2027-01-02 19:02 IST"
+    },
+    {
+      "asin": "B0F1T79B57",
+      "title": "Milton Prudent 350 Thermosteel Bottle, 360 ml Water Bottle, 24 Hours Hot and Cold, Double Wall Vacuum Insulated, Water Bottles, Tea Flask/Coffee Flask...",
+      "store": "Amazon",
+      "category": "Kitchen & Home",
+      "est_commission_pct": 9.0,
+      "price": 340,
+      "price_str": "₹340",
+      "original_str": "₹830",
+      "discount": 59,
+      "is_all_time_low": true,
+      "image": "https://m.media-amazon.com/images/I/51FbvH+uWcL.jpg",
+      "affiliate_url": "https://amazon.in/dp/B0F1T79B57?tag=smartdealh0b9-21",
+      "score": 125,
+      "checked_at": "2027-01-02T12:52:29.867Z",
+      "posted_at": "2027-01-02 19:02 IST"
+    },
     {
       "asin": "B0B4SRQSBK",
       "title": "Carbonado Turtle Unisex Waist Bag | Multipurpose Utility Waist Pouch | Cross Body | Strap to Leg or Hip | for Motorcycling, Outdoor, Hiking, Adventure and Travel in Black",
@@ -783,40 +817,6 @@
       "score": 129,
       "checked_at": "2026-12-11T07:18:38.039Z",
       "posted_at": "2026-12-26 06:36 IST"
-    },
-    {
-      "asin": "B0D1MMF994",
-      "title": "Sulfar Foldable Ladder 5 Steps, Home Ladder Folding Step Stool with Wide Anti-Slip Pedal, Adults Folding Sturdy Steel Ladder for Home, Kitchen, Garden...",
-      "store": "Amazon",
-      "category": "Home Essentials",
-      "est_commission_pct": 9.0,
-      "price": 638,
-      "price_str": "₹638",
-      "original_str": "₹13,195",
-      "discount": 95,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/51Lxn0FTp6L.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0D1MMF994?tag=smartdealh0b9-21",
-      "score": 161,
-      "checked_at": "2026-12-25T15:10:50.147Z",
-      "posted_at": "2026-12-26 00:11 IST"
-    },
-    {
-      "asin": "B0BYDWD4VL",
-      "title": "HP 330 15.6-inch Laptop Backpack/Trolley Pass-Through; Padded Back Panel; Padded air mesh Panel/Hand wash and air Dry/1 Year Limited Warranty (793A7AA)",
-      "store": "Amazon",
-      "category": "Bags & Travel",
-      "est_commission_pct": 9.0,
-      "price": 382,
-      "price_str": "₹382",
-      "original_str": "₹2,999",
-      "discount": 87,
-      "is_all_time_low": true,
-      "image": "https://m.media-amazon.com/images/I/A1KwlpA8pTL.jpg",
-      "affiliate_url": "https://amazon.in/dp/B0BYDWD4VL?tag=smartdealh0b9-21",
-      "score": 148,
-      "checked_at": "2026-12-10T08:24:55.834Z",
-      "posted_at": "2026-12-26 00:11 IST"
     }
   ]
 }
