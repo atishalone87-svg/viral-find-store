@@ -218,11 +218,11 @@
       "message_id": 2764
     },
     "B0GPPMM43R": {
-      "ts": "2026-12-13T08:00:43.174856+00:00",
+      "ts": "2027-01-02T19:57:56.042326+00:00",
       "title": "Samsung Original 60W Power Adapter (Black), GaN Fast Charging, USB Power Delivery 3.1, Universal Compatibility (Without Cable)",
-      "price": "₹889",
-      "discount": 78,
-      "message_id": 2765
+      "price": "₹790",
+      "discount": 80,
+      "message_id": 2965
     },
     "B097LC1DJ6": {
       "ts": "2026-12-13T08:56:12.381297+00:00",
@@ -1497,6 +1497,13 @@
       "price": "₹340",
       "discount": 59,
       "message_id": 2964
+    },
+    "B0DG1DQ2S7": {
+      "ts": "2027-01-02T19:58:03.444284+00:00",
+      "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum with Cica Soothes & Calms Acne-Prone Skin",
+      "price": "₹870",
+      "discount": 85,
+      "message_id": 2966
     }
   }
 }
